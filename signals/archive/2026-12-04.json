@@ -1,0 +1,305 @@
+{
+  "generated_at": "2026-12-04T10:11:00+01:00",
+  "date": "2026-12-04",
+  "status": "ok",
+  "window_hours": 24,
+  "summary": "Wallets pushed packs hard today. Jupiter launched Pack Battles, Trust Wallet is giving free packs for spend milestones until Dec 10, and Binance Wallet waived gas on all gacha packs until Jan 31. The biggest collector post was a YouTuber saying he gets $1,500 offers to promote repack sites, which hits trust in pack sellers. Solflare Packs talk was small and positive, mostly community pulls and \"just rip\" posts.",
+  "top_posts": [
+    {
+      "url": "https://x.com/RunGoodLife/status/2128465605447823660",
+      "author_handle": "@RunGoodLife",
+      "text": "This is why your favorite (insert scumbag hobby influencer) can’t stop promoting (insert scumbag repack company here). \n\n$1500 offer sitting in my YouTube partnerships inbox just to shill pokemon repacks. Have the same one for sports cards available too. \n\nStopped buying cards, definitely haven’t stopped buying influencer voices.",
+      "created_at": "2026-12-03T12:25:19Z",
+      "likes": 351,
+      "reposts": null,
+      "replies": 53,
+      "quotes": 13,
+      "topic": "Pain points / trust",
+      "why_it_matters": "Hobby YouTuber says repack sites offer $1,500 a video for promos. 351 likes, 53 replies. Collectors don't trust paid pack shills, so honest, disclosed creator deals matter."
+    },
+    {
+      "url": "https://x.com/JupiterExchange/status/2128521917111959904",
+      "author_handle": "@JupiterExchange",
+      "text": "Your pulls vs. their pulls. Winner keeps it all.\n\nJupiter Gacha Pack Battles are LIVE.\n\nBattle a friend or a stranger online. Everyone opens the same packs. Highest total value wins every card pulled.\n\nHow it works:\n1 to 4 players, 1 to 10 rounds\nPick a preset, from Starter to High Roller, or build your own battle\n\nFirst player to win 12 in a row gets a $5,000 Gacha pack.\n\nRip it 👉 https://t.co/dv7Er7lIqn",
+      "created_at": "2026-12-03T16:09:05Z",
+      "likes": 224,
+      "reposts": null,
+      "replies": 62,
+      "quotes": 23,
+      "topic": "Competitor / Jupiter",
+      "why_it_matters": "Jupiter Pack Battles are live: players open the same packs and the highest total value takes every card. New social format from a direct Solana rival."
+    },
+    {
+      "url": "https://x.com/TrustWallet/status/2128574490972184973",
+      "author_handle": "@TrustWallet",
+      "text": "Through Dec 10, 10:00 UTC, Pokémon card pack purchases in Trust Wallet count toward free pack milestones.\n\nEvery pack you buy in Gacha, including the ones you gift, counts toward:\n\n→ $2,500: free $25 pack (first 1,000 users)\n→ $5,000: free $50 pack (first 2,000 users)\n\nEligibility and terms apply: https://t.co/Fs4c6Pu89k\n\nhttps://t.co/Fa39Pln0OB",
+      "created_at": "2026-12-03T19:38:00Z",
+      "likes": 146,
+      "reposts": null,
+      "replies": 31,
+      "quotes": 0,
+      "topic": "Competitor / Trust Wallet",
+      "why_it_matters": "Trust Wallet gives free $25 and $50 packs at spend milestones until Dec 10. Spend-based rewards to keep buyers ripping."
+    },
+    {
+      "url": "https://x.com/BinanceWallet/status/2128725049096220824",
+      "author_handle": "@BinanceWallet",
+      "text": "Limited-Time Zero Gas Fees on #BinanceWallet Gacha\n\nFrom Dec 4 until Jan 31, gas fees are waived on Binance Wallet Gacha.\n\n• All pack prices covered, including newly added packs\n• No per-user gas subsidy cap\n\n🗓️ Dec 4, 2026, 06:00 – Jan 31, 2027, 06:00 (UTC)\n\nDiscover Gacha: Binance App → Binance Wallet → Markets → Gacha\n\nDetails: https://t.co/ssR6z43b4j\n\nT&Cs apply.",
+      "created_at": "2026-12-04T05:36:16Z",
+      "likes": 79,
+      "reposts": null,
+      "replies": 47,
+      "quotes": 10,
+      "topic": "Competitor / Binance Wallet",
+      "why_it_matters": "Binance Wallet waived gas on all gacha packs from Dec 4 to Jan 31. Big wallets are cutting friction around packs."
+    },
+    {
+      "url": "https://x.com/Shahzaib0x/status/2128457246464155910",
+      "author_handle": "@Shahzaib0x",
+      "text": "Childhood binder energy is back and this time the packs live onchain.\n\n@deadstock_app dropped three Pokémon packs at $50, $200 and $1,000, live on @useTria now. \n\nReal collector culture meets a smooth onchain flow, so ripping digital packs finally feels effortless.\n\nTry it: https://t.co/yWDmIE3DJX\n\nWeb3 and collectibles keep getting closer.",
+      "created_at": "2026-12-03T11:52:07Z",
+      "likes": 79,
+      "reposts": null,
+      "replies": 49,
+      "quotes": 0,
+      "topic": "Competitor / Deadstock x Tria",
+      "why_it_matters": "Deadstock Pokémon packs at $50, $200 and $1,000 launched on Tria, with a wave of creator posts pushing it."
+    },
+    {
+      "url": "https://x.com/0xHaley_/status/2128649880382120084",
+      "author_handle": "@0xHaley_",
+      "text": "I think physical trading card gacha is one of the clearest examples of product-market fit in consumer crypto in 2026.\n\nThe number I’m watching at @Collector_Crypt is $34.5M.\n\nIn Q3, it did around $432.7M in pack sales. Roughly 92% of that spend went back to players through buybacks, leaving about $34.5M in net player spend. A few hundred large wallets accounted for most of the volume.\n\nAcross the sector, pack-opening volume hit $280–350M in peak months and roughly $2.3B YTD. The same capital can cycle through multiple pack opens as players sell cards back and use the proceeds to rip again.\n\nSo why am I still paying attention?\n\nThe global trading card market is already estimated at $15–18B+, with an established collector base. Onchain gacha gives those collectors a simple way to open packs and decide what to do with the cards they pull.\n\n→ Buy a pack with USDC  \n→ Pull an NFT backed by a physical card  \n→ Keep it in the vault, trade it, redeem it for delivery, or take the buyback\n\nSome platforms offer buybacks at around 85–93% of the card’s value, depending on the pack and terms. Trust Wallet and Binance Wallet are also making gacha easier to access.\n\n- My watchlist:\n\n→ @Collector_Crypt (Solana) — My benchmark for pack sales vs. net spend. It has physical card inventory, buybacks, and an API that lets partners sell its packs.\n\n→ @getareaapp (Solana) — Bringing credit to gacha checkout. Users can borrow against assets they already hold to cover the shortfall on a pack purchase. Early access signups are open.\n\n→ @RipStationxyz (Sui) — Rip packs for graded cards, then trade them, take the buyback, or get the physical card shipped.\n\n→ @ripdotfun (Base) — Open sealed physical Pokémon boosters stored in its warehouse, then keep, trade, or request delivery of the cards you pull.\n\nI think this can be a sustainably profitable niche. The moat is having cards collectors come back for and distribution that brings in new users. The test is whether that translates into steady revenue month after month.\n\nDYOR & NFA.",
+      "created_at": "2026-12-04T00:37:34Z",
+      "likes": 18,
+      "reposts": null,
+      "replies": 15,
+      "quotes": 0,
+      "topic": "Market data",
+      "why_it_matters": "Analyst thread calls card gacha clear product-market fit and says most Collector Crypt pack spend goes back to players through buybacks."
+    },
+    {
+      "url": "https://x.com/gaming_webo/status/2128496793377739118",
+      "author_handle": "@gaming_webo",
+      "text": "Getting really bored of checking Empty Shelves for Pokemon cards tbh",
+      "created_at": "2026-12-03T14:29:15Z",
+      "likes": 10,
+      "reposts": null,
+      "replies": 2,
+      "quotes": 0,
+      "topic": "Pain points / sold-out retail",
+      "why_it_matters": "Collector tired of checking empty shelves for Pokémon cards. Daily retail frustration we can speak to."
+    },
+    {
+      "url": "https://x.com/svofshahr/status/2128461870524682268",
+      "author_handle": "@svofshahr",
+      "text": "Flexing my most recent pulls from Solflare Packs in style\n\nIt's @solflare packs SZN &amp; the hunt for grails is on.\n\nIf you enjoy collecting collectibles like me, join us at the @SolflareEmpire &amp; rip some packs inside your Solflare wallet right now https://t.co/BLKn6Fv5Ke",
+      "created_at": "2026-12-03T12:10:29Z",
+      "likes": 33,
+      "reposts": null,
+      "replies": 11,
+      "quotes": 0,
+      "topic": "Solflare Packs / UGC",
+      "why_it_matters": "Community member shows off recent pulls from Solflare Packs. Top Solflare Packs post of the day."
+    }
+  ],
+  "competitor_news": [
+    {
+      "project": "Jupiter",
+      "headline": "Jupiter Gacha Pack Battles are live: 1 to 4 players, winner takes all cards",
+      "url": "https://x.com/JupiterExchange/status/2128521917111959904",
+      "date": "2026-12-03"
+    },
+    {
+      "project": "Trust Wallet",
+      "headline": "Free pack milestones for Pokémon pack spend in Trust Wallet until Dec 10",
+      "url": "https://x.com/TrustWallet/status/2128574490972184973",
+      "date": "2026-12-03"
+    },
+    {
+      "project": "Binance Wallet",
+      "headline": "Zero gas fees on Binance Wallet Gacha from Dec 4 to Jan 31",
+      "url": "https://x.com/BinanceWallet/status/2128725049096220824",
+      "date": "2026-12-04"
+    },
+    {
+      "project": "Renaiss",
+      "headline": "Renaiss packs on Binance Wallet with zero gas for a limited time",
+      "url": "https://x.com/renaissxyz/status/2128730149910925349",
+      "date": "2026-12-04"
+    },
+    {
+      "project": "Deadstock / Tria",
+      "headline": "Deadstock drops three Pokémon packs ($50, $200, $1,000) on Tria",
+      "url": "https://x.com/Shahzaib0x/status/2128457246464155910",
+      "date": "2026-12-03"
+    },
+    {
+      "project": "Phygitals",
+      "headline": "Thread says Phygitals sold about $21M of packs last month with net fees slightly below zero",
+      "url": "https://x.com/openaisi/status/2128565383271526515",
+      "date": "2026-12-03"
+    },
+    {
+      "project": "OG",
+      "headline": "OG.com launches One Piece packs",
+      "url": "https://x.com/OG_com/status/2128521311647355366",
+      "date": "2026-12-03"
+    },
+    {
+      "project": "Arena Club",
+      "headline": "Creators debate paid Arena Club promos; one says he regrets doing one",
+      "url": "https://x.com/AcmePacks/status/2128560703367971121",
+      "date": "2026-12-03"
+    },
+    {
+      "project": "Collector Crypt",
+      "headline": "Rarible's Solana recap: Collector Crypt adds comic books to its gacha machine",
+      "url": "https://x.com/rarible/status/2128455041371517105",
+      "date": "2026-12-03"
+    }
+  ],
+  "solflare_mentions": [
+    {
+      "url": "https://x.com/svofshahr/status/2128461870524682268",
+      "author_handle": "@svofshahr",
+      "text": "Flexing my most recent pulls from Solflare Packs in style\n\nIt's @solflare packs SZN &amp; the hunt for grails is on.\n\nIf you enjoy collecting collectibles like me, join us at the @SolflareEmpire &amp; rip some packs inside your Solflare wallet right now https://t.co/BLKn6Fv5Ke",
+      "sentiment": "positive",
+      "likes": 33
+    },
+    {
+      "url": "https://x.com/hyperstrike/status/2128418921367867851",
+      "author_handle": "@hyperstrike",
+      "text": "Just rip @solflare packs💛 https://t.co/frw1uXI2hu",
+      "sentiment": "positive",
+      "likes": 19
+    },
+    {
+      "url": "https://x.com/khing_ladipoe/status/2128464971767971956",
+      "author_handle": "@khing_ladipoe",
+      "text": "Just rip @solflare packs  https://t.co/cFPW0Cf6yB",
+      "sentiment": "positive",
+      "likes": 9
+    },
+    {
+      "url": "https://x.com/0x_invisible/status/2128539841671381195",
+      "author_handle": "@0x_invisible",
+      "text": "Day 3/31 of manifesting a @solflare Pack landing in my wallet.\n\nI don't know who's sending it yet, but I trust the process.\n\nSolflare, let the pack magic find me. https://t.co/1R83wJcK8d https://t.co/oe8vo9mUmH",
+      "sentiment": "positive",
+      "likes": 17
+    },
+    {
+      "url": "https://x.com/MrGreenity/status/2128432334647005492",
+      "author_handle": "@MrGreenity",
+      "text": "@LipeSolana @solflare @SolflareEmpire 1999 PSA 10 Goldeen is definitely not common for me, banger pull brother!",
+      "sentiment": "positive",
+      "likes": 1
+    },
+    {
+      "url": "https://x.com/OXWHISPRR/status/2128474338290491880",
+      "author_handle": "@OXWHISPRR",
+      "text": "I opened my @solflare wallet today and tapped Cards.\n\n\"An improved Solflare Card is coming soon.\"\n\nSo no, I can't swipe it in Uyo yet. But I still read the cashback news twice.\n\n@solflare Card now pays you back up to 1.5% on eligible purchases. Up to $50 every month.\n\nHere's what that means in real numbers.\n\nTo hit the $50 cap at the full 1.5%, you'd have to spend about $3,333 in a month. Most of us won't. Spend $400 and you get about $6 back.\n\n$6 sounds small. Where I live, that's a data bundle. And it's paid for by stuff you were buying anyway.\n\nBut the part I like more came before the cashback.\n\nIn July, the card's old issuer shut down. The cards stopped working, but nobody's money was lost, because it never left their wallets. The card spends USDC straight from your own wallet.\n\nCashback is nice. Keeping your money when a partner folds is nicer.\n\nWho needs this now? Anyone in a supported region who already holds USDC on Solana.\n\nWho needs it next? Me. I'll keep checking that Cards tab.",
+      "sentiment": "neutral",
+      "likes": 9
+    }
+  ],
+  "new_creators": [
+    {
+      "handle": "@RunGoodLife",
+      "url": "https://x.com/RunGoodLife",
+      "followers": 9820,
+      "segment": "Sports and Pokémon box reviewer (YouTube)",
+      "crypto_friendly": "unknown",
+      "reason": "Honest-review creator who calls out paid repack shills. 351 likes on that post. A trust-first, disclosed partner fit."
+    },
+    {
+      "handle": "@PokemonFindr",
+      "url": "https://x.com/PokemonFindr",
+      "followers": 62471,
+      "segment": "Pokémon restock and drop alerts",
+      "crypto_friendly": "unknown",
+      "reason": "Posts Target Pokémon and One Piece draws. Reaches the sold-out-retail crowd."
+    },
+    {
+      "handle": "@gaming_webo",
+      "url": "https://x.com/gaming_webo",
+      "followers": 4215,
+      "segment": "Pokémon collector",
+      "crypto_friendly": "unknown",
+      "reason": "Posts about empty shelves. Mainstream collector voice."
+    },
+    {
+      "handle": "@Shahzaib0x",
+      "url": "https://x.com/Shahzaib0x",
+      "followers": 26812,
+      "segment": "Crypto Pokémon collector",
+      "crypto_friendly": "yes",
+      "reason": "Posted Deadstock packs on Tria with 79 likes. Crypto-curious Pokémon reach."
+    },
+    {
+      "handle": "@smsonx",
+      "url": "https://x.com/smsonx",
+      "followers": 17462,
+      "segment": "Solana collector",
+      "crypto_friendly": "yes",
+      "reason": "Listed Solana collector apps (BlockRips, Collector Crypt, Beezie). Already covers our space."
+    },
+    {
+      "handle": "@allengrussell",
+      "url": "https://x.com/allengrussell",
+      "followers": 1844,
+      "segment": "Sports card ripper",
+      "crypto_friendly": "unknown",
+      "reason": "Runs a \"one pack a day\" rip series. Light, repeatable format."
+    },
+    {
+      "handle": "@mark_murphy",
+      "url": "https://x.com/mark_murphy",
+      "followers": 1588,
+      "segment": "Sports card ripper",
+      "crypto_friendly": "unknown",
+      "reason": "Posts Topps Now pulls with good engagement."
+    },
+    {
+      "handle": "@dpeck100",
+      "url": "https://x.com/dpeck100",
+      "followers": 5821,
+      "segment": "Graded card collector",
+      "crypto_friendly": "unknown",
+      "reason": "Tracks PSA pop reports. Good grading voice."
+    },
+    {
+      "handle": "@JMsportscollect",
+      "url": "https://x.com/JMsportscollect",
+      "followers": 1502,
+      "segment": "Sports card collector",
+      "crypto_friendly": "unknown",
+      "reason": "Posts local card shop visits with good engagement."
+    },
+    {
+      "handle": "@0xHaley_",
+      "url": "https://x.com/0xHaley_",
+      "followers": 4952,
+      "segment": "Gacha market analyst",
+      "crypto_friendly": "yes",
+      "reason": "Writes data threads on card gacha and buybacks."
+    }
+  ],
+  "post_ideas": [
+    {
+      "idea": "One pack a day: a light daily series showing one real pull from Solflare Packs, riffing on the \"one pack a day\" format.",
+      "draft_copy": "One pack a day.\nToday's pull 👇\n\nWhat would you keep?",
+      "needs_legal_check": false
+    },
+    {
+      "idea": "Empty shelves: nod to the retail grind and point to the free demo.",
+      "draft_copy": "Checked the shelves again?\nStill empty?\n\nTry a free demo pack in Solflare. Real graded cards, no line.",
+      "needs_legal_check": false
+    },
+    {
+      "idea": "What's in the slab: show that every card is already graded and vaulted, and the three choices after a pull.",
+      "draft_copy": "Every card in Solflare Packs is already graded and vaulted.\n\nPull it. Then keep it, sell it back within 72 hours, or ship it home.",
+      "needs_legal_check": false
+    }
+  ],
+  "sources_note": "X full-archive search via Grok Bot's X tools, 15 queries plus one post lookup, window 2026-12-03T09:08:24.854Z to 2026-12-04T09:08:24.854Z. Engagement numbers as returned by X at scan time. Skipped retweets, spam, restock bots, referral-code and giveaway posts. New creators checked against collector-base.csv and past daily files. Many Deadstock x Tria posts look like a paid creator campaign."
+}
