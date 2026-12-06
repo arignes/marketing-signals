@@ -1,269 +1,267 @@
 {
-  "generated_at": "2026-12-05T10:15:00+01:00",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06T10:20:00+01:00",
+  "date": "2026-12-06",
   "status": "ok",
   "window_hours": 24,
-  "summary": "OpenSea launched Pack Rips on Base, powered by Collector Crypt. People can rip packs on web or mobile, list pulls on OpenSea, sell back instantly or ship cards home. It was the biggest pack story of the day, and a lot of crypto names posted their first rips. Collector pain was about Costco's 30th Celebration UPC selling out, PSA grading feeling harsher, and PSA saying many Lugia submissions were altered. Solflare Packs talk was small and positive, mostly from Solflare team, ambassadors and Guardians.",
+  "summary": "A slow weekend. The biggest collector post was a rant about PSA charging more when a card grades well, and grading trust came up again with CGC moving gold Mega Hyper Rares to authentic-only. watch.fun launched a spot gold gacha on Solana and its first gold grail was pulled within a day. Solflare Packs talk was small and positive, mostly from ambassadors and community members.",
   "top_posts": [
     {
-      "url": "https://x.com/opensea/status/2128917251697119386",
-      "author_handle": "@opensea",
-      "text": "Introducing Pack Rips, a whole new way to collect on OpenSea Rip packs on web or mobile and see what your friends are pulling live in the feed List your pulls directly on OpenSea, Sell back instantly or redeem and have them shipped right to your door https://t.co/NcnNJU5W3J",
-      "created_at": "2026-12-04T18:20:00Z",
-      "likes": 814,
-      "reposts": 155,
-      "replies": 242,
-      "quotes": 122,
-      "topic": "competitor / pack rips",
-      "why_it_matters": "OpenSea now runs the same model as Solflare Packs (rip, list, sell back, ship) on Base with Collector Crypt behind it. Same supplier, bigger marketplace brand."
+      "url": "https://x.com/Neat_Rips/status/2129239112989528260",
+      "author_handle": "@Neat_Rips",
+      "text": "My unpopular hobby opinion? PSA grading upcharges are nothing more than a corporate money grab disguised as a legitimate service fee. The practice of up-charging customers is fundamentally exploitative. Collectors are paying for an authentication and grading service, not surrendering a percentage of their card's market value to the grading company. Why should PSA be entitled to additional compensation simply because a card receives a favorable grade? The physical card hasn't changed, nor has the",
+      "created_at": "2026-12-05T15:38:58.000Z",
+      "likes": 103,
+      "reposts": 8,
+      "replies": 32,
+      "quotes": 6,
+      "topic": "grading pain",
+      "why_it_matters": "Strong collector anger at PSA upcharges. Our packs are already graded, so buyers skip grading fees and waits."
     },
     {
-      "url": "https://x.com/PokemonRestocks/status/2129053302423728427",
-      "author_handle": "@PokemonRestocks",
-      "text": "Costco 30th Celebration UPC Now Sold Out! We’ll post if they restock! Did you get an order in? 🎉 Direct Link : https://t.co/2qShcyYxIB Costco Membership Deal: https://t.co/84uNYNTMib #Pokemon #ad https://t.co/cHBgmUIQIh https://t.co/H24yElshWP",
-      "created_at": "2026-12-05T03:20:37Z",
-      "likes": 66,
+      "url": "https://x.com/ProfPokeQuant/status/2129314781878444420",
+      "author_handle": "@ProfPokeQuant",
+      "text": "I trained a model on millions of historical card sales. Why? Because I wanted to solve one of the biggest challenges with collecting non-PSA slabs: figuring out what they're actually worth when there are few comps. Plenty of platforms provide estimated card values, but rarely do they explain how they arrived at those numbers. I wanted to build something both accurate and transparent. The model learns historical pricing relationships across grading companies and grades, visualizing those relation",
+      "created_at": "2026-12-05T20:39:39.000Z",
+      "likes": 95,
       "reposts": 4,
-      "replies": 77,
-      "quotes": 1,
-      "topic": "pain point: sold-out retail",
-      "why_it_matters": "Costco's 30th Celebration UPC sold out again, with 77 replies. Sold-out retail is still the most common collector frustration."
+      "replies": 18,
+      "quotes": 0,
+      "topic": "grading / pricing",
+      "why_it_matters": "Collectors struggle to value non-PSA slabs. Shows demand for clear, transparent card values."
     },
     {
-      "url": "https://x.com/EsportsValen/status/2128952547159200189",
-      "author_handle": "@EsportsValen",
-      "text": "Is it just me, or does it seem like PSA is grading more harshly lately? https://t.co/R7wTXcG60o",
-      "created_at": "2026-12-04T20:40:15Z",
+      "url": "https://x.com/watchdotfun/status/2129203992035242395",
+      "author_handle": "@watchdotfun",
+      "text": "The first ever spot gold gacha is live! Real gold you can collect, hold, or redeem. From 1g all the way up to a 100g grail. Watches, cards, and now gold. Built on Solana. https://t.co/mGrzviT7NH",
+      "created_at": "2026-12-05T13:19:25.000Z",
+      "likes": 68,
+      "reposts": 8,
+      "replies": 14,
+      "quotes": 6,
+      "topic": "competitor launch",
+      "why_it_matters": "watch.fun added spot gold to its gacha. Phygital packs keep moving beyond cards."
+    },
+    {
+      "url": "https://x.com/renaissCLTB/status/2129153820450083105",
+      "author_handle": "@renaissCLTB",
+      "text": "Renaiss turned one, and we got to celebrate with our community during #BinanceBlockchainWeek in Bangkok. 🇹🇭 We brought plenty of good food and packs to open together. Every time someone pulled a card they loved, you could see everyone lean in for a look. By the time the cake https://t.co/Etg0TwgzKe",
+      "created_at": "2026-12-05T10:00:03.000Z",
+      "likes": 82,
+      "reposts": 20,
+      "replies": 16,
+      "quotes": 4,
+      "topic": "competitor community",
+      "why_it_matters": "Renaiss used its first birthday for an in-person pack-opening meetup at Binance Blockchain Week. IRL rips work as community content."
+    },
+    {
+      "url": "https://x.com/reignonx_/status/2129180929880911963",
+      "author_handle": "@reignonx_",
+      "text": "onchain gacha is quietly printing top 10 protocols did $43M+ in volume and ~$2M in fees in just 7 days @Collector_Crypt alone: $25.22M & the runner up @Courtyard_io : $9.13M pack openings are the new degen meta fam best if you ask me or you just don't know yet data: @DefiLlama",
+      "created_at": "2026-12-05T11:47:46.000Z",
+      "likes": 59,
+      "reposts": 9,
+      "replies": 39,
+      "quotes": 0,
+      "topic": "category volume",
+      "why_it_matters": "Third-party post citing DefiLlama: onchain gacha volume led by Collector Crypt, then Courtyard. Figures are unverified and framed as degen meta."
+    },
+    {
+      "url": "https://x.com/doqo_sol/status/2129294292879630539",
+      "author_handle": "@doqo_sol",
+      "text": "One Piece $50 @solflare pack GUESS WHAT I PULLED https://t.co/usezXqjnvI",
+      "created_at": "2026-12-05T19:18:14.000Z",
       "likes": 44,
-      "reposts": 2,
-      "replies": 20,
-      "quotes": 1,
-      "topic": "pain point: grading",
-      "why_it_matters": "A Pokémon seller asking if PSA grades harsher lately got 20 replies. Grading worry is real; our cards come already graded."
-    },
-    {
-      "url": "https://x.com/Zeneca/status/2129094607762006291",
-      "author_handle": "@Zeneca",
-      "text": "This is such a match made in heaven. Everyone knows how much of a fan I am of Collector Crypt, so OpenSea partnering with them to bring TCGs to their platform makes perfect sense to me. I ripped some packs today and the experience is seamless. Check out the video below of how https://t.co/306Zd5WVKM https://t.co/Abc0PIZ2z2",
-      "created_at": "2026-12-05T06:04:45Z",
-      "likes": 47,
       "reposts": 4,
-      "replies": 10,
+      "replies": 20,
       "quotes": 0,
-      "topic": "competitor / Collector Crypt",
-      "why_it_matters": "Zeneca (392k followers) backed the OpenSea x Collector Crypt launch and ripped packs himself. Big crypto voices are now talking about packs."
+      "topic": "Solflare Packs",
+      "why_it_matters": "Best Solflare Packs post of the day. 'Guess what I pulled' format drove 20 replies. Author is co-lead of Solflare Dojo, so not fully organic."
     },
     {
-      "url": "https://x.com/TheRealEmko_/status/2128786128572444886",
-      "author_handle": "@TheRealEmko_",
-      "text": "GM Solana, somehow I pulled this from @solflare packs 😭 How is it possible? https://t.co/k4RAf7ysyM",
-      "created_at": "2026-12-04T09:38:58Z",
-      "likes": 40,
-      "reposts": 1,
-      "replies": 15,
-      "quotes": 0,
-      "topic": "Solflare Packs / pull",
-      "why_it_matters": "Top Solflare Packs pull post of the day. Note: the author works in marketing and community at Solflare, so it's not organic."
-    },
-    {
-      "url": "https://x.com/SportsCardInv/status/2128953739935453480",
-      "author_handle": "@SportsCardInv",
-      "text": "His son reached to the back of the shelf at Walmart on Black Friday for a $7 fat pack of 2026-27 Topps Flagship Basketball because it \"felt lucky\"... And he ended up pulling a Yaxel Lendeborg autograph 🥹🔥 📸: FB/Matthew White https://t.co/V8zh3cYLiX",
-      "created_at": "2026-12-04T20:45:00Z",
+      "url": "https://x.com/SolCommunityy/status/2129425606563557601",
+      "author_handle": "@SolCommunityy",
+      "text": "10 COLLECTIBLES PROJECTS ON SOLANA Pokémon cards, sports cards, rare collectibles and physical assets are finding their way onchain. Here are 10 projects building in this growing sector: ▪️ @Collector_Crypt ▪️ @phygitals ▪️ @Beezie ▪️ @Slabzapp ▪️ @gacha_game_ ▪️ @RipzGG ▪️ @pulldotfun ▪️ @gachasports ▪️ @Artifacte_inc ▪️ @BAXUSco Which project is bringing the most innovation to onchain collectibles? #Solana #SOL #RWA #TCG #Collectibles",
+      "created_at": "2026-12-06T04:00:02.000Z",
       "likes": 35,
-      "reposts": 1,
-      "replies": 1,
-      "quotes": 1,
-      "topic": "pack opening / mainstream",
-      "why_it_matters": "A kid's $7 Walmart fat pack turned into an autograph. Retail pull stories like this travel well outside crypto. The account uses investment framing, so don't copy its tone."
+      "reposts": 4,
+      "replies": 7,
+      "quotes": 2,
+      "topic": "Solana collectibles landscape",
+      "why_it_matters": "92k-follower Solana account listed 10 collectibles projects and did not include Solflare Packs."
     },
     {
-      "url": "https://x.com/ebayguruEric/status/2129065888473293251",
-      "author_handle": "@ebayguruEric",
-      "text": "2026 Topps Gilded Collection Hobby Box Rip 👀 https://t.co/qqIe4iZVxO",
-      "created_at": "2026-12-05T04:10:38Z",
-      "likes": 84,
-      "reposts": 3,
-      "replies": 9,
-      "quotes": 0,
-      "topic": "trending format: box rip",
-      "why_it_matters": "Simple box-rip video from a sports card seller got 84 likes. Short rip clips keep working as a format."
-    },
-    {
-      "url": "https://x.com/OripaOnChain/status/2128885956023611412",
-      "author_handle": "@OripaOnChain",
-      "text": "One in four. PSA says 27% of the 1st Edition Neo Genesis Lugias sent in for grading this year were altered. From Europe, 45%. Recoloured edges, trimming, rebacking, chemical treatment. Buying one raw? Check every edge before you pay. #PokemonTCG #PokemonCards #PSA https://t.co/AzCHvam9RD",
-      "created_at": "2026-12-04T16:15:39Z",
-      "likes": 6,
+      "url": "https://x.com/BritBratTV7/status/2129239796933706127",
+      "author_handle": "@BritBratTV7",
+      "text": "Reminder: Pokémon TCG Flowing Fists is already loaded onto Best Buy! #BestBuyAffilite We're primarily waiting for the Booster Box invitation to go live, but you can browse the upcoming products below. Booster Box: https://t.co/wzzew8Qt6v ETB: https://t.co/MJEkyrpD79 3-Pack https://t.co/ve21T4jNe4",
+      "created_at": "2026-12-05T15:41:41.000Z",
+      "likes": 25,
       "reposts": 1,
       "replies": 1,
       "quotes": 0,
-      "topic": "pain point: fakes",
-      "why_it_matters": "PSA says 27% of 1st Edition Neo Genesis Lugias sent in this year were altered. Fakes and tampering are a strong reason to buy already-graded, vaulted cards."
+      "topic": "retail access pain",
+      "why_it_matters": "New Pokémon set on Best Buy, with fans waiting for an invite to buy the booster box. Invite-only retail keeps frustrating collectors."
     }
   ],
   "competitor_news": [
     {
-      "project": "OpenSea / Collector Crypt",
-      "headline": "OpenSea launches Pack Rips on Base, powered by Collector Crypt: rip on web or mobile, see friends' pulls in a feed, list pulls, sell back instantly or ship",
-      "url": "https://x.com/opensea/status/2128917251697119386",
-      "date": "2026-12-04"
+      "project": "watch.fun",
+      "headline": "Launched the first spot gold gacha on Solana, 1g to 100g of real gold, redeemable",
+      "url": "https://x.com/watchdotfun/status/2129203992035242395",
+      "date": "2026-12-05"
     },
     {
-      "project": "Renaiss",
-      "headline": "Users can now choose to keep a pulled card after 24 hours instead of waiting the full 72; the buyback offer still applies",
-      "url": "https://x.com/renaissxyz/status/2129138717617238322",
-      "date": "2026-12-05"
+      "project": "watch.fun",
+      "headline": "First gold grail pulled within a day of launch",
+      "url": "https://x.com/watchdotfun/status/2129436168618127710",
+      "date": "2026-12-06"
     },
     {
       "project": "Courtyard",
-      "headline": "Per @nerdcave77, a collector pulled a 1999 1st Edition Charizard PSA 8 from a $4,999 VIP pack and sold it back to Courtyard (third-party report)",
-      "url": "https://x.com/nerdcave77/status/2128914773467074974",
-      "date": "2026-12-04"
-    },
-    {
-      "project": "Arena Club",
-      "headline": "Philadelphia 76ers starting-five post tagged @ArenaClub (2,014 likes), showing Arena Club's NBA team sponsorship reach",
-      "url": "https://x.com/sixers/status/2128995503081947593",
+      "headline": "PSA 8 1st Edition Charizard pulled from a $4,999 pack; post asks hold or take buyback (value framing)",
+      "url": "https://x.com/Courtyard_io/status/2129319846890586588",
       "date": "2026-12-05"
     },
     {
-      "project": "Binance Wallet / Renaiss",
-      "headline": "Free gacha gas fees plus a 50,000 USDT reward pool campaign (community post)",
-      "url": "https://x.com/WhiteBlackimoh/status/2128790973920731605",
-      "date": "2026-12-04"
+      "project": "Renaiss",
+      "headline": "Celebrated one year with a community pack-opening meetup at Binance Blockchain Week in Bangkok",
+      "url": "https://x.com/renaissCLTB/status/2129153820450083105",
+      "date": "2026-12-05"
     },
     {
-      "project": "Courtyard / gacha market",
-      "headline": "Third-party tracker says Courtyard daily gacha volume rose from $1.32M avg to $1.60M after BTC's Dec 3 drop; Beezie fell (unverified)",
-      "url": "https://x.com/Marki_exo/status/2128905666420994385",
-      "date": "2026-12-04"
+      "project": "Disney Pinnacle",
+      "headline": "Fan account reports 10,522 new users in the first 5 days of December via Disney+ Perks free pin (unverified)",
+      "url": "https://x.com/vevefanz/status/2129336962893103249",
+      "date": "2026-12-05"
+    },
+    {
+      "project": "NBA Top Shot",
+      "headline": "Origins drop on Wednesday 9 Dec with new Mythic Motion /25s and Skyline 1/1s",
+      "url": "https://x.com/NBATopShot/status/2129327434872889513",
+      "date": "2026-12-05"
+    },
+    {
+      "project": "Qpack",
+      "headline": "New Solana pack opener launched: one graded card per pack from the Collector Crypt vault",
+      "url": "https://x.com/useqpack/status/2129332516326944851",
+      "date": "2026-12-05"
+    },
+    {
+      "project": "OpenSea Pack Rips",
+      "headline": "User posted a video of his OpenSea $25 Pokémon pack rips and started a chat group",
+      "url": "https://x.com/Metaleroz/status/2129372087043133748",
+      "date": "2026-12-06"
     }
   ],
   "solflare_mentions": [
     {
-      "url": "https://x.com/TheRealEmko_/status/2128786128572444886",
-      "author_handle": "@TheRealEmko_",
-      "text": "GM Solana, somehow I pulled this from @solflare packs 😭 How is it possible? https://t.co/k4RAf7ysyM [author is Solflare marketing/community staff]",
+      "url": "https://x.com/doqo_sol/status/2129294292879630539",
+      "author_handle": "@doqo_sol",
+      "text": "One Piece $50 @solflare pack GUESS WHAT I PULLED https://t.co/usezXqjnvI [author co-leads Solflare Dojo]",
       "sentiment": "positive",
-      "likes": 40
+      "likes": 44
     },
     {
-      "url": "https://x.com/hyperstrike/status/2128832889337123136",
+      "url": "https://x.com/hyperstrike/status/2129250334140764448",
       "author_handle": "@hyperstrike",
-      "text": "Just rip @solflare packs💛 https://t.co/Xi5oIrqPcU",
+      "text": "What is bro filming👀 Just rip @solflare packs💛 https://t.co/9uKFOn34s0",
       "sentiment": "positive",
-      "likes": 20
+      "likes": 15
     },
     {
-      "url": "https://x.com/diegoarmandoAD/status/2128817885598400623",
-      "author_handle": "@diegoarmandoAD",
-      "text": "Common? COMMON GRAIL on my @solflare packs 💛 https://t.co/GnoibO4DnY [author is a Solflare Ambassador]",
-      "sentiment": "positive",
-      "likes": 11
-    },
-    {
-      "url": "https://x.com/incognitochucks/status/2128834368047038650",
-      "author_handle": "@incognitochucks",
-      "text": "Did you Rip a @solflare pack already ? https://t.co/SJbmJMLYRe",
+      "url": "https://x.com/0x_invisible/status/2129150079172821048",
+      "author_handle": "@0x_invisible",
+      "text": "Day 5/31 of manifesting a @solflare Pack landing in my wallet. I don't know who's sending it yet, but I trust the process. Solflare, let the pack magic find me. https://t.co/yPWBZAERGx https://t.co/zrrMriJQph",
       "sentiment": "positive",
       "likes": 10
     },
     {
-      "url": "https://x.com/Bie_web3/status/2129093415204012317",
-      "author_handle": "@Bie_web3",
-      "text": "Starting my Weekend by Ripping a @solflare Starter pack you should too… Have a fun filled weekend ahead 🫶 https://t.co/d1B8TSak2B https://t.co/NY9qx03mfN [author is a Solflare Guardian]",
+      "url": "https://x.com/SolflareBifrost/status/2129181819287572564",
+      "author_handle": "@SolflareBifrost",
+      "text": "It's the weekend. Start it by ripping a @solflare pack! powered by @Collector_Crypt . https://t.co/j1hYuwshot [Solflare community account]",
       "sentiment": "positive",
-      "likes": 6
+      "likes": 7
     },
     {
-      "url": "https://x.com/kryptdou_/status/2129119373868540108",
-      "author_handle": "@kryptdou_",
-      "text": "I've been \"Common Daly\" for way too long. Today I ripped a Pokémon gacha pack straight from my @solflare, hoping for an EPIC… You already know how this ends 😭 Digital collectibles, ripped right inside your wallet. Open Solflare and rip a pack 👇 Powered by @Collector_Crypt https://t.co/a8bBNIc2QY [author co-leads @SolflareBifrost]",
-      "sentiment": "positive",
-      "likes": 5
-    },
-    {
-      "url": "https://x.com/oldmanstillcan/status/2128938737312858245",
-      "author_handle": "@oldmanstillcan",
-      "text": "@incognitochucks @solflare @solana @SolflareEmpire I ripped my 1st pack ever the other day. https://t.co/8Rf5AP5TFC",
+      "url": "https://x.com/AllanChrs/status/2129289259026968915",
+      "author_handle": "@AllanChrs",
+      "text": "Ripped an absolute banger from @Solflare Packs 🔥 PSA 9 | 2016 #107 Full Art/Volcanion EX PSA 9 XY Steam Siege Pokemon Hunt for your grail: https://t.co/UDuywGSFBg #sfpacks",
       "sentiment": "positive",
       "likes": 0
     },
     {
-      "url": "https://x.com/1zeeth/status/2128971068387823984",
-      "author_handle": "@1zeeth",
-      "text": "@XGinsu @Collector_Crypt do ripping packs on solflare not give you this Airdrop ? 😣 afterall Solflare is using their tek",
+      "url": "https://x.com/duduh72/status/2129460970267484464",
+      "author_handle": "@duduh72",
+      "text": "@ComRifi @solflare Those mystery packs with Apple Pay too? What a combo? [asks about Apple Pay with packs]",
       "sentiment": "neutral",
-      "likes": 0
+      "likes": 1
     }
   ],
   "new_creators": [
     {
-      "handle": "@EsportsValen",
-      "url": "https://x.com/EsportsValen",
-      "followers": 25445,
-      "segment": "Pokémon seller and content creator",
+      "handle": "@BritBratTV7",
+      "url": "https://x.com/BritBratTV7",
+      "followers": 15499,
+      "segment": "Pokémon collector / restock and openings",
       "crypto_friendly": "unknown",
-      "reason": "Asked if PSA grades harsher lately and got 20 replies; runs Pokémon card channels. Good fit for an already-graded angle."
+      "reason": "15k followers, posts Pokémon product drops and openings. Mainstream collector audience."
     },
     {
-      "handle": "@k3nzoteruya",
-      "url": "https://x.com/k3nzoteruya",
-      "followers": 57205,
-      "segment": "Illustrator, lapsed Pokémon fan",
+      "handle": "@OPTCGAlert",
+      "url": "https://x.com/OPTCGAlert",
+      "followers": 16447,
+      "segment": "One Piece TCG restock and deal alerts",
       "crypto_friendly": "unknown",
-      "reason": "Opened Pokémon booster packs for the first time in 14 years. Mainstream, nostalgia-driven audience."
+      "reason": "16k followers, One Piece deal alerts. Good fit for One Piece packs."
     },
     {
-      "handle": "@KomariLoL",
-      "url": "https://x.com/KomariLoL",
-      "followers": 2020,
-      "segment": "Twitch / League of Legends streamer",
+      "handle": "@Neat_Rips",
+      "url": "https://x.com/Neat_Rips",
+      "followers": 2489,
+      "segment": "Sports and Pokémon hobby commentator",
       "crypto_friendly": "unknown",
-      "reason": "Posted pulls from their first Pokémon pack opening ever. Gaming streamer who is new to packs."
+      "reason": "Grading-fee rant got 103 likes and 32 replies. Voice of collector pain on grading."
     },
     {
-      "handle": "@junkwaxsal",
-      "url": "https://x.com/junkwaxsal",
-      "followers": 1753,
-      "segment": "Retro pack opener, card shop owner",
+      "handle": "@ProfPokeQuant",
+      "url": "https://x.com/ProfPokeQuant",
+      "followers": 1918,
+      "segment": "Pokémon market data analyst",
       "crypto_friendly": "unknown",
-      "reason": "Opens old junk-wax packs on camera (62 likes on a 1987 Topps pack). Fun, low-stakes rip format."
+      "reason": "PhD data scientist posting Pokémon price models. Credible, non-hype voice."
     },
     {
-      "handle": "@ebayguruEric",
-      "url": "https://x.com/ebayguruEric",
-      "followers": 4878,
-      "segment": "Sports card seller, box ripper",
-      "crypto_friendly": "unknown",
-      "reason": "Topps Gilded hobby box rip got 84 likes. Sports-card angle for future categories."
-    },
-    {
-      "handle": "@NotSoEasyMoney",
-      "url": "https://x.com/NotSoEasyMoney",
-      "followers": 149748,
-      "segment": "Trader and streamer, rips packs on stream",
+      "handle": "@Ezquire",
+      "url": "https://x.com/Ezquire",
+      "followers": 5255,
+      "segment": "Sports and entertainment law creator, One Piece collector",
       "crypto_friendly": "yes",
-      "reason": "149k followers; ripping packs on stream with OpenSea and building a giveaway tool. Trader framing, so check tone before any partnership."
+      "reason": "Already uses Courtyard for $25 One Piece pulls. Crypto-friendly collector."
+    },
+    {
+      "handle": "@Metaleroz",
+      "url": "https://x.com/Metaleroz",
+      "followers": 1849,
+      "segment": "Crypto art collector trying pack rips",
+      "crypto_friendly": "yes",
+      "reason": "Posted a video of OpenSea Pack Rips and started a group chat. Open to trying new pack apps."
     }
   ],
   "post_ideas": [
     {
-      "idea": "First pack in years: nostalgia prompt, riding posts from people opening Pokémon packs again after a long break",
-      "draft_copy": "When was the last time you opened a pack? Tell us what you pulled. Or try a free demo pack in Solflare.",
+      "idea": "Grading pain, plain answer: cards are already graded",
+      "draft_copy": "No grading queue. No waiting months. Every card in Solflare Packs is already graded by PSA or Beckett. Open a pack and see it right away.",
       "needs_legal_check": false
     },
     {
-      "idea": "Already graded: answer the PSA wait and harsh-grading talk without naming anyone",
-      "draft_copy": "No grading queue. No waiting months. Every card in Solflare Packs is already graded by PSA or Beckett.",
+      "idea": "Holiday sold-out frustration, pointing to the free demo",
+      "draft_copy": "Still waiting for an invite to buy a booster box? Try a free demo pack in Solflare. Real graded cards, opened in your wallet. 18+.",
       "needs_legal_check": false
     },
     {
-      "idea": "Sold out again: light reply to the Costco and retail sell-out frustration",
-      "draft_copy": "Sold out again? No line here. Open a pack of real graded cards right in your wallet.",
+      "idea": "'Guess what I pulled' format from the community",
+      "draft_copy": "One Piece pack. One graded card inside. Guess what we pulled 👇",
       "needs_legal_check": false
     }
   ],
-  "sources_note": "X full-archive search via Grok Bot's X tools, window 2026-12-04 09:00 UTC to 2026-12-05 09:00 UTC (about 30 queries: packs, breaks, competitors, Solflare, pain points, payments, OpenSea). Engagement numbers are as returned by X at collection time. Competitor figures from third-party posts are unverified. Payments talk was thin: no notable card, Apple Pay or Google Pay posts for collectibles beyond a Rarible card sign-up comment and OpenSea users mentioning one-click SOL-to-Base swaps. Spam, giveaway farms and off-topic 'gacha game' and 'courtyard' results were skipped."
+  "sources_note": "X search via the x connector (search_posts_all), window 2026-12-05 09:10 UTC to 2026-12-06 09:15 UTC, 18 queries across packs, phygital competitors, Solflare mentions, pain points, payments and creators. Engagement and follower counts as returned by X at scan time. Payments queries mostly returned crypto card promos and referral farms, so none were included. Third-party figures are marked unverified. Spam, giveaways and NSFW skipped."
 }
