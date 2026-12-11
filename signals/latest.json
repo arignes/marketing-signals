@@ -1,294 +1,324 @@
 {
-  "generated_at": "2026-12-10T10:20:00+01:00",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11T10:10:07+01:00",
+  "date": "2026-12-11",
   "status": "ok",
   "window_hours": 24,
-  "summary": "Pack fatigue was the big talk: @CrypSaf's \"nobody needs your 27th Pokémon casino\" post got 287 likes and 156 replies, and @FB_WSB said he'll review 185 digital pack platforms on odds, buyback, shipping and support. Rosentica launched Solana Gacha Wrapped 2026, and several collectors shared theirs, some naming Solflare packs in their top 3. Courtyard pushed a $125 Grinch Pack, ripsterhq launched One Piece packs, and retail stayed chaotic with Pokémon Center bundle queues, bots and scalpers. Solflare Packs mentions were small and positive, plus one count of 216 Solflare pack opens in 24h.",
+  "summary": "Courtyard had the biggest post of the day: its \"Mountain lion encounter, but make it a card\" meme got 1,303 likes. It also showed off what it calls the biggest One Piece pull in its history, from a $2,500 pack. Collector Crypt launched an Otaku Anime Gacha with Gundam, Union Arena and Dragon Ball Z cards, and @openaisi said 98.5% of Collector Crypt packs opened Nov 30 to Dec 6 were sold straight back. Retail is still tight: @PokeTCGAlerts flagged a big Target Pokémon drop for today, and collectors keep saying packs are sold out everywhere. Solflare Packs talk was positive, led by the SOLYD Store case draw and people sharing pulls.",
   "top_posts": [
     {
-      "url": "https://x.com/CrypSaf/status/2130637448627495365",
-      "author_handle": "@CrypSaf",
-      "text": "Ok listen\n\nThe market is already oversaturated with packs & gacha\n\nIf you're building something and your main edge is \"gacha\"\n\nStop. Or I'll shove the pack up your a$$\n\nNobody needs your 27th Pokémon casino\n\n- Jupiter: packs\n- Moonshot: packs\n- OpenSea: packs\n- Pumpfun: packs\n- Binance Wallet: packs\n- Trust Wallet: packs\n\n+20 more apps doing the exact same shit\n\nSame packs, same supplier, different logo\n\nThe final form of crypto is opening Pokémon cards\n\nCrazy ...",
-      "created_at": "2026-12-09T12:15:27.000Z",
-      "likes": 287,
-      "reposts": 7,
-      "replies": 156,
-      "quotes": 6,
-      "topic": "gacha saturation",
-      "why_it_matters": "Big pushback on copy-paste pack apps (same supplier, different logo). We need a clear reason to pick us beyond 'packs'."
-    },
-    {
-      "url": "https://x.com/FB_WSB/status/2130732054828700129",
-      "author_handle": "@FB_WSB",
-      "text": "The digital repack industry needs a reality check.\n\nSome people believe these platforms are the future of collecting. Others believe the entire industry is a scam.\n\nInstead of blindly defending or attacking the industry, I'm going to review every digital pack platform I can find.\n\nNo company should be above criticism, regardless of its popularity, marketing budget, partnerships or reputation.\n\nI'll be evaluating:\n\n- Pack pricing and expected value\n- Transparency and advertised odds\n- Accuracy of card valuations\n- Instant buyback rates\n- Withdrawal and redemption policies\n- Shipping costs and delivery times\n- Customer support\n- Overall user experience\n\nHere's my current list of 185 platforms, brands and digital pack products:\n\nDigital pack platforms:\n\n1. Tilt Rips\n2. Courtyard\n3. Collector Crypt\n4. Arena Club\n5. Phygitals\n6. Trove dot xyz\n7. GEMINT\n8. Gotya\n9. NettyWorth\n10. Packly\n11. Packz\n12. Shiny\n13. Beezie\n14. Bonkuji\n15. Pull dot Fun\n16. Gacha\n17. Gacha Sports\n18. MNSTR\n19. Rip Station\n20. ClutchPacks\n21. Slabz\n22. Slab Dynasty\n23. Vaultr\n24. Pullmarket\n25. Glyde Collectibles\n26. CrownCards\n27. RIPZ\n28. Ripit\n29. ONE Arena\n30. KIMJI\n31. LastPack\n32. Packs dot com\n33. Packed\n34. Pullz\n35. Let's GO\n36. CatchBack Cards\n37. MintPull\n38. Fast Rips\n39. Gemma Cards\n40. Godpack\n41. Riply\n42. RipRip\n43. YourGrails\n44. OnchainTCG\n45. DYLI\n46. Deadstock\n47. Hyper Rips\n48. Renaiss\n49. Pullbox\n50. Packy\n51. Party Rips\n52. Stadium Vault\n53. The Collectibles\n54. Reveal Vault\n55. WOW Rips\n56. Vaultd\n57. Slab\n58. OpenThatPack\n59. BOXED\n60. Rips by Triumph\n61. SAJA\n62. Cardinal\n63. GalaxyGrails\n64. Grailed\n65. PackLab\n66. Collectify\n67. CardBox\n68. Pullfox\n69. RIP dot FUN\n70. Just Rip It\n71. GachaBox\n72. Lucky Rips\n73. BlockRips\n74. Streaks\n75. MrLoot\n76. ComicBook HQ\n77. GrailCart\n78. Grails dot gg\n79. CardOutpost\n80. EpicPull\n81. Gacha dot win\n82. Gacha Grails\n83. PocketPull\n84. ShinyCatch\n85. HoloHunt\n86. HOLO Gacha\n87. Ripprz\n88. Ripz Club\n89. Rip Club\n90. Ripster\n91. RIPSZN\n92. Rippings\n93. RipBase\n94. Rips dot com\n95. RipVault\n96. TCGBoxes\n97. TCGWin\n98. Pull Empire\n99. REVL\n100. CARDZ\n101. Blez Online\n102. Accolades Rips\n103. UltraRare\n104. LootCase\n105. PackQuezt\n106. Graded\n107. Graded World\n108. Lootbeat\n109. NextRare\n110. Pull Arena\n111. Raflux\n112. Collect dot rip\n113. NeoVault\n114. Moonshot Collect\n115. Tria Gacha\n116. Craziest\n117. Modo Rips\n118. RIPVault Malaysia\n119. RIPVault Canada\n120. Mipack\n121. GameStop Power Packs\n122. Fanatics Live\n123. Drip\n124. Magic Eden\n125. Jupiter\n126. Solflare\n127. Rarible\n128. Crypto dot com\n129. OG dot com\n130. PrizePicks\n131. Underdog\n132. Collectibles dot com\n133. Collektr\n134. Pickem\n135. Coverd\n136. Misprint\n137. Betr\n138. OpenSea\n139. Trust Wallet\n140. Upper Deck e-Pack\n\nJapanese and international Oripa platforms:\n\n141. DOPA\n142. Clove\n143. GachaJP\n144. Japan TCG Center\n145. Ex-toreca\n146. Orikuji\n147. Oripa One\n148. Pocketcross\n149. Iris TCG\n150. Penguin Gacha\n151. Oripanda\n152. POCHIORIPA\n153. Oripa Ace\n154. TORA Oripa\n155. MEGA Oripa\n156. Pokepa365\n157. Karakuri Oripa\n158. RAM\n159. ACES ORIPA\n160. Oripa MAX\n161. Oripa City\n162. Oripa Stadium\n163. Oripa Nuts\n164. Oripa Yes\n165. Oripa Freaks\n166. VOLT Oripa\n167. Assemble Oripa\n168. Gacha Gacha Market\n169. OriPoke\n170. Oripa Base\n171. RUSH Oripa\n172. Oripa Expo\n173. Oripaku\n174. Oripa dot xyz\n\nMystery box and alternative pack platforms:\n\n175. Crown Rips\n176. Courtside\n177. MyPrize\n178. Rich Rips\n179. S Sweeps Cards\n180. PackDraw\n181. HypeDrop\n182. Royale dot GG\n183. HapaBox\n184. NFW\n185. JemLit\n\nHaving a massive advertising budget doesn't make you the best platform.  Losing money opening packs doesn't automatically make a platform a scam.\n\nLet's separate the facts from the emotional arguments.\n\nThe companies doing things right deserve recognition, and those doing things wrong deserve to be called out.\n\nIf I'm missing a platform, tag them below.\n\nWhich platform are you most interested in seeing put under the microscope?",
-      "created_at": "2026-12-09T18:31:23.000Z",
-      "likes": 171,
-      "reposts": 18,
-      "replies": 63,
-      "quotes": 8,
-      "topic": "digital repack reviews",
-      "why_it_matters": "A public review of 185 pack platforms on odds, buyback, shipping and support. Good chance to show our odds and 72h sell-back clearly."
-    },
-    {
-      "url": "https://x.com/Courtyard_io/status/2130727194431533310",
+      "url": "https://x.com/Courtyard_io/status/2131065519948411139",
       "author_handle": "@Courtyard_io",
-      "text": "POV: buying a Pokémon pack in 1999 https://t.co/n3jdsJzUh6",
-      "created_at": "2026-12-09T18:12:04.000Z",
-      "likes": 127,
-      "reposts": 10,
-      "replies": 9,
-      "quotes": 5,
-      "topic": "competitor content / nostalgia",
-      "why_it_matters": "Courtyard's simple nostalgia POV post got 127 likes. Light, non-launch format that works."
+      "text": "Mountain lion encounter, but make it a card https://t.co/UBnlLTACaf",
+      "created_at": "2026-12-10T16:36:27.000Z",
+      "likes": 1303,
+      "reposts": 133,
+      "replies": 24,
+      "quotes": 11,
+      "topic": "competitor content format",
+      "why_it_matters": "Courtyard's biggest post in the window. A funny meme with no sales pitch. Good format to borrow for light posts."
     },
     {
-      "url": "https://x.com/WaxMetrix/status/2130878858995872157",
-      "author_handle": "@WaxMetrix",
-      "text": "2026 Topps Chrome Update \"Oh So Deep\" Dive\n\nI love these massive releases. Even if I don't plan to go hard in buying them, at a minimum they provide me with a lot to offer in the way of analysis. And this one is about as massive as it gets.\n\nChrome Update should be one of the https://t.co/1Vh2EeVe0D",
-      "created_at": "2026-12-10T04:14:44.000Z",
-      "likes": 133,
-      "reposts": 16,
-      "replies": 14,
+      "url": "https://x.com/PokeTCGAlerts/status/2131216217943724115",
+      "author_handle": "@PokeTCGAlerts",
+      "text": "Target Pokémon TCG In-Store Drop TOMORROW! 🚨\n\nTomorrow (12/11) is the first of TWO planned Pokémon TCG drops at Target this week, and based on the pallets we've seen so far, it's looking like a BIG one!\n\nHere's what we're expecting to see:\n\n30th Celebration:\n- Greninja ex Box: $29.99 (MSRP $21.99)\n- Binder Collection: $39.99 (MSRP $31.99)\n- Mew Figure Collection: $39.99 (MSRP $29.99)\n- Mewtwo Figure Collection: $39.99 (MSRP $29.99)\n- Ditto Premium Collection: $49.99 (MSRP $39.99)\n- 4-Pack ex Tin: $24.99 (MSRP $21.99)\n- 5-Pack Tin: $29.99\n- Mini Tin: $12.99 (MSRP $9.99)\n\nDelta Reign:\n- Elite Trainer Box: $59.99 (MSRP $49.99)\n- Booster Bundle: $31.99 (MSRP $26.94)\n- Sleeved Booster Pack: $4.99 (MSRP $4.49)\n\nOther Pokémon TCG Products:\n- Unova Heavy Hitters Premium Collection: $79.99 (MSRP $59.99)\n- Cynthia's Garchomp ex Premium Collection: $44.99 (MSRP $39.99)\n- First Partner Illustration Collection Series 3: $17.99 (MSRP $14.99)\n- Ascended Heroes Tech Sticker Collection: $19.99 (MSRP $15.99)\n- Destined Rivals 3-Pack Blister: $14.99 (MSRP $13.99)\n- Mega Greninja ex League Battle Deck (Price not confirmed, but MSRP is $29.99)\n\nOne Piece TCG:\n- Shanks & Benn.Beckman Illustration Box IB-10: $23.99 (MSRP $22.99)\n- Vinsmoke Sanji & Charlotte Pudding Illustration Box IB-09: $23.99 (MSRP $22.99)\n\nAdditional information:\n- Replenishment pallets are expected at most Target locations\n- Products are expected to be available at store opening\n- Target's holiday hours are in effect, with most locations opening at 7AM LOCAL TIME\n- Purchase limits are typically 1-2 per SKU, depending on location\n\nTomorrow is also the official release date for the Mega Greninja ex League Battle Deck and the two One Piece Illustration Boxes. Please remember that the Greninja deck does NOT contain any booster packs!\n\nAs a reminder, additional pallet displays are planned for select Target locations on Sunday, December 13th!\n\nPLEASE NOTE: Not every location will receive every product listed above. Product selection, inventory quantities and purchase limits will vary by location. Prices are provided for reference\n\nGood luck to everyone heading out tomorrow morning!\n\n#PokemonTCG",
+      "created_at": "2026-12-11T02:35:17.000Z",
+      "likes": 318,
+      "reposts": 13,
+      "replies": 10,
+      "quotes": 4,
+      "topic": "retail drops",
+      "why_it_matters": "Target in-store Pokémon drop today. Alert posts like this get saved a lot (174 bookmarks). Shows how hard retail drops are to follow."
+    },
+    {
+      "url": "https://x.com/Antknee42/status/2131069979269149161",
+      "author_handle": "@Antknee42",
+      "text": "Sports cards can be so fun to open sometimes (especially when all the Bandai games are sold out everywhere all the time)\n\nI recorded this because the pack felt different...good thing! https://t.co/M6vJWTs1WN",
+      "created_at": "2026-12-10T16:54:11.000Z",
+      "likes": 196,
+      "reposts": 2,
+      "replies": 16,
+      "quotes": 1,
+      "topic": "pack openings / sold out",
+      "why_it_matters": "Fun pack-opening video that also jokes Bandai games are always sold out. The joy of ripping next to retail frustration."
+    },
+    {
+      "url": "https://x.com/lilybrodi/status/2131190130602082444",
+      "author_handle": "@lilybrodi",
+      "text": "nothing beats spending $1K on pokémon cards just to pull your $60 chase card 🩷 https://t.co/7tQVoFzX96",
+      "created_at": "2026-12-11T00:51:37.000Z",
+      "likes": 117,
+      "reposts": 6,
+      "replies": 29,
       "quotes": 2,
-      "topic": "sports packs / releases",
-      "why_it_matters": "Topps Chrome Update is a big sports release. Sports wax rippers are talking about it."
+      "topic": "pack openings",
+      "why_it_matters": "Self-aware joke about spending a lot and pulling a cheap chase card. Relatable collector humor."
     },
     {
-      "url": "https://x.com/ONEPIECE_tcg_EN/status/2130881195751747934",
-      "author_handle": "@ONEPIECE_tcg_EN",
-      "text": "[Illustration Box Vol. 9]\nFeaturing two exclusive promotional cards with brand-new illustrations, plus four booster packs from OP-17 and OP-18, this box is a great addition to any ONE PIECE Card Game collection!\n\nReleases in the US on December 11, 2026!\nhttps://t.co/UXWPThoYx4 https://t.co/ubUY92rzDE",
-      "created_at": "2026-12-10T04:24:01.000Z",
+      "url": "https://x.com/solflare/status/2131077004661575729",
+      "author_handle": "@solflare",
+      "text": "A little December bonus.\n\nBuy a @SOLYD_STORE case for your Seeker or iPhone and you’re automatically in the weekly draw for Solflare Packs.\n\nWinners every Thursday at 3 PM UTC.\n\nGrab your case and get in the draw ↓ https://t.co/kpayIIpWoS",
+      "created_at": "2026-12-10T17:22:06.000Z",
+      "likes": 117,
+      "reposts": 27,
+      "replies": 22,
+      "quotes": 5,
+      "topic": "Solflare Packs",
+      "why_it_matters": "Solflare's own post about the SOLYD Store December draw for Solflare Packs. Got picked up by other accounts."
+    },
+    {
+      "url": "https://x.com/Collector_Crypt/status/2131044085192376359",
+      "author_handle": "@Collector_Crypt",
+      "text": "Introducing the Otaku Anime Gacha.\n\nFeaturing cards from Gundam, Union Arena, Dragon Ball Z, and more of your favorite anime franchises.\n\nThere’s something for everyone. Start collecting today. https://t.co/UCObZyHFr0",
+      "created_at": "2026-12-10T15:11:17.000Z",
       "likes": 86,
-      "reposts": 7,
-      "replies": 4,
-      "quotes": 1,
-      "topic": "One Piece product",
-      "why_it_matters": "Official One Piece Illustration Box Vol. 9 news. One Piece fans are active right now."
+      "reposts": 9,
+      "replies": 8,
+      "quotes": 2,
+      "topic": "competitor news",
+      "why_it_matters": "Collector Crypt added an anime gacha (Gundam, Union Arena, Dragon Ball Z), moving beyond Pokémon."
     },
     {
-      "url": "https://x.com/MrGreenity/status/2130616311986434498",
-      "author_handle": "@MrGreenity",
-      "text": "What if there was a wallet that makes ripping Pokemon packs so easy that even a child could use it? https://t.co/Wco6NAbqem",
-      "created_at": "2026-12-09T10:51:28.000Z",
-      "likes": 75,
-      "reposts": 12,
-      "replies": 32,
-      "quotes": 1,
-      "topic": "Solflare Packs / creator",
-      "why_it_matters": "Creator post framing a wallet that makes ripping packs easy. 32 replies, fits the mainstream story."
-    },
-    {
-      "url": "https://x.com/Rosentica/status/2130699412250714126",
-      "author_handle": "@Rosentica",
-      "text": "Introducing Solana Gacha Wrapped 2026 🎁\n\nEnter the Arena and relive your year in pulls across the Top Gacha platforms on @Solana! \n\nGenerate yours below 👇 https://t.co/aeTQiLU1k0",
-      "created_at": "2026-12-09T16:21:41.000Z",
-      "likes": 53,
-      "reposts": 12,
-      "replies": 20,
-      "quotes": 7,
-      "topic": "trending format",
-      "why_it_matters": "Gacha Wrapped is spreading: people post their year in pulls. Recap format is hot this week."
-    },
-    {
-      "url": "https://x.com/Falinxie_/status/2130736984390029377",
-      "author_handle": "@Falinxie_",
-      "text": "So Pokemon Center bundled this TCG drop with other products and I actually like that idea.\n\nBundle the TCG items with expensive stuff that scalpers will struggle to sell.\n\nDo home good items next please!! Mugs, rugs, wall art!!",
-      "created_at": "2026-12-09T18:50:58.000Z",
-      "likes": 11,
-      "reposts": 0,
-      "replies": 1,
+      "url": "https://x.com/reignonx_/status/2131248474167382070",
+      "author_handle": "@reignonx_",
+      "text": "biggest pulls in onchain gacha right now, smallest to biggest.\n\n$4.1k chansey on beezie → $240k snorlax on collector crypt.\n\nreal question: how many of these do you think got sold back? and which one would you have kept?\n\nplatforms, drop your biggest pull of the month below ⤵ https://t.co/CoHKNB8TKL",
+      "created_at": "2026-12-11T04:43:27.000Z",
+      "likes": 76,
+      "reposts": 9,
+      "replies": 64,
       "quotes": 0,
-      "topic": "retail / scalpers",
-      "why_it_matters": "Pokémon Center bundled TCG with pricier items to fight scalpers. Retail pain is still a daily topic."
+      "topic": "onchain gacha pulls",
+      "why_it_matters": "Ranks big onchain gacha pulls and asks how many got sold back. 64 replies, so people like comparing pulls."
+    },
+    {
+      "url": "https://x.com/openaisi/status/2131102237569290498",
+      "author_handle": "@openaisi",
+      "text": "i wanted to see how many people actually keep the card from a gacha pack and the answer is basically nobody tbh\n\n@Collector_Crypt opened 147,857 packs in the week of nov 30 to dec 6 and 98.5% of them got sold straight back for cash. the median sell back took 14 seconds. only 957 https://t.co/KXUulaZ90V",
+      "created_at": "2026-12-10T19:02:22.000Z",
+      "likes": null,
+      "reposts": null,
+      "replies": null,
+      "quotes": null,
+      "topic": "sell-back behavior",
+      "why_it_matters": "Claims 98.5% of Collector Crypt packs in one week were sold back, median 14 seconds. Most openers treat packs as a quick flip, not collecting."
+    },
+    {
+      "url": "https://x.com/svofshahr/status/2131279068465369189",
+      "author_handle": "@svofshahr",
+      "text": "GM famz !!!\nTGIF, have a productive & fun one y'all\n\nStarting my day flexing my Charmander pull from Solflare Packs\nIt's @solflare packs SZN💛 https://t.co/jTWaS1i46m",
+      "created_at": "2026-12-11T06:45:01.000Z",
+      "likes": 36,
+      "reposts": 2,
+      "replies": 26,
+      "quotes": 0,
+      "topic": "Solflare Packs",
+      "why_it_matters": "Solflare ambassador showing off a Charmander pull from Solflare Packs. Positive, casual flex."
     }
   ],
   "competitor_news": [
     {
-      "project": "Courtyard",
-      "headline": "Launched a $125 Grinch Pack with sneakers and graded basketball cards",
-      "url": "https://x.com/Courtyard_io/status/2130811909406650703",
-      "date": "2026-12-09"
-    },
-    {
-      "project": "Rosentica",
-      "headline": "Launched Solana Gacha Wrapped 2026, a year-in-pulls recap across Solana gacha platforms, with prizes for early users",
-      "url": "https://x.com/Rosentica/status/2130699412250714126",
-      "date": "2026-12-09"
-    },
-    {
-      "project": "Ripster",
-      "headline": "One Piece packs (Gold and Silver) live, with ship-home or sell-back",
-      "url": "https://x.com/ripsterhq/status/2130860052563296403",
-      "date": "2026-12-10"
-    },
-    {
-      "project": "Renaiss",
-      "headline": "RESONANCE PACK goes live 12/11 at 5 PM (per a TCG daily roundup)",
-      "url": "https://x.com/SiNaToDdFelix/status/2130865723216122057",
-      "date": "2026-12-10"
-    },
-    {
-      "project": "Trophy",
-      "headline": "Trophy acquired Tokyo card data platform TCG Terminal (per The Gacha Times No. 29)",
-      "url": "https://x.com/0x_trophy/status/2130592164186833306",
-      "date": "2026-12-09"
-    },
-    {
       "project": "Collector Crypt",
-      "headline": "Third-party count of 24h pack opens: Collector Crypt 8,708, Jupiter 2,837, Trust Wallet 1,964, Solflare 216",
-      "url": "https://x.com/GetVigFox/status/2130591320289009669",
-      "date": "2026-12-09"
+      "headline": "Launched the Otaku Anime Gacha with Gundam, Union Arena and Dragon Ball Z cards",
+      "url": "https://x.com/Collector_Crypt/status/2131044085192376359",
+      "date": "2026-12-10"
+    },
+    {
+      "project": "Courtyard",
+      "headline": "Said a $2,500 pack hit the biggest One Piece pull in Courtyard history",
+      "url": "https://x.com/Courtyard_io/status/2131182433378972104",
+      "date": "2026-12-11"
+    },
+    {
+      "project": "Watch.fun",
+      "headline": "Announced a live session with Collector Crypt for the next day, opening gacha pulls in real time",
+      "url": "https://x.com/watchdotfun/status/2131031806342492227",
+      "date": "2026-12-10"
+    },
+    {
+      "project": "Arena Club",
+      "headline": "Diamond Basketball Spicy Pack live to close Spicy Week, with 20% off a Slab Pack for new users",
+      "url": "https://x.com/ArenaClub/status/2131126894040883327",
+      "date": "2026-12-10"
+    },
+    {
+      "project": "NBA Top Shot",
+      "headline": "New Klay Thompson Top Shot This moment; every $10 of Klay Thompson Moments earns 1 pack",
+      "url": "https://x.com/NBATopShot/status/2131109083935854612",
+      "date": "2026-12-10"
+    },
+    {
+      "project": "GameStop Power Packs",
+      "headline": "Reported to be adding authenticated collectible coins with a $5,000 Neutronium Pack (third-party post)",
+      "url": "https://x.com/ODB123/status/2131080901379437015",
+      "date": "2026-12-10"
+    },
+    {
+      "project": "BONKUJI",
+      "headline": "Solana BONK-ecosystem pack platform opened a shop on Fanatics Collect with Pokémon and One Piece cards (third-party post)",
+      "url": "https://x.com/TCGAuction/status/2131147207394893939",
+      "date": "2026-12-10"
+    },
+    {
+      "project": "DYLI",
+      "headline": "Founder said DYLI has been prepping a launch of digital packs",
+      "url": "https://x.com/scottasbury/status/2131074941743210774",
+      "date": "2026-12-10"
     }
   ],
   "solflare_mentions": [
     {
-      "url": "https://x.com/MrGreenity/status/2130616311986434498",
-      "author_handle": "@MrGreenity",
-      "text": "What if there was a wallet that makes ripping Pokemon packs so easy that even a child could use it? https://t.co/Wco6NAbqem",
+      "url": "https://x.com/svofshahr/status/2131279068465369189",
+      "author_handle": "@svofshahr",
+      "text": "GM famz !!!\nTGIF, have a productive & fun one y'all\n\nStarting my day flexing my Charmander pull from Solflare Packs\nIt's @solflare packs SZN💛 https://t.co/jTWaS1i46m",
       "sentiment": "positive",
-      "likes": 75
+      "likes": 36
     },
     {
-      "url": "https://x.com/MrGreenity/status/2130692252263444882",
-      "author_handle": "@MrGreenity",
-      "text": "I found a cheat code for your credit card balance with kids:\n\n1. Install @solflare on their phone\n2. Make it a multi-sig and private\n3. Top it up monthly\n4. Let them rip packs until they run out of money\n5. If they ask for more remind them who's in charge https://t.co/TCbjskwFBb",
+      "url": "https://x.com/solflare/status/2131077004661575729",
+      "author_handle": "@solflare",
+      "text": "A little December bonus.\n\nBuy a @SOLYD_STORE case for your Seeker or iPhone and you’re automatically in the weekly draw for Solflare Packs.\n\nWinners every Thursday at 3 PM UTC.\n\nGrab your case and get in the draw ↓ https://t.co/kpayIIpWoS",
+      "sentiment": "positive",
+      "likes": 117
+    },
+    {
+      "url": "https://x.com/SOLYD_STORE/status/2131058595966095718",
+      "author_handle": "@SOLYD_STORE",
+      "text": "Packs and Cases are here ✨ \n\nUntil the end of the year, we're giving away @solflare packs next to cases purchased, every single week. https://t.co/U4W5vHrmlp",
+      "sentiment": "positive",
+      "likes": 54
+    },
+    {
+      "url": "https://x.com/hyperstrike/status/2131005996231270787",
+      "author_handle": "@hyperstrike",
+      "text": "You guys know I LOVE ripping packs on Solflare 👀🔥\n\nAnd thanks to @Rosentica, you can now see how many packs I’ve ripped and my total volume!\n\nCurious to see how you stack up against me!? 👀\n\nGO CHECK YOUR WRAPPED BELOW! 👇👇 https://t.co/b6025XEbKw https://t.co/QqGXgLoYt9",
       "sentiment": "positive",
       "likes": 29
     },
     {
-      "url": "https://x.com/AiFlippa/status/2130736625487372767",
+      "url": "https://x.com/vision_harry/status/2131096175000347072",
+      "author_handle": "@vision_harry",
+      "text": "New phone case, and a chance to win a @solflare Pack. \n\nSolflare just teamed up with @SOLYD_STORE for a little December bonus.\n\nHere’s the deal order a case for your Seeker or iPhone and get automatically entered into the weekly draw.\n\nEvery 3 items ordered that week earns you https://t.co/ntcN7Lx0wu https://t.co/SPM96D6EB3",
+      "sentiment": "positive",
+      "likes": 22
+    },
+    {
+      "url": "https://x.com/Mi_Tion111/status/2131139673317671340",
+      "author_handle": "@Mi_Tion111",
+      "text": "My Seeker has been rocking the naked look since day one. \n\nMight be time to give it some drip from @SOLYD_STORE \n\nAnd get a chance to win some @solflare Packs too.\n\nTwo birds, one case? https://t.co/6Y9A4vOZzW https://t.co/72PtnhbpHU",
+      "sentiment": "positive",
+      "likes": 22
+    },
+    {
+      "url": "https://x.com/AiFlippa/status/2131216049727209673",
       "author_handle": "@AiFlippa",
-      "text": "Oh man @Rosentica really just put my whole year on blast 😂\n\n@Collector_Crypt had me the most, BlockRips right behind, and Solflare packs rounded out the top 3.\n\nPokémon Master, and still rippin into 2027. https://t.co/V5nalQ7T9w https://t.co/UMxdVjXXDR",
+      "text": "A @solflare pack a day keeps the bears away. https://t.co/bPIkYCBJ58",
       "sentiment": "positive",
-      "likes": 27
+      "likes": 16
     },
     {
-      "url": "https://x.com/0xbenbottle/status/2130720401277985248",
-      "author_handle": "@0xbenbottle",
-      "text": "I might have opened a few packs this year on @solflare \n\nMy Solana Gacha Wrapped 2026 (to-date):\n\n👑 POKÉMON MASTER\n🎴 1,388 verified pulls\n🏆 $1,487.5 biggest win\n\nWhat kind of collector are you? https://t.co/HQT2szDIAQ https://t.co/4slZahhejj",
+      "url": "https://x.com/doqo_sol/status/2131306775169093927",
+      "author_handle": "@doqo_sol",
+      "text": "what a Rare Friday with @solflare Packs https://t.co/8Ce3ofZ1mB",
       "sentiment": "positive",
-      "likes": 9
+      "likes": 8
     },
     {
-      "url": "https://x.com/0x_invisible/status/2130640028795593168",
+      "url": "https://x.com/0x_invisible/status/2131302271774261416",
       "author_handle": "@0x_invisible",
-      "text": "Day 9/31 of manifesting a @solflare Pack landing in my wallet.\n\nI don't know who's sending it yet, but I trust the process.\n\nSolflare, let the pack magic find me. https://t.co/mjJy0KNOAD https://t.co/QB9aSLo6RZ",
+      "text": "Day 11/31 of manifesting a @solflare Pack landing in my wallet. \n\nI don't know who's sending it yet, but I trust the process. \n\nSolflare, let the pack magic find me. https://t.co/CuFxGfAJpX https://t.co/T6KyDGdGQ3",
       "sentiment": "positive",
-      "likes": 19
-    },
-    {
-      "url": "https://x.com/GetVigFox/status/2130591320289009669",
-      "author_handle": "@GetVigFox",
-      "text": "Same Collector Crypt machines, many front doors. Packs opened in 24h:\n\nCollector Crypt 8,708\n@JupiterExchange 2,837\n@TrustWallet 1,964\nSlabz 700\n@solflare 216\nONE Arena 72\n@MagicEden 11\n\nTrust Wallet's gifting ends tomorrow 10:00 UTC. Which door is yours?\nhttps://t.co/LrTpYlLiyF https://t.co/jyhEzghFGJ https://t.co/PNSFRYAXQG",
-      "sentiment": "neutral",
-      "likes": 1
-    },
-    {
-      "url": "https://x.com/FB_WSB/status/2130732054828700129",
-      "author_handle": "@FB_WSB",
-      "text": "The digital repack industry needs a reality check.\n\nSome people believe these platforms are the future of collecting. Others believe the entire industry is a scam.\n\nInstead of blindly defending or attacking the industry, I'm going to review every digital pack platform I can find.\n\nNo company should be above criticism, regardless of its popularity, marketing budget, partnerships or reputation.\n\nI'll be evaluating:\n\n- Pack pricing and expected value\n- Transparency and advertised odds\n- Accuracy of card valuations\n- Instant buyback rates\n- Withdrawal and redemption policies\n- Shipping costs and delivery times\n- Customer support\n- Overall user experience\n\nHere's my current list of 185 platforms, brands and digital pack products:\n\nDigital pack platforms:\n\n1. Tilt Rips\n2. Courtyard\n3. Collector Crypt\n4. Arena Club\n5. Phygitals\n6. Trove dot xyz\n7. GEMINT\n8. Gotya\n9. NettyWorth\n10. Packly\n11. Packz\n12. Shiny\n13. Beezie\n14. Bonkuji\n15. Pull dot Fun\n16. Gacha\n17. Gacha Sports\n18. MNSTR\n19. Rip Station\n20. ClutchPacks\n21. Slabz\n22. Slab Dynasty\n23. Vaultr\n24. Pullmarket\n25. Glyde Collectibles\n26. CrownCards\n27. RIPZ\n28. Ripit\n29. ONE Arena\n30. KIMJI\n31. LastPack\n32. Packs dot com\n33. Packed\n34. Pullz\n35. Let's GO\n36. CatchBack Cards\n37. MintPull\n38. Fast Rips\n39. Gemma Cards\n40. Godpack\n41. Riply\n42. RipRip\n43. YourGrails\n44. OnchainTCG\n45. DYLI\n46. Deadstock\n47. Hyper Rips\n48. Renaiss\n49. Pullbox\n50. Packy\n51. Party Rips\n52. Stadium Vault\n53. The Collectibles\n54. Reveal Vault\n55. WOW Rips\n56. Vaultd\n57. Slab\n58. OpenThatPack\n59. BOXED\n60. Rips by Triumph\n61. SAJA\n62. Cardinal\n63. GalaxyGrails\n64. Grailed\n65. PackLab\n66. Collectify\n67. CardBox\n68. Pullfox\n69. RIP dot FUN\n70. Just Rip It\n71. GachaBox\n72. Lucky Rips\n73. BlockRips\n74. Streaks\n75. MrLoot\n76. ComicBook HQ\n77. GrailCart\n78. Grails dot gg\n79. CardOutpost\n80. EpicPull\n81. Gacha dot win\n82. Gacha Grails\n83. PocketPull\n84. ShinyCatch\n85. HoloHunt\n86. HOLO Gacha\n87. Ripprz\n88. Ripz Club\n89. Rip Club\n90. Ripster\n91. RIPSZN\n92. Rippings\n93. RipBase\n94. Rips dot com\n95. RipVault\n96. TCGBoxes\n97. TCGWin\n98. Pull Empire\n99. REVL\n100. CARDZ\n101. Blez Online\n102. Accolades Rips\n103. UltraRare\n104. LootCase\n105. PackQuezt\n106. Graded\n107. Graded World\n108. Lootbeat\n109. NextRare\n110. Pull Arena\n111. Raflux\n112. Collect dot rip\n113. NeoVault\n114. Moonshot Collect\n115. Tria Gacha\n116. Craziest\n117. Modo Rips\n118. RIPVault Malaysia\n119. RIPVault Canada\n120. Mipack\n121. GameStop Power Packs\n122. Fanatics Live\n123. Drip\n124. Magic Eden\n125. Jupiter\n126. Solflare\n127. Rarible\n128. Crypto dot com\n129. OG dot com\n130. PrizePicks\n131. Underdog\n132. Collectibles dot com\n133. Collektr\n134. Pickem\n135. Coverd\n136. Misprint\n137. Betr\n138. OpenSea\n139. Trust Wallet\n140. Upper Deck e-Pack\n\nJapanese and international Oripa platforms:\n\n141. DOPA\n142. Clove\n143. GachaJP\n144. Japan TCG Center\n145. Ex-toreca\n146. Orikuji\n147. Oripa One\n148. Pocketcross\n149. Iris TCG\n150. Penguin Gacha\n151. Oripanda\n152. POCHIORIPA\n153. Oripa Ace\n154. TORA Oripa\n155. MEGA Oripa\n156. Pokepa365\n157. Karakuri Oripa\n158. RAM\n159. ACES ORIPA\n160. Oripa MAX\n161. Oripa City\n162. Oripa Stadium\n163. Oripa Nuts\n164. Oripa Yes\n165. Oripa Freaks\n166. VOLT Oripa\n167. Assemble Oripa\n168. Gacha Gacha Market\n169. OriPoke\n170. Oripa Base\n171. RUSH Oripa\n172. Oripa Expo\n173. Oripaku\n174. Oripa dot xyz\n\nMystery box and alternative pack platforms:\n\n175. Crown Rips\n176. Courtside\n177. MyPrize\n178. Rich Rips\n179. S Sweeps Cards\n180. PackDraw\n181. HypeDrop\n182. Royale dot GG\n183. HapaBox\n184. NFW\n185. JemLit\n\nHaving a massive advertising budget doesn't make you the best platform.  Losing money opening packs doesn't automatically make a platform a scam.\n\nLet's separate the facts from the emotional arguments.\n\nThe companies doing things right deserve recognition, and those doing things wrong deserve to be called out.\n\nIf I'm missing a platform, tag them below.\n\nWhich platform are you most interested in seeing put under the microscope?",
-      "sentiment": "neutral",
-      "likes": 171
+      "likes": 3
     }
   ],
   "new_creators": [
     {
-      "handle": "@WaxMetrix",
-      "url": "https://x.com/WaxMetrix",
-      "followers": 20874,
-      "segment": "sports card wax ripper",
+      "handle": "@swandogs",
+      "followers": 24317,
+      "segment": "crypto-native gacha user",
+      "crypto_friendly": "yes",
+      "reason": "Shared a Solana Gacha Wrapped from Rosentica and talks about using gachas across chains.",
+      "url": "https://x.com/swandogs"
+    },
+    {
+      "handle": "@azgog",
+      "followers": 7691,
+      "segment": "old school Pokémon collector on Solana",
+      "crypto_friendly": "yes",
+      "reason": "Calls himself an old school Pokémon card collector and likes seeing real cards onchain. Asked followers if they'd rip a pack onchain.",
+      "url": "https://x.com/azgog"
+    },
+    {
+      "handle": "@JCowleyHoops",
+      "followers": 17261,
+      "segment": "sports card rip show host",
       "crypto_friendly": "unknown",
-      "reason": "20.9k followers, data-driven sports wax posts; top Topps Chrome Update post today."
+      "reason": "Released episode 1 of 'Rippin' With the REKAP', a sports card ripping show with Topps Basketball.",
+      "url": "https://x.com/JCowleyHoops"
     },
     {
-      "handle": "@StevenxTCG",
-      "url": "https://x.com/StevenxTCG",
-      "followers": 14833,
-      "segment": "Pokémon collector / video creator",
+      "handle": "@Antknee42",
+      "followers": 735,
+      "segment": "TCG / sports card pack opener",
       "crypto_friendly": "unknown",
-      "reason": "Pokémon collector and video editor, active in community nominations."
+      "reason": "Pack-opening video got 196 likes. Notes Bandai games are sold out everywhere.",
+      "url": "https://x.com/Antknee42"
     },
     {
-      "handle": "@Driztcg",
-      "url": "https://x.com/Driztcg",
-      "followers": 13043,
-      "segment": "Pokémon / One Piece collector",
+      "handle": "@josedr0X",
+      "followers": 2171,
+      "segment": "crypto-curious Pokémon collector",
       "crypto_friendly": "yes",
-      "reason": "Bio mixes crypto with Pokémon, One Piece and Naruto collecting."
+      "reason": "Bio says crypto trader by night. Posted a Pokémon pull and asked if Japanese cards have better quality.",
+      "url": "https://x.com/josedr0X"
     },
     {
-      "handle": "@MrGreenity",
-      "url": "https://x.com/MrGreenity",
-      "followers": 11685,
-      "segment": "Spaces host / video creator",
-      "crypto_friendly": "yes",
-      "reason": "Posted twice about ripping packs on Solflare; daily Spaces host."
-    },
-    {
-      "handle": "@point_onefive",
-      "url": "https://x.com/point_onefive",
-      "followers": 10248,
-      "segment": "One Piece TCG data",
+      "handle": "@lotrichvault",
+      "followers": 3080,
+      "segment": "sports cards and Pokémon collector (KR/JP)",
       "crypto_friendly": "unknown",
-      "reason": "Daily One Piece TCG market insights; One Piece is a Solflare Packs category."
+      "reason": "Posts rip archives and drop news, like Topps Chrome Update 2026 selling out in under an hour.",
+      "url": "https://x.com/lotrichvault"
     },
     {
-      "handle": "@AiFlippa",
-      "url": "https://x.com/AiFlippa",
-      "followers": 7287,
-      "segment": "crypto pack ripper",
+      "handle": "@patleenakaa",
+      "followers": 345,
+      "segment": "new Pokémon pack opener, crypto-native (Pudgy Penguins)",
       "crypto_friendly": "yes",
-      "reason": "Named Solflare packs in his top 3 in Gacha Wrapped."
+      "reason": "Posted a 'POV: you're new to Pokémon cards' video of her third-ever rip. Fits the move to mainstream collectors.",
+      "url": "https://x.com/patleenakaa"
     },
     {
-      "handle": "@Trav_Sol",
-      "url": "https://x.com/Trav_Sol",
-      "followers": 8533,
-      "segment": "Solana creator / collector",
-      "crypto_friendly": "yes",
-      "reason": "Solana builder-support host, joking about a pack-ripping support group."
-    },
-    {
-      "handle": "@ebayguruEric",
-      "url": "https://x.com/ebayguruEric",
-      "followers": 4888,
-      "segment": "sports card seller / breaker",
+      "handle": "@midnightpullsjp",
+      "followers": 578,
+      "segment": "international Pokémon collector",
       "crypto_friendly": "unknown",
-      "reason": "Runs hobby box breaks (Panini WNBA today)."
+      "reason": "Posts about Pokémon gifting and collecting Japanese and Chinese product.",
+      "url": "https://x.com/midnightpullsjp"
     },
     {
-      "handle": "@digiii",
-      "url": "https://x.com/digiii",
-      "followers": 103148,
-      "segment": "crypto streamer",
-      "crypto_friendly": "yes",
-      "reason": "103k followers, shared Gacha Wrapped and pulls on stream with watch.fun."
-    },
-    {
-      "handle": "@friskk",
-      "url": "https://x.com/friskk",
-      "followers": 35995,
-      "segment": "crypto collector creator",
-      "crypto_friendly": "yes",
-      "reason": "36k followers, posting about Gacha Wrapped; note bio says Collector Crypt member."
+      "handle": "@beforethepop",
+      "followers": 2327,
+      "segment": "vintage Pokémon and 90s collectibles analyst",
+      "crypto_friendly": "unknown",
+      "reason": "Daily collectibles research posts on vintage Pokémon and 90s gaming IPs.",
+      "url": "https://x.com/beforethepop"
     }
   ],
   "post_ideas": [
     {
-      "idea": "Nostalgia POV, riffing on the 1999 pack-buying trend",
-      "draft_copy": "POV: it's 1999 and you're begging for one more booster pack.\n\nNow you can open one from your phone. Real graded cards, inside your wallet.",
+      "idea": "Borrow Courtyard's meme format: a funny everyday moment turned into a card.",
+      "draft_copy": "When you said you'd only open one pack today. (add a funny card-style image)",
       "needs_legal_check": false
     },
     {
-      "idea": "Year-in-pulls recap, riding the Gacha Wrapped trend",
-      "draft_copy": "What was your best pull of 2026?\n\nDrop a screenshot. We'll share a few favorites.",
+      "idea": "Retail is sold out again. Show the easy way: open a pack from the wallet, see the odds first, try the free demo.",
+      "draft_copy": "Packs sold out at the store again? Open one from your wallet instead. Odds are shown before you open, and there's a free demo if you just want to see how it feels.",
       "needs_legal_check": true
     },
     {
-      "idea": "Skip-the-queue angle on retail drop chaos",
-      "draft_copy": "Pokémon Center queue: hours.\nSolflare Packs: open one whenever you want.\n\nReal graded cards. Odds shown before you open. 18+.",
-      "needs_legal_check": true
+      "idea": "Self-aware collector humor, like the '$1K for a $60 chase' joke, without money framing.",
+      "draft_copy": "Tell us the pull you were sure was the chase card... until you checked. Reply with the pic.",
+      "needs_legal_check": false
     }
   ],
-  "sources_note": "X recent search via the x connector, posts since 2026-12-09T09:10Z (14 queries, up to 25 results each). Engagement and follower counts are as X reported them at about 10:15 CET on 10 Dec. min_faves filters aren't supported, so results were ranked by relevancy and sorted by likes by hand. Creators already in collector-base.csv were skipped. Spam, giveaway farms and referral posts were left out."
+  "sources_note": "X search via the X connector, window 2026-12-10 09:07 UTC to 2026-12-11 about 09:10 UTC (24h). Searches covered pack openings, One Piece and sports, competitor accounts, Solflare Packs, collector pain points, payments and Rosentica wrapped. Engagement and follower counts are from X public metrics at scan time. Spam, copied promo posts (Tradeify, Topmarket) and giveaway farms were skipped. Courtyard 'Unwrapped 2026' (12M packs) was only seen on a small third-party account and no official Courtyard post was found, so it is left out. No clear talk about paying for collectibles with card, Apple Pay or Google Pay in the window. Creators already in collector-base.csv or suggested in earlier daily files were skipped."
 }
