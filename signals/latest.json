@@ -1,310 +1,247 @@
 {
-  "generated_at": "2026-12-13T10:15:00+01:00",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14T10:20:00+01:00",
+  "date": "2026-12-14",
   "status": "ok",
   "window_hours": 24,
-  "summary": "Year-end recaps took over. Collector Crypt launched its 2026 Wrapped (5.8M packs ripped this year) and lots of users shared theirs, while Courtyard's top post was pure 1999 Pokémon nostalgia. Top Market is pushing One Piece packs with a 90% USDC sell-back and a card 'upgrade' feature, and grading pain showed up again: fee math, damaged slabs, and PSA dropping return shipping for Vault cards. Solflare Packs talk was small but positive: weekend rips, the Boa Hancock BGS 10 pull, and a Solflare Packs streak mention inside a CC Wrapped post.",
+  "summary": "Holiday campaigns are everywhere. Topps Digital starts 12 Days of Topps today, Disney Pinnacle is teasing Holiday Advent Calendars, Watch.fun launched $1,000 and $2,000 watch boxes, and Tilt Rips is asking fans to pick their favorite themed pack. On the Pokémon side, the big talk is the expected Flowing Fists drop on Pokémon Center with tight buy limits, plus the usual scalper and fake card complaints. Solflare Packs got a steady stream of small rip posts, but a lot of them use near-identical wording, so treat that volume with care.",
   "top_posts": [
     {
-      "url": "https://x.com/Collector_Crypt/status/2131798701173768518",
-      "author_handle": "@Collector_Crypt",
-      "text": "It’s here. Your 2026, Wrapped.\n\nTogether, you ripped 5.8 million packs on Collector Crypt this year. That’s roughly one pack every five seconds.\n\nThink back to your favorite pull. Open your Wrapped to relive it. \n\nThanks for making this year one to remember.\n\nShare yours with https://t.co/5nkHljMgfj",
-      "created_at": "2026-12-12T17:09:51.000Z",
-      "likes": 114,
-      "reposts": 24,
-      "replies": 32,
-      "quotes": 22,
-      "topic": "competitor campaign",
-      "why_it_matters": "Collector Crypt's Wrapped is a big share loop: users are posting their recap cards all day. Shows how strong year-end recaps are for pack platforms."
+      "url": "https://x.com/PokemonTCGIntel/status/2132284809108193410",
+      "author_handle": "@PokemonTCGIntel",
+      "text": "Next Pokemon TCG set expected on Pokémon Center TOMORROW 🚨\n\nKey word is expected. Nothing is confirmed, and we have seen PKC not drop items the day they are supposed to. But backend data suggests that this should go live Monday 12/14\n\nEarly Links ⬇️\n\nFlowing Fists Booster Box\nMSRP: $161.64 | Limit: 1\n\n🇺🇸 https://t.co/SUIFE8iGMJ\n🇨🇦 https://t.co/wR9iufkZ7a\n🇬🇧 https://t.co/jycCMNdHD5\n🇩🇪 https://t.co/hesjX75BVh\n\nFlowing Fists Pokémon Center Elite Trainer Box\nMSRP: $59.99 | Limit: 2\n\n🇺🇸 https://t.co/WGDp5mG5Jx\n🇨🇦 https://t.co/Iyvz1e26dv\n🇬🇧 https://t.co/5FDZgLX6Kx\n🇩🇪 https://t.co/cXAJp5b1jn\n\nFlowing Fists Booster Bundle \nMSRP: $26.94 | Limit: 3\n\n🇺🇸 https://t.co/WQZv9VOZbq\n🇨🇦 https://t.co/Hq51ZFtWoz\n🇬🇧 https://t.co/2scdC0YeRh\n🇩🇪 https://t.co/WVrTItpZ1y\n\nI'll post the second queue is about to go LIVE!",
+      "created_at": "2026-12-14T01:21:29.000Z",
+      "likes": 159,
+      "reposts": 9,
+      "replies": 9,
+      "quotes": 0,
+      "topic": "retail drop / sold-out pain",
+      "why_it_matters": "Biggest Pokémon post in our window. Flowing Fists is expected on Pokémon Center with buy limits of 1 to 3. Shows how much retail access still drives the hobby."
     },
     {
-      "url": "https://x.com/Courtyard_io/status/2131818339433656511",
-      "author_handle": "@Courtyard_io",
-      "text": "To be a Pokémon kid in 1999 again 😭\n\nDuring the holiday rush, $20 at KB Toys could get you 5 packs of Base Set or Fossil. For $29.99, you could grab Pokémon Red, Blue or Yellow for your Game Boy.\n\nWe had no idea how good we had it. https://t.co/1GwhTPx50Y",
-      "created_at": "2026-12-12T18:27:54.000Z",
-      "likes": 128,
-      "reposts": 17,
-      "replies": 6,
+      "url": "https://x.com/TiltRips/status/2132328628020973871",
+      "author_handle": "@TiltRips",
+      "text": "This year on Tilt Rips, we introduced 4 categories: Pokémon, One Piece, Sports, and Disney.\n\nAnd to take the ripping experience to a whole new level, we launched themed packs so our customers can enjoy chasing prizes from their favorite niches!\n\nWe would love to know what's YOUR favorite pack on Tilt Rips so far? 👇",
+      "created_at": "2026-12-14T04:15:36.000Z",
+      "likes": 64,
+      "reposts": 38,
+      "replies": 44,
+      "quotes": 0,
+      "topic": "competitor engagement",
+      "why_it_matters": "Simple 'what's your favorite pack?' question got 44 replies. Easy format for us."
+    },
+    {
+      "url": "https://x.com/Marki_exo/status/2132180617886658787",
+      "author_handle": "@Marki_exo",
+      "text": "gacha apps are fighting for your attention. here's how:\n\n- yearly gacha wrapped was done by @courtyard_io, @collector_crypt, @blockrips, @RipsByTriumph and @Rosentica\n- @tiltrips is giving away $400000 for christmas, and @blockrips gave away 2000+ free packs in one week\n- @collector_crypt gave away ~$5000 in cards on a live stream\n- @jupiterexchange gives a $5000 pack if you beat 12 people in a row\n- @courtyard_io puts extra prizes on certain cards, and one person got an $87,150 rolex from a $2500 pack\n\nwrapped was fun to watch. it makes people feel closer to the brand, and everyone likes sharing their numbers.",
+      "created_at": "2026-12-13T18:27:27.000Z",
+      "likes": 31,
+      "reposts": 7,
+      "replies": 13,
+      "quotes": 0,
+      "topic": "competitor roundup",
+      "why_it_matters": "Clear list of how gacha apps fight for attention in December: Wrapped recaps, big giveaways, bonus prizes. Useful for planning our year-end posts."
+    },
+    {
+      "url": "https://x.com/NFTdavie/status/2132281976182686068",
+      "author_handle": "@NFTdavie",
+      "text": "A few months ago, I got this 1999 Pokemon 1st Edition Mewtwo Holo but graded CGC 9 at a store with the idea of flipping it for a future PSA grade. \n\nFor those who don’t know, CGC grading (known for comics) are not viewed the same as PSA for sports or trading cards. \n\nSo it’s a gamble here.\n\nBut if this CGC 9 ends up becoming a PSA 9, then the card instantly doubles and becomes a super grail. \n\nIf it grades a 8 or lower, then I think PSA just returns my card but I lost money on the service. \n\nDo you like my plan?",
+      "created_at": "2026-12-14T01:10:13.000Z",
+      "likes": 41,
+      "reposts": 0,
+      "replies": 23,
       "quotes": 2,
-      "topic": "nostalgia format",
-      "why_it_matters": "Courtyard's top post. No pitch, just 1999 pack prices and a memory. Easy format to borrow."
+      "topic": "grading pain",
+      "why_it_matters": "A crypto collector explaining the CGC vs PSA crossover gamble. 23 replies. Grading cost and risk is still a real pain point."
     },
     {
-      "url": "https://x.com/Topps/status/2131832206587019404",
-      "author_handle": "@Topps",
-      "text": "Someone just pulled a stunning JJ Wetherholt image variation Red to /5 in their car\n\n(📸 Matt Clagg/FB) https://t.co/NfjcNGPmJ5",
-      "created_at": "2026-12-12T19:23:00.000Z",
-      "likes": 390,
-      "reposts": 16,
-      "replies": 3,
-      "quotes": 3,
-      "topic": "pull reaction format",
-      "why_it_matters": "Topps reposting a fan's car pull got hundreds of likes. Real people's pull moments travel."
-    },
-    {
-      "url": "https://x.com/solflare/status/2131701781667500086",
-      "author_handle": "@solflare",
-      "text": "the Pirate Empress herself has been pulled!\n\n2026 Boa Hancock SR in a BGS 10\n\ninsured for $2,725\n\nthink you can top this? https://t.co/pRHE5fgCp8",
-      "created_at": "2026-12-12T10:44:44.000Z",
-      "likes": 69,
-      "reposts": 11,
-      "replies": 20,
-      "quotes": 0,
-      "topic": "Solflare Packs pull",
-      "why_it_matters": "Our own top pull post of the day. A simple 'think you can top this?' got 20 replies."
-    },
-    {
-      "url": "https://x.com/Tp35Cards/status/2131874813111062623",
-      "author_handle": "@Tp35Cards",
-      "text": "BO NIX PREM1ERE PATCH 🚨🚨🚨🚨🚨 \n\nPULLED BY 941 SPORTS CARDS\n\nONE OF THE BIGGEST NAMED QBS LEFT IN ANY NFL CHECKLIST HAS HIS BIGGEST CARD SURFACE!!! \nCongrats to whoever hit this monster of a card!\n\n35/106 https://t.co/dnQW0ccRm0",
-      "created_at": "2026-12-12T22:12:18.000Z",
-      "likes": 59,
-      "reposts": 4,
-      "replies": 5,
+      "url": "https://x.com/Biti8888/status/2132091759802908733",
+      "author_handle": "@Biti8888",
+      "text": "Just left @zjbrenner a positive review on Ethos \n\nOpenSea has been cooking lately. Pokémon and One Piece packs are live, you can rip them with USDC on Base, and you see the odds before you spend anything. Pulled something good? Keep it, list it or sell it back right away. Your https://t.co/NmQKWRrEee",
+      "created_at": "2026-12-13T12:34:22.000Z",
+      "likes": 35,
+      "reposts": 0,
+      "replies": 2,
       "quotes": 1,
-      "topic": "sports cards pull",
-      "why_it_matters": "Sports chase-card hype still drives engagement. Sports is a category we sell but rarely talk about."
+      "topic": "competitor feature",
+      "why_it_matters": "OpenSea packs on Base are being pitched the same way we pitch ours: odds shown up front, keep, list or sell back."
     },
     {
-      "url": "https://x.com/HerroCrypto/status/2131818871275262180",
-      "author_handle": "@HerroCrypto",
-      "text": "Top Market isn't just Pokémon. One Piece packs are live too.\n\nRipped the $100 Grand Line packs on @topmarket. Pulled a $210 Boa Hancock PSA 10, more than double the pack price, plus two Sanji slabs.\n\nThen I took one of those $45 Sanjis into Card Upgrade and went for an $80 Luffy at 52%. It hit. Turned a common pull into the card I actually wanted.\n\nThat's the loop I like here. Rip, keep the hits, sell back what you don't want for 90% in USDC, or upgrade it into something better. Real PSA 10s, onchain pulls, EV shown before every pack.\n\nThey've also got Formula 1 and NBA packs if cardboard of another kind is your thing.\n\nRip a pack on Top Market with code HERRO.",
-      "created_at": "2026-12-12T18:30:00.000Z",
-      "likes": 47,
-      "reposts": 1,
-      "replies": 7,
+      "url": "https://x.com/DisneyPinnacle/status/2132144427712037119",
+      "author_handle": "@DisneyPinnacle",
+      "text": "Something special is coming to Disney Pinnacle by Dapper Labs 🎄\n\nA little peek at the Holiday Advent Calendars. Which one will you choose?\n\nFind out more tomorrow 👀 https://t.co/YupKaOGEOk",
+      "created_at": "2026-12-13T16:03:39.000Z",
+      "likes": 22,
+      "reposts": 9,
+      "replies": 2,
+      "quotes": 1,
+      "topic": "competitor campaign",
+      "why_it_matters": "Disney Pinnacle is teasing Holiday Advent Calendars, with details tomorrow."
+    },
+    {
+      "url": "https://x.com/ToppsDigital/status/2132189302045987214",
+      "author_handle": "@ToppsDigital",
+      "text": "12 Days of Topps starts tomorrow! Check our apps &amp; social media pages daily from December 14th – 25th for giveaways, deals, new cards, &amp; more! #ToppsTwelve https://t.co/uPQqya7Tvj",
+      "created_at": "2026-12-13T19:01:58.000Z",
+      "likes": 16,
+      "reposts": 2,
+      "replies": 2,
       "quotes": 0,
-      "topic": "competitor product",
-      "why_it_matters": "Top Market now sells One Piece packs with 90% USDC sell-back and a card upgrade game. Same buyers, similar pitch to ours."
+      "topic": "competitor campaign",
+      "why_it_matters": "12 Days of Topps runs Dec 14 to 25 across their apps, with daily drops and deals."
     },
     {
-      "url": "https://x.com/VanHoVibes/status/2131852344774082807",
-      "author_handle": "@VanHoVibes",
-      "text": "Um Pokemon, gotta catch em all? \nI have: \n- Day and Night 30th UPC \nPrismatic evolutions ETB\n- 2 perfect order etbs with 2 booster bundles\n- 2 Delta Reign booster bundles\n- 30th booster bundle\n- Prismatic booster bundle \n\nShould I stream this?\n\nSaving them for Christmas. https://t.co/CNyawBRTa5",
-      "created_at": "2026-12-12T20:43:01.000Z",
-      "likes": 48,
-      "reposts": 0,
-      "replies": 14,
-      "quotes": 0,
-      "topic": "pack opening / creator",
-      "why_it_matters": "A crypto-native creator with Pokémon sealed product asking whether to stream the opening. Good example of crypto x Pokémon overlap."
-    },
-    {
-      "url": "https://x.com/Bears8Beets/status/2131812516384715085",
-      "author_handle": "@Bears8Beets",
-      "text": "Grading isn't a lottery ticket.\nBefore anything goes in the box I check 4 things: comps, centering against PSA 10 slab photos, surface and corners, and the card's gem rate.\nIf a 9 doesn't cover the card plus the fee, it stays raw.\nWhat's the first thing you check? https://t.co/PBM8xn2gRg",
-      "created_at": "2026-12-12T18:04:45.000Z",
-      "likes": 44,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "topic": "grading pain point",
-      "why_it_matters": "Grading fee math is a real worry. Our cards come already graded, so this is a clear angle."
-    },
-    {
-      "url": "https://x.com/notacaptain_/status/2131851961490104421",
-      "author_handle": "@notacaptain_",
-      "text": "If we’re trying to onboard more people to different digital experiences or collecting digital art, traditional art/phygitals, RWA’s, and more - then the cost of admission should be priced in something recognizable to the demographic of people we want participating. \n\nWould you rather see pricing in USD or ETH, even if paying with ETH? \n\nWould you rather buy things in USDC/USDG?",
-      "created_at": "2026-12-12T20:41:30.000Z",
-      "likes": 17,
-      "reposts": 0,
-      "replies": 4,
-      "quotes": 0,
-      "topic": "payments / pricing",
-      "why_it_matters": "Collectors asking for prices in USD or stablecoins, not ETH. Backs up card payments and USD pricing for mainstream buyers."
-    },
-    {
-      "url": "https://x.com/CardyK80989/status/2131744076986818655",
-      "author_handle": "@CardyK80989",
-      "text": "Ok Card Family, need some insights on @PSAcard grading services. Only our 3rd PSA sub ever &amp; they just emailed that they damaged our 2026 Pokémon 30th Sylveon ex #153 SIR during sealing PSA 9 down to a 5.\n\nOffered fee waiver + $30 diff (9s comp ~$60).\n\nHas PSA damaged your card https://t.co/zFZ9GHpp29",
-      "created_at": "2026-12-12T13:32:48.000Z",
-      "likes": 1,
-      "reposts": 1,
+      "url": "https://x.com/watchdotfun/status/2132374795803369941",
+      "author_handle": "@watchdotfun",
+      "text": "Bigger boxes. Much bigger grails.\n\nSay hello to our $1,000 and $2,000 watch boxes. Chase a John Mayer Daytona, an Aquanaut, or a Royal Oak…\n\nThe choice is yours. https://t.co/QISfm5jZjK",
+      "created_at": "2026-12-14T07:19:03.000Z",
+      "likes": 9,
+      "reposts": 2,
       "replies": 0,
       "quotes": 0,
-      "topic": "grading pain point",
-      "why_it_matters": "A collector says PSA damaged their card during sealing, 9 down to 5. Grading risk and wait are real pain."
+      "topic": "competitor product",
+      "why_it_matters": "Watch.fun added $1,000 and $2,000 watch boxes. Watches are one of our categories too."
     }
   ],
   "competitor_news": [
     {
-      "project": "Collector Crypt",
-      "headline": "Launched 2026 Wrapped: 5.8 million packs ripped on the platform this year",
-      "url": "https://x.com/Collector_Crypt/status/2131798701173768518",
-      "date": "2026-12-12"
+      "project": "Topps Digital",
+      "headline": "12 Days of Topps runs Dec 14–25 with daily giveaways, deals and new cards in their apps",
+      "url": "https://x.com/ToppsDigital/status/2132189302045987214",
+      "date": "2026-12-13"
     },
     {
-      "project": "Top Market",
-      "headline": "One Piece packs live ($100 Grand Line packs), with 90% USDC sell-back and a Card Upgrade feature (per @HerroCrypto)",
-      "url": "https://x.com/HerroCrypto/status/2131818871275262180",
-      "date": "2026-12-12"
+      "project": "Disney Pinnacle",
+      "headline": "Teasing Holiday Advent Calendars, details due Dec 14",
+      "url": "https://x.com/DisneyPinnacle/status/2132144427712037119",
+      "date": "2026-12-13"
     },
     {
-      "project": "NBA Top Shot",
-      "headline": "Previewing Cosmetics: moment backgrounds and profile covers (per @samet_flow)",
-      "url": "https://x.com/samet_flow/status/2131837332827377744",
-      "date": "2026-12-12"
+      "project": "Watch.fun",
+      "headline": "Launched $1,000 and $2,000 watch boxes (Daytona, Aquanaut, Royal Oak chases)",
+      "url": "https://x.com/watchdotfun/status/2132374795803369941",
+      "date": "2026-12-14"
     },
     {
-      "project": "Arena Club",
-      "headline": "Tom Brady 'TB 12' pack live; 20% off a Slab Pack for new users",
-      "url": "https://x.com/ArenaClub/status/2131819715622228238",
-      "date": "2026-12-12"
+      "project": "Tilt Rips",
+      "headline": "Recapped 2026: four categories (Pokémon, One Piece, Sports, Disney) and themed packs",
+      "url": "https://x.com/TiltRips/status/2132328628020973871",
+      "date": "2026-12-14"
     },
     {
-      "project": "Courtyard",
-      "headline": "Holiday Pokémon content: 1999 pack-price nostalgia post and an RGB Mew pull",
-      "url": "https://x.com/Courtyard_io/status/2131874065044627536",
-      "date": "2026-12-12"
+      "project": "Trophy / Crypto.com / Power Packs",
+      "headline": "Gacha Times No. 31: Trophy Live launches Jan 2027, Crypto.com Rips adds a Vintage Pack, Power Packs adds coins",
+      "url": "https://x.com/0x_trophy/status/2132374896252539148",
+      "date": "2026-12-14"
     },
     {
-      "project": "PSA",
-      "headline": "No more return shipping on cards that go from grading into the PSA Vault, eBay store or a Partner Offer; grading fees unchanged (per @TCGAuction)",
-      "url": "https://x.com/TCGAuction/status/2131826654615925050",
-      "date": "2026-12-12"
+      "project": "OpenSea",
+      "headline": "Pokémon and One Piece packs live on Base with USDC, odds shown, instant sell-back",
+      "url": "https://x.com/Biti8888/status/2132091759802908733",
+      "date": "2026-12-13"
     }
   ],
   "solflare_mentions": [
     {
-      "url": "https://x.com/MrGreenity/status/2131755253754446335",
-      "author_handle": "@MrGreenity",
-      "text": "Weekends are for pack rips @solflare https://t.co/MSN515S2uh",
-      "sentiment": "positive",
-      "likes": 28
-    },
-    {
-      "url": "https://x.com/hyperstrike/status/2131676101508468841",
+      "url": "https://x.com/hyperstrike/status/2132067756392816720",
       "author_handle": "@hyperstrike",
-      "text": "Just rip @solflare packs💛 https://t.co/zE9bYRH5RD",
+      "text": "Just rip @solflare packs💛 https://t.co/lYOv9c0lch",
       "sentiment": "positive",
-      "likes": 25
+      "likes": 13
     },
     {
-      "url": "https://x.com/0x_invisible/status/2131678514386514161",
+      "url": "https://x.com/0x_invisible/status/2132169969454440867",
       "author_handle": "@0x_invisible",
-      "text": "Day 12/31 of manifesting a @solflare Pack landing in my wallet. \n\nI don't know who's sending it yet, but I trust the process. \n\nSolflare, let the pack magic find me. https://t.co/p5olSyIXsm https://t.co/5iMFwvaJPq",
+      "text": "Day 13/31 of manifesting a @solflare Pack landing in my wallet. \n\nI don't know who's sending it yet, but I trust the process. \n\nSolflare, let the pack magic find me. https://t.co/PbNtIDqlKa https://t.co/Etqi7a2ugl",
       "sentiment": "positive",
-      "likes": 32
+      "likes": 17
     },
     {
-      "url": "https://x.com/Elalamo_sol/status/2131740805660573786",
-      "author_handle": "@Elalamo_sol",
-      "text": "Never tired of opening @solflare packs!\n\nLove this meta! And this team is nail every pixel - love the animation and the experience - its addictive for sure - what was your best pulls? https://t.co/yevGXSrRxi",
+      "url": "https://x.com/Tebasv2/status/2132378016378425770",
+      "author_handle": "@Tebasv2",
+      "text": "Packs on @solflare are not playing 🏴‍☠️\n\nSomeone just pulled the Pirate Empress herself: a 2026 Boa Hancock SR in a BGS 10, insured for $2,725.\n\nWhat pull would make your week? 👀\n\nJust use Solflare",
       "sentiment": "positive",
-      "likes": 12
+      "likes": 1
     },
     {
-      "url": "https://x.com/callahan_dks/status/2131844816174493908",
-      "author_handle": "@callahan_dks",
-      "text": "In the top 8% of all openers on @Collector_Crypt and 31 days of streak. 🙌\n\nWhich was actually 146 days if you count Solflare packs. 😁\n\nCheck your wrapped below 👇 https://t.co/tBzPruCwhm https://t.co/5msGKL2ORz",
+      "url": "https://x.com/MariaElenaRuiz9/status/2132361511490437361",
+      "author_handle": "@MariaElenaRuiz9",
+      "text": "told myself I'd just check the explore benefits on @solflare, now I'm saving 23% on gta 6 and eyeing packs all afternoon",
       "sentiment": "positive",
-      "likes": 25
+      "likes": 14
     },
     {
-      "url": "https://x.com/JoinTODEY/status/2131743270070087699",
-      "author_handle": "@JoinTODEY",
-      "text": "💳 CRYPTO CARD OF THE DAY - SOLFLARE CARD\n\n@Solflare Card brings self-custody USDC spending to the Visa network. Enjoy Apple Pay and Google Pay, no top-ups, and up to 1.5% cashback on eligible purchases.\n\nLearn more:\nhttps://t.co/VpW2NheFVc https://t.co/a2gzZ6jGZa",
-      "sentiment": "neutral",
-      "likes": 16
+      "url": "https://x.com/karhen_barbiie/status/2132357300669329733",
+      "author_handle": "@karhen_barbiie",
+      "text": "just ripped a pack on @solflare and now i get why everyone is hooked on these card pulls, actual dopamine rush https://t.co/jajAAlrzjY",
+      "sentiment": "positive",
+      "likes": 10
     },
     {
-      "url": "https://x.com/DonPablo2024/status/2131730549102510181",
-      "author_handle": "@DonPablo2024",
-      "text": "@solanagaming @BlockRips @phygitals @Collector_Crypt @solflare @Artifacte_inc @Rosentica @Beezie @JupiterExchange @dripshop_live @Slabzapp Trash error chain https://t.co/OlSn2rckPm",
-      "sentiment": "negative",
-      "likes": 2
+      "url": "https://x.com/ComRifi/status/2132353702594035966",
+      "author_handle": "@ComRifi",
+      "text": "just ripped some packs on @solflare and pulled an absolute grail, this is way too addicting once you start opening them",
+      "sentiment": "positive",
+      "likes": 10
     }
   ],
   "new_creators": [
     {
-      "handle": "@VanHoVibes",
-      "url": "https://x.com/VanHoVibes",
-      "followers": 19126,
-      "segment": "Crypto-native (Avalanche) with Pokémon sealed collection",
+      "handle": "@NFTdavie",
+      "url": "https://x.com/NFTdavie",
+      "followers": 27506,
+      "segment": "Crypto + vintage Pokémon collector",
       "crypto_friendly": "yes",
-      "reason": "Asked whether to stream their Pokémon sealed opening (48 likes, 14 replies). Crypto and Pokémon overlap."
+      "reason": "Charts crypto and NFTs and collects cards. His CGC-to-PSA crossover post got 23 replies."
     },
     {
-      "handle": "@sylvaindurig",
-      "url": "https://x.com/sylvaindurig",
-      "followers": 8662,
-      "segment": "Solana collector / Collector Crypt user",
+      "handle": "@CryptoHermit_",
+      "url": "https://x.com/CryptoHermit_",
+      "followers": 2666,
+      "segment": "Web3 vintage Pokémon buyer",
       "crypto_friendly": "yes",
-      "reason": "Shared CC Wrapped; Solana-native collector, natural fit for a free demo try."
+      "reason": "Bought a PSA 9 Gym Challenge Giovanni on Courtyard and posted about it. Courtyard reposted him."
     },
     {
-      "handle": "@knoyhead",
-      "url": "https://x.com/knoyhead",
-      "followers": 3182,
-      "segment": "Pokémon card photo/video creator",
-      "crypto_friendly": "unknown",
-      "reason": "Makes Pokémon card photos and videos; posting 30th Celebration hauls. Bio also mentions building @torensafe."
-    },
-    {
-      "handle": "@Tp35Cards",
-      "url": "https://x.com/Tp35Cards",
-      "followers": 5770,
-      "segment": "Sports cards, debut patch tracker",
-      "crypto_friendly": "unknown",
-      "reason": "'The Debut Patch Guy'. Pull posts get steady engagement. Sports angle for our sports packs."
-    },
-    {
-      "handle": "@Bears8Beets",
-      "url": "https://x.com/Bears8Beets",
-      "followers": 570,
-      "segment": "Sports cards raw-to-graded (PSA)",
-      "crypto_friendly": "unknown",
-      "reason": "Posts practical grading checks. Good voice on grading pain, fits our 'already graded' angle."
-    },
-    {
-      "handle": "@TerpCards",
-      "url": "https://x.com/TerpCards",
-      "followers": 900,
-      "segment": "Sports card seller, Whatnot streamer",
-      "crypto_friendly": "unknown",
-      "reason": "Weekly Whatnot shows; wrote about the state of the hobby. Live-selling format."
-    },
-    {
-      "handle": "@CardyK80989",
-      "url": "https://x.com/CardyK80989",
-      "followers": 1125,
-      "segment": "Collector/seller: graded slabs, sealed sports and Pokémon",
-      "crypto_friendly": "unknown",
-      "reason": "Posted about PSA damaging a card. Real grading pain story."
-    },
-    {
-      "handle": "@Doc_Camel",
-      "url": "https://x.com/Doc_Camel",
-      "followers": 765,
-      "segment": "DeFi user, Collector Crypt ripper",
+      "handle": "@ALLinMiami",
+      "url": "https://x.com/ALLinMiami",
+      "followers": 2557,
+      "segment": "Pack opener (Topps Chrome / VeeFriends)",
       "crypto_friendly": "yes",
-      "reason": "Shared CC Wrapped; crypto-native pack opener."
+      "reason": "Posts pack-opening videos and holds VeeFriends NFTs."
     },
     {
-      "handle": "@HerroCrypto",
-      "url": "https://x.com/HerroCrypto",
-      "followers": 89331,
-      "segment": "Crypto influencer ripping onchain packs",
-      "crypto_friendly": "yes",
-      "reason": "Big reach (89k) and rips onchain packs, but currently promoting Top Market and gambling-adjacent apps. Check fit before outreach."
+      "handle": "@CharMasterTCG",
+      "url": "https://x.com/CharMasterTCG",
+      "followers": 1244,
+      "segment": "Pokémon booster box opener",
+      "crypto_friendly": "unknown",
+      "reason": "Running episode series of booster box openings (Episode 447)."
+    },
+    {
+      "handle": "@BradGalli",
+      "url": "https://x.com/BradGalli",
+      "followers": 70497,
+      "segment": "Sports broadcaster doing family box breaks",
+      "crypto_friendly": "unknown",
+      "reason": "Game-day Topps box breaks with his son. Mainstream sports reach, not crypto."
     }
   ],
   "post_ideas": [
     {
-      "idea": "1999 vs now nostalgia post, riffing on the format that topped Courtyard's feed",
-      "draft_copy": "1999: $20, five packs of Base Set and a lot of hope.\n\nNow: real graded cards, opened in your wallet.\n\nWhat was the first pack you ever opened?",
+      "idea": "Favorite-pack question, like Tilt Rips' post that got 44 replies",
+      "draft_copy": "Pokémon, One Piece, sports, anime or watches.\n\nWhich Solflare Pack do you open first? 👇",
       "needs_legal_check": false
     },
     {
-      "idea": "Year-end 'favorite pull' reply thread, riding the Wrapped wave",
-      "draft_copy": "Favorite pull of 2026?\n\nWe'll go first: Boa Hancock SR, BGS 10.\n\nDrop yours below 👇",
-      "needs_legal_check": false
+      "idea": "1999 vs now: how you open packs changed",
+      "draft_copy": "1999: walk to the store, hope they have packs.\nNow: open one in your wallet, see the odds first, keep the card or ship it home.\n\nWhat was your first pack?",
+      "needs_legal_check": true
     },
     {
-      "idea": "Simple explainer on grading for new collectors, tied to grading wait and cost talk",
-      "draft_copy": "Every card in Solflare Packs is already graded by PSA or Beckett.\n\nNo submission. No wait. No fee math.\n\nJust open, see the slab, and decide: keep it, sell it back, or ship it home.",
+      "idea": "Holiday 'what's on your list' prompt",
+      "draft_copy": "One card on your holiday list this year. Just one.\n\nWhat is it?",
       "needs_legal_check": false
     }
   ],
-  "sources_note": "X full-archive search via the x connector, window 2026-12-12 09:01 UTC to 2026-12-13 09:01 UTC, 18 queries (25 results each, relevancy sort). Engagement numbers as returned by X at scan time. @callahan_dks and @Elalamo_sol are Solflare-affiliated per their bios. Creators already in collector-base.csv were skipped. The negative mention (@DonPablo2024) is a reply tagging many projects including @solflare, target unclear."
+  "sources_note": "X search via Grok Bot's public X tools, 15 queries, window 2026-12-13 09:08 UTC to 2026-12-14 09:08 UTC (24h). Engagement numbers are as returned by X at read time. X search has no like filter, so results were ranked by likes in code. Many Solflare Packs mentions came from ~17k-follower accounts using near-identical wording ('just ripped a pack on @solflare and now i get why...'), which looks templated or paid; they are listed but should not be read as organic sentiment. Giveaway posts were skipped. Idea 2 mentions odds so it is flagged for legal check."
 }
