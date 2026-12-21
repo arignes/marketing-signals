@@ -1,300 +1,311 @@
 {
-  "generated_at": "2026-12-20T10:05:00+01:00",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-21T10:12:00+01:00",
+  "date": "2026-12-21",
   "status": "ok",
   "window_hours": 24,
-  "summary": "Solana's official gaming account highlighted $556M in quarterly pack volume across Solana platforms (48% above GameStop's collectibles sales), while a weekly gacha tracker put Collector Crypt far ahead at $29.6M in 7-day volume versus Courtyard ($5.1M) and Renaiss ($5.0M). Mainstream Pokémon collectors kept pushing back against crypto accounts shilling digital packs, while sports card sellers debated PSA grading fees and wait times on mid-tier raw cards. NBA Top Shot rolled out a new 'center court' pack-opening animation with tier-glowing cubes, and One Piece PSA 10 sales drew strong hobby attention. Solflare Packs mentions stayed positive, led by a 628-like Christmas pack giveaway from Solflare's Nigeria community manager and steady December Packs quest posts.",
+  "summary": "Coinbase's new in-app Pokémon mystery packs (Coinbase Collect), powered by Collector Crypt on Solana with USDC payments and a 72-hour buyback, drove the biggest digital-collectibles conversation on X, sparking both praise for Solana distribution and pushback calling mystery packs a casino. Pack-volume tracker TryCards reported $23.6M in 7-day sales at Collector Crypt versus $11.5M at Courtyard, while Renaiss is launching a 4.44 USDT GTA VI sealed-box gacha on Binance Wallet today and GameStop Power Packs is sponsoring a Dec 23 creator stream. Mainstream TCG chatter stayed active around One Piece TCG and card-grading cost math, with collectors warning about pricing submissions around a PSA 10 instead of a 9. Solflare Packs mentions were all positive, led by a clean wallet-to-doorstep walkthrough from @incept1on_sol and an organic Dragon Ball pack review from @uuryetkindeveci.",
   "top_posts": [
     {
-      "url": "https://x.com/Rakermoon/status/2134277264057520575",
-      "author_handle": "@Rakermoon",
-      "text": "Pokemon cards stopped being fun when crypto girls and boys who haven’t ever opened a physical pack start shilling you digital packs. BTW Mia has loads of real cards she collects",
-      "created_at": "2026-12-19T13:18:47.000Z",
-      "likes": 132,
-      "reposts": 1,
-      "replies": 20,
-      "quotes": 0,
-      "topic": "Mainstream collector sentiment / crypto friction",
-      "why_it_matters": "Shows ongoing distrust from physical Pokémon collectors toward crypto-native digital pack promos. Reinforces why Solflare Packs should lead with real graded slabs and hobby respect, not crypto hype."
-    },
-    {
-      "url": "https://x.com/lilybrodi/status/2134386610749775911",
-      "author_handle": "@lilybrodi",
-      "text": "you don’t have to choose between crypto and pokémon cards here’s how you can maximize on both 👇 #ad",
-      "created_at": "2026-12-19T20:33:17.000Z",
-      "likes": 71,
-      "reposts": 9,
-      "replies": 14,
-      "quotes": 1,
-      "topic": "Crypto x Pokémon creator marketing",
-      "why_it_matters": "Strong engagement on a disclosed #ad bridging crypto and Pokémon audiences, showing paid creator partnerships are actively running in this niche."
-    },
-    {
-      "url": "https://x.com/solanagaming/status/2134383642625691843",
-      "author_handle": "@solanagaming",
-      "text": "FUN FACT: Collectors spent $556M opening packs across Solana platforms last quarter, 48% more than GameStop reported in total collectibles sales. Solana collectibles platforms use onchain systems like VRF to let collectors verify the randomness of their pulls...",
-      "created_at": "2026-12-19T20:21:29.000Z",
-      "likes": 48,
+      "url": "https://x.com/EmberAmane/status/2134812550923423820",
+      "author_handle": "@EmberAmane",
+      "text": "played enough rounds of one piece tcg to turn my brain into mush\n\nhad a wonderful time. 10/10 would suffer again (ˊᗜˋ*)",
+      "created_at": "2026-12-21T00:45:49.000Z",
+      "likes": 313,
       "reposts": 3,
-      "replies": 20,
-      "quotes": 1,
-      "topic": "Solana packs ecosystem volume",
-      "why_it_matters": "Official Solana ecosystem proof point framing onchain packs against GameStop and spotlighting verifiable randomness."
+      "replies": 7,
+      "quotes": 0,
+      "topic": "One Piece TCG mainstream buzz",
+      "why_it_matters": "High-engagement organic post from a 32K-follower VTuber shows One Piece TCG pulling mainstream anime fans — a strong category for Solflare Packs."
     },
     {
-      "url": "https://x.com/PeakHobby/status/2134379167974076725",
-      "author_handle": "@PeakHobby",
-      "text": "A PSA 10 Luffy Red Manga Alt Art just sold for $33,300 🔥 Here are the top 8 One Piece PSA 10 sales from the past week. Luffy Pirate Crew Alt Art hit $16,000, and Luffy 3rd Anniversary Gold hit $12,622. Are you submitting any? #onepiece",
-      "created_at": "2026-12-19T20:03:43.000Z",
-      "likes": 38,
-      "reposts": 6,
+      "url": "https://x.com/RoaringSensei/status/2134811621830574117",
+      "author_handle": "@RoaringSensei",
+      "text": "📢 I've been very sick 🤒 so the stream will now be on WEDNESDAY! Thanks to sponsor @GameStop for kindly agreeing 🙏\n\n$25 → $5K @PowerPacks LIVE 🔥\n🎁 Giveaways: Power Packs, 30th Celebration UPC + surprises 🤫\n\n🗓️ Wed 23 Dec\n⏰ 4pm PT/7pm ET/12am UK\n👇\nhttps://t.co/y2WWRDeEoF",
+      "created_at": "2026-12-21T00:42:08.000Z",
+      "likes": 75,
+      "reposts": 22,
+      "replies": 14,
+      "quotes": 0,
+      "topic": "GameStop Power Packs creator sponsorship",
+      "why_it_matters": "GameStop is leaning into live sponsored pack streams on YouTube, Twitch, and X to grow Power Packs — a clear playbook signal for creator marketing."
+    },
+    {
+      "url": "https://x.com/solanagaming/status/2134706857872916535",
+      "author_handle": "@solanagaming",
+      "text": "Luxury goods, tokenized stock packs and prediction markets took center stage on Solana this week.\n\nHere's the Maximum Entertainment weekly wrap:\n\n📢 Headlines\n\n- Solana collectibles platforms recorded $556M in net pack-opening spend during GameStop's latest fiscal quarter, 48% https://t.co/9TVeOZaRRL",
+      "created_at": "2026-12-20T17:45:50.000Z",
+      "likes": 57,
+      "reposts": 12,
+      "replies": 22,
+      "quotes": 3,
+      "topic": "Solana collectibles volume",
+      "why_it_matters": "Solana's official entertainment account highlighted $556M in net pack-opening spend across Solana collectibles platforms, giving strong category tailwinds."
+    },
+    {
+      "url": "https://x.com/Treki33/status/2134633661643513871",
+      "author_handle": "@Treki33",
+      "text": "Coinbase's new Pokémon packs, the ones everyone's yelling about, are powered by @Collector_Crypt\n\na Solana app. 5.8 million packs ripped on it this year, about one every 5 seconds\n\nwhen the biggest crypto exchange in America wanted Pokémon packs, it called a Solana app https://t.co/xUXS9s2eWI",
+      "created_at": "2026-12-20T12:54:59.000Z",
+      "likes": 55,
+      "reposts": 1,
+      "replies": 8,
+      "quotes": 1,
+      "topic": "Coinbase Collect + Collector Crypt",
+      "why_it_matters": "Coinbase launching in-app Pokémon packs powered by Collector Crypt validates Solflare Packs' exact infrastructure and brings mainstream attention, while raising distribution competition."
+    },
+    {
+      "url": "https://x.com/solanagaming/status/2134769661636190297",
+      "author_handle": "@solanagaming",
+      "text": "Favorite Solana collectible?\n\nCould be anything. Hot Wheels, Pokémon slab, luxury bag 👇",
+      "created_at": "2026-12-20T21:55:24.000Z",
+      "likes": 52,
+      "reposts": 1,
+      "replies": 31,
+      "quotes": 0,
+      "topic": "Trending engagement format",
+      "why_it_matters": "A short two-line question ('Favorite Solana collectible?') pulled 31 replies — an easy, low-effort format Solflare Packs can adapt."
+    },
+    {
+      "url": "https://x.com/Driztcg/status/2134724754397688059",
+      "author_handle": "@Driztcg",
+      "text": "I see so many people asking the same questions every day:\n\n“Which booster box should I invest in?”\n“Which set will hold its value?”\n“Which singles should I buy?”\n“Pokémon, One Piece, Dragon Ball, or Naruto?”\n\nEveryone is so caught up in FOMO and trying to predict what will be https://t.co/Ca9wPo7kyx",
+      "created_at": "2026-12-20T18:56:57.000Z",
+      "likes": 50,
+      "reposts": 2,
+      "replies": 16,
+      "quotes": 1,
+      "topic": "Collector sentiment vs investment framing",
+      "why_it_matters": "Collectors are tired of 'which box should I invest in?' FOMO talk across Pokémon, One Piece, and Dragon Ball — reinforcing Solflare Packs' non-investment tone."
+    },
+    {
+      "url": "https://x.com/phygitals/status/2134780523440386294",
+      "author_handle": "@phygitals",
+      "text": "A little look at what we’ve been building 👀 https://t.co/Q0twJf405X",
+      "created_at": "2026-12-20T22:38:33.000Z",
+      "likes": 32,
+      "reposts": 2,
+      "replies": 10,
+      "quotes": 0,
+      "topic": "Competitor product teaser",
+      "why_it_matters": "Phygitals teased a new build on X with solid engagement; worth watching what ships next."
+    },
+    {
+      "url": "https://x.com/NBATopShot/status/2134774588408058252",
+      "author_handle": "@NBATopShot",
+      "text": "🚨 THE AJ DYBANTSA 1/1 IS OUT\n\nVelociTractor just pulled the autographed AJ Dybantsa Rookie Ultimate 1/1 from a $9 AJ Dybantsa 1/1 Chase Pack 🤯\n\n19 points in his debut, the most in a @WashWizards rookie debut since 1992. Congrats! https://t.co/LdJ2nXz6wR",
+      "created_at": "2026-12-20T22:14:58.000Z",
+      "likes": 30,
+      "reposts": 3,
       "replies": 3,
       "quotes": 0,
-      "topic": "One Piece TCG graded cards",
-      "why_it_matters": "Strong mainstream demand for graded One Piece cards, which is one of Solflare Packs' core categories."
+      "topic": "Digital collectibles chase-pack format",
+      "why_it_matters": "NBA Top Shot's low-price ($9) chase pack hit announcement shows how spotlighting a specific pull drives engagement."
     },
     {
-      "url": "https://x.com/Texanrips/status/2134394441263665511",
-      "author_handle": "@Texanrips",
-      "text": "Unpopular opinion for anyone selling sports cards on eBay: Most $15–$40 raw cards shouldn't go to PSA. By the time you pay grading, shipping both ways, wait weeks, and eat eBay fees, a PSA 9 is often a break-even or a loss. What's your personal minimum raw value before you'll grade a card?",
-      "created_at": "2026-12-19T21:04:24.000Z",
-      "likes": 32,
-      "reposts": 1,
-      "replies": 20,
-      "quotes": 0,
-      "topic": "Collector pain points / grading cost & wait",
-      "why_it_matters": "High-reply debate around PSA grading fees, two-way shipping, and wait times — a direct pain point that pre-graded vaulted packs avoid."
-    },
-    {
-      "url": "https://x.com/JUPCommunity/status/2134249930529063398",
-      "author_handle": "@JUPCommunity",
-      "text": "A trader entered a $500 Gacha Pack Battle against 3 bots Five rounds of $100 Pokémon Lucky Packs And the first round delivered a $3,000 Mega Dragonite ex PSA 10! 🤯 $500 → $4,592 That's 9x the entry value!",
-      "created_at": "2026-12-19T11:30:10.000Z",
-      "likes": 25,
-      "reposts": 6,
+      "url": "https://x.com/TheGradingGuy/status/2134727031372013918",
+      "author_handle": "@TheGradingGuy",
+      "text": "The biggest money leak in card grading is pricing your submission around a 10 instead of a 9.\n\nBefore you submit any modern card, check three numbers on eBay sold listings: \n\nRaw price\nPSA 9 or CGC 9 sold price\n\nTotal all-in cost (grading fee + insured shipping both ways +",
+      "created_at": "2026-12-20T19:06:00.000Z",
+      "likes": 20,
+      "reposts": 0,
       "replies": 6,
       "quotes": 0,
-      "topic": "Solana pack formats / competition",
-      "why_it_matters": "Shows rival Solana ecosystem channels leaning heavily into multi-round 'pack battle' formats and big-hit pull clips."
+      "topic": "Collector pain point: grading costs",
+      "why_it_matters": "Highlights the hidden all-in cost of grading raw cards (fees + insured shipping both ways), which already-graded Solflare Packs sidestep."
     },
     {
-      "url": "https://x.com/NBATopShot/status/2134400940547379450",
-      "author_handle": "@NBATopShot",
-      "text": "The all-new pack opening on NBA Top Shot takes you to center court 🏟️ 🏀 Pick your pack and rip it under the arena lights ✨ Cubes glow their tier before you tap: Common, Rare, Legendary, Ultimate 👀 What other environments do you want to rip packs in?",
-      "created_at": "2026-12-19T21:30:14.000Z",
-      "likes": 23,
-      "reposts": 2,
-      "replies": 3,
-      "quotes": 0,
-      "topic": "Competitor pack-opening UX",
-      "why_it_matters": "Competitor investing in visual pack-reveal polish and asking the community for feedback on rip environments."
-    },
-    {
-      "url": "https://x.com/chrisschlei/status/2134278987580887210",
-      "author_handle": "@chrisschlei",
-      "text": "Making it easier to buy digital collectibles isn’t the same as making collectors want to buy them. Candy and Top Shot are providing two very different examples of that right now.",
-      "created_at": "2026-12-19T13:25:38.000Z",
-      "likes": 21,
+      "url": "https://x.com/trycardsio/status/2134680347061195089",
+      "author_handle": "@trycardsio",
+      "text": "Pack sales in the seven days to 19 Dec: $23.6M at Collector Crypt and $11.5M at Courtyard. https://t.co/fwnn3J561O",
+      "created_at": "2026-12-20T16:00:29.000Z",
+      "likes": 16,
       "reposts": 3,
-      "replies": 5,
-      "quotes": 2,
-      "topic": "Payments friction vs. collector demand",
-      "why_it_matters": "Useful reminder as Solflare prepares Apple Pay / Google Pay via Coinflow: smoother checkout removes friction, but the cards and experience still have to win collectors over."
-    },
-    {
-      "url": "https://x.com/0x_trophy/status/2134386539295658095",
-      "author_handle": "@0x_trophy",
-      "text": "top gacha platforms by 7d volume > @Collector_Crypt | $29.6M > @Courtyard_io | $5.1M > @renaissxyz | $5.0M > @phygitals | $3.4M > @GEMINT | $2.3M > @Beezie | $1.7M > @Topmarket | $1.7M > @gacha_game_ | $162.6K > @deadstock_app | $152.6K > @dyli_io | $88.8K > @ripcars | $42.2K",
-      "created_at": "2026-12-19T20:33:00.000Z",
-      "likes": 11,
-      "reposts": 0,
-      "replies": 4,
-      "quotes": 1,
-      "topic": "Phygital pack market share",
-      "why_it_matters": "Snapshot of weekly phygital pack volume showing Collector Crypt (Solflare Packs' vaulting partner) far ahead of Courtyard, Renaiss, and Phygitals."
+      "replies": 2,
+      "quotes": 0,
+      "topic": "Competitor weekly pack volume",
+      "why_it_matters": "Shows Collector Crypt leading Courtyard by more than 2x in 7-day pack sales ($23.6M vs $11.5M) through Dec 19."
     }
   ],
   "competitor_news": [
     {
-      "project": "Collector Crypt / Courtyard / Renaiss / Phygitals",
-      "headline": "Weekly gacha tracker puts 7-day volume at $29.6M for Collector Crypt, $5.1M for Courtyard, $5.0M for Renaiss, and $3.4M for Phygitals.",
-      "url": "https://x.com/0x_trophy/status/2134386539295658095",
-      "date": "2026-12-19"
+      "project": "Coinbase Collect / Collector Crypt",
+      "headline": "Coinbase brought Collector Crypt-powered Pokémon mystery packs into its app with USDC checkout, vaulting, shipping, upfront pull rates, and 72-hour buyback.",
+      "url": "https://x.com/sujiiverma/status/2134907318005637563",
+      "date": "2026-12-21"
     },
     {
-      "project": "NBA Top Shot",
-      "headline": "Rolled out a redesigned 'center court' pack-opening flow with tier-glowing cubes alongside $9 AJ Dybantsa 1/1 Chase Packs.",
-      "url": "https://x.com/NBATopShot/status/2134400940547379450",
-      "date": "2026-12-19"
+      "project": "Collector Crypt & Courtyard",
+      "headline": "7-day pack sales through Dec 19 hit $23.6M at Collector Crypt and $11.5M at Courtyard according to TryCards.",
+      "url": "https://x.com/trycardsio/status/2134680347061195089",
+      "date": "2026-12-20"
     },
     {
       "project": "Renaiss",
-      "headline": "$48 Pokémon Silver packs integrated inside Binance Wallet drew positive user feedback for smooth rip UX.",
-      "url": "https://x.com/0x_trophy/status/2134307228546957573",
-      "date": "2026-12-19"
+      "headline": "Launching VICE PACK on Binance Wallet Gacha on Dec 21 with 160 sealed Panini GTA VI Hobby Boxes at 4.44 USDT per pull.",
+      "url": "https://x.com/0xteo9x/status/2134896276240298295",
+      "date": "2026-12-21"
     },
     {
-      "project": "Jupiter",
-      "headline": "Highlighted a $500 5-round Pokémon Lucky Packs 'Gacha Pack Battle' against 3 bots.",
-      "url": "https://x.com/JUPCommunity/status/2134249930529063398",
-      "date": "2026-12-19"
+      "project": "GameStop Power Packs",
+      "headline": "Sponsoring creator @RoaringSensei for a Dec 23 live Power Packs stream featuring pack and 30th Celebration UPC giveaways.",
+      "url": "https://x.com/RoaringSensei/status/2134811621830574117",
+      "date": "2026-12-21"
     },
     {
-      "project": "Collector Crypt / Coinbase Collect",
-      "headline": "Coinbase's onchain Pokémon cards launch made Bitcoin.com's weekly crypto news recap.",
-      "url": "https://x.com/BitcoinNews/status/2134288894845952157",
-      "date": "2026-12-19"
+      "project": "Phygitals",
+      "headline": "Teased a new product update ('A little look at what we've been building') on X.",
+      "url": "https://x.com/phygitals/status/2134780523440386294",
+      "date": "2026-12-20"
+    },
+    {
+      "project": "NBA Top Shot",
+      "headline": "Announced the autographed AJ Dybantsa Rookie Ultimate 1/1 pull from a $9 Chase Pack and posted its weekly trade-in auction schedule.",
+      "url": "https://x.com/NBATopShot/status/2134774588408058252",
+      "date": "2026-12-20"
     }
   ],
   "solflare_mentions": [
     {
-      "url": "https://x.com/witty_cruz/status/2134251197699592310",
-      "author_handle": "@witty_cruz",
-      "text": "🎄 SOLFLARE PACKS CHRISTMAS GIVEAWAY! 🎁 We’re gifting 2 @solflare Packs worth $50 to 2 lucky winners. One pack each... Like, Retweet, Follow @SolflareBifrost. Winners announced in 72hrs.",
+      "url": "https://x.com/incept1on_sol/status/2134655138161656000",
+      "author_handle": "@incept1on_sol",
+      "text": "You can rip a Pokémon pack in @Solflare and get the actual card shipped to your door.\n\nGo to Packs, pick one and check the odds before paying in USDC. Your pull is revealed in the wallet and backed by a real graded card held by Collector Crypt.\n\nFrom there you can:\n• Keep it in https://t.co/VPY4IRSdwf",
       "sentiment": "positive",
-      "likes": 628
+      "likes": 10
     },
     {
-      "url": "https://x.com/Sarki___Sk/status/2134360360476168452",
-      "author_handle": "@Sarki___Sk",
-      "text": "December packs are live on @solflare Buy a pack in USDC, rip it in your wallet, and pull a real graded card — vaulted by Collector Crypt. Keep it, sell it back instantly within 72h, or ship it home. Close out the year with a pull.",
+      "url": "https://x.com/uuryetkindeveci/status/2134933668653416660",
+      "author_handle": "@uuryetkindeveci",
+      "text": "tried ripping some dragonball packs with @solflare and honestly it is way more addicting than it has any right to be\n\nappreciate the team for always keeping things fun onchain",
       "sentiment": "positive",
-      "likes": 17
+      "likes": 4
     },
     {
-      "url": "https://x.com/ScriptJava6/status/2134258524003635229",
-      "author_handle": "@ScriptJava6",
-      "text": "I discovered Solflare Packs after joining the community, and I've loved the experience ever since. The suspense of every reveal hits differently.. December pack? Let's see what you got for me. 🎁🎄 @solflare",
-      "sentiment": "positive",
-      "likes": 16
-    },
-    {
-      "url": "https://x.com/hyperstrike/status/2134321064914063586",
-      "author_handle": "@hyperstrike",
-      "text": "Just rip @solflare packs💛",
-      "sentiment": "positive",
-      "likes": 13
-    },
-    {
-      "url": "https://x.com/mrvolatily/status/2134266584378028313",
-      "author_handle": "@mrvolatily",
-      "text": "December is all about surprises, and @solflare Packs brings a different kind of excitement to the season. Browse your favourite collections, pick a pack and see what collectible you uncover. Rip it, keep it or flip it!",
-      "sentiment": "positive",
-      "likes": 8
-    },
-    {
-      "url": "https://x.com/Im_Denniis/status/2134328663940136963",
-      "author_handle": "@Im_Denniis",
-      "text": "Solflare Packs are digital gacha packs (Pokémon, One Piece, sports, limited drops) you rip open to see what you pull 🔥 December Packs are LIVE with $1,000 in packs up for grabs 🎁 Tap in with Solflare Empire on Discord. @solflare",
-      "sentiment": "positive",
-      "likes": 6
-    },
-    {
-      "url": "https://x.com/JgadSagna/status/2134564372621987877",
-      "author_handle": "@JgadSagna",
-      "text": "Some pulls don't need an introduction. A 2026 Boa Hancock SR graded BGS 10 and insured for $2,725 is the kind of reveal that reminds you why opening Solflare Packs never gets old. Can anyone top this? 👀 @solflare #SolflarePacks #Solana",
+      "url": "https://x.com/IsaacO63541/status/2134676624607961582",
+      "author_handle": "@IsaacO63541",
+      "text": "This Detty December, Solflare Packs are live inside @solflare. Pick a pack, open it, and see your graded card reveal. Pokemon, One Piece, Sports, Dragonball, Riftbound, Watches and Pop are there. Which one are you opening first? https://t.co/32IXP6YMxr",
       "sentiment": "positive",
       "likes": 2
+    },
+    {
+      "url": "https://x.com/MurphyC__/status/2134937845840204191",
+      "author_handle": "@MurphyC__",
+      "text": "What are you gifting your loved ones this December?\n\nHave you considered Solflare packs? https://t.co/PtA9gvq9J9",
+      "sentiment": "positive",
+      "likes": 2
+    },
+    {
+      "url": "https://x.com/MemeForge07/status/2134617380605059468",
+      "author_handle": "@MemeForge07",
+      "text": "Empire Quest: December Packs is live.\nReal graded cards. In your Solflare wallet.\nRip it. Keep it. Flip it in 72h. Or ship the slab home.\n$1,000 in packs up for grabs.\nCreate. Spread the word.\nDeadline: Dec 31.\nThis is the hunt.\n@solflare @SolflareEmpire\n#SolflarePacks #Solana #EmpireQuest",
+      "sentiment": "positive",
+      "likes": 2
+    },
+    {
+      "url": "https://x.com/0xGlamor/status/2134932850629591088",
+      "author_handle": "@0xGlamor",
+      "text": "December packs are live on @solflare real graded cards, price and odds shown before you rip. Keep it, sell it back, or ship it home.\n\nDemo rip shown. 18+\n\n@SolflareEmpire https://t.co/hRjrEX1Z6H",
+      "sentiment": "positive",
+      "likes": 1
     }
   ],
   "new_creators": [
     {
-      "handle": "@PeakHobby",
-      "url": "https://x.com/PeakHobby",
-      "followers": 45291,
-      "segment": "Pokémon, One Piece, Lorcana & Magic collectibles",
+      "handle": "@RoaringSensei",
+      "url": "https://x.com/RoaringSensei",
+      "followers": 7171,
+      "segment": "Live pack streamer (YouTube/Twitch/X)",
       "crypto_friendly": "unknown",
-      "reason": "Large mainstream TCG account posting weekly PSA 10 One Piece sales roundups with strong engagement."
+      "reason": "Active GameStop Power Packs live streamer pulling strong engagement on pack-rip streams."
     },
     {
-      "handle": "@lilybrodi",
-      "url": "https://x.com/lilybrodi",
-      "followers": 33357,
-      "segment": "Crypto & Pokémon collectibles creator",
+      "handle": "@Driztcg",
+      "url": "https://x.com/Driztcg",
+      "followers": 12954,
+      "segment": "Crypto-curious TCG collector (Pokémon, One Piece, Naruto)",
       "crypto_friendly": "yes",
-      "reason": "Already does paid crypto + Pokémon #ad posts with solid engagement (71 likes, 14 replies)."
+      "reason": "Bridges crypto and multi-TCG collecting; high-reply posts on Pokémon and One Piece."
     },
     {
-      "handle": "@Rakermoon",
-      "url": "https://x.com/Rakermoon",
-      "followers": 14259,
-      "segment": "Physical collectibles enthusiast",
-      "crypto_friendly": "no",
-      "reason": "Vocal mainstream collector (132 likes on anti-digital-pack post); useful to watch for mainstream objections."
+      "handle": "@Treki33",
+      "url": "https://x.com/Treki33",
+      "followers": 17798,
+      "segment": "Solana gaming & collectibles creator",
+      "crypto_friendly": "yes",
+      "reason": "Runs the agency behind @SolanaGaming and covers Solana pack platforms with strong reach."
     },
     {
-      "handle": "@MichaelOliphant",
-      "url": "https://x.com/MichaelOliphant",
-      "followers": 12654,
-      "segment": "High-end Pokémon collector / live streamer (@TheKamex)",
+      "handle": "@EmberAmane",
+      "url": "https://x.com/EmberAmane",
+      "followers": 32188,
+      "segment": "Anime VTuber / One Piece TCG player",
       "crypto_friendly": "unknown",
-      "reason": "Pivoting his audience to a dedicated rare Pokémon card & live-streaming account."
+      "reason": "Mainstream anime/One Piece TCG audience; organic One Piece post hit 313 likes."
     },
     {
-      "handle": "@FV887606",
-      "url": "https://x.com/FV887606",
-      "followers": 3762,
-      "segment": "Crypto trader & Pokémon / One Piece / Lorcana collector",
+      "handle": "@uuryetkindeveci",
+      "url": "https://x.com/uuryetkindeveci",
+      "followers": 20148,
+      "segment": "Web3 / NFT collector",
       "crypto_friendly": "yes",
-      "reason": "Active crossover collector buying prescreened PSA 10 candidates across Pokémon, One Piece, and Lorcana."
+      "reason": "Already tried Solflare Dragon Ball packs organically and posted positive feedback."
     },
     {
-      "handle": "@0x_trophy",
-      "url": "https://x.com/0x_trophy",
-      "followers": 3537,
-      "segment": "Onchain gacha & phygital pack analyst",
+      "handle": "@incept1on_sol",
+      "url": "https://x.com/incept1on_sol",
+      "followers": 2006,
+      "segment": "Solana DeFi & RWA educator",
       "crypto_friendly": "yes",
-      "reason": "Publishes daily gacha news, weekly volume leaderboards, and hands-on pack UX reviews."
+      "reason": "Wrote a clear, accurate Solflare Packs walkthrough explaining odds, Collector Crypt custody, and shipping."
     },
     {
-      "handle": "@Banana_Mac_",
-      "url": "https://x.com/Banana_Mac_",
-      "followers": 1855,
-      "segment": "Digital sports collectibles & pack opener",
+      "handle": "@trycardsio",
+      "url": "https://x.com/trycardsio",
+      "followers": 1056,
+      "segment": "Digital pack data & EV analyst",
       "crypto_friendly": "yes",
-      "reason": "Active NBA Top Shot / NFL ALL DAY pack ripper (#BananaPeelsPacks) with solid pull-post engagement."
+      "reason": "Tracks weekly Collector Crypt and Courtyard pack sales and slab values."
     },
     {
-      "handle": "@Marki_exo",
-      "url": "https://x.com/Marki_exo",
-      "followers": 1630,
-      "segment": "Onchain gacha & Pokémon PSA 10 creator",
-      "crypto_friendly": "yes",
-      "reason": "Focused specifically on tokenized assets, pack openings, and Pokémon PSA 10 content."
-    },
-    {
-      "handle": "@tcgberg",
-      "url": "https://x.com/tcgberg",
-      "followers": 932,
-      "segment": "Pokémon TCG market research",
+      "handle": "@TheGradingGuy",
+      "url": "https://x.com/TheGradingGuy",
+      "followers": 258,
+      "segment": "Card grading educator (PSA/CGC/BGS/SGC)",
       "crypto_friendly": "unknown",
-      "reason": "Posts clean daily 'Card of the Day' PSA 10 breakdowns; good fit for data-minded collectors."
+      "reason": "Practical grading-cost and prep content resonating with sports and TCG collectors."
     },
     {
-      "handle": "@Texanrips",
-      "url": "https://x.com/Texanrips",
-      "followers": 151,
-      "segment": "Sports card pack ripper & eBay seller",
+      "handle": "@satoshifinds",
+      "url": "https://x.com/satoshifinds",
+      "followers": 648,
+      "segment": "Vintage Pokémon & rare collectibles researcher",
       "crypto_friendly": "unknown",
-      "reason": "Small account punching above its size on grading pain points (32 likes, 20 replies on PSA cost/wait)."
+      "reason": "Deep-cut vintage Pokémon card history and box-break research with engaged niche collectors."
+    },
+    {
+      "handle": "@YourGrails",
+      "url": "https://x.com/YourGrails",
+      "followers": 894,
+      "segment": "One Piece & TCG graded slab curator",
+      "crypto_friendly": "unknown",
+      "reason": "Posts BGS 10 / manga art One Piece chases and collector polls tied to Jump Festa."
     }
   ],
   "post_ideas": [
     {
-      "idea": "Skip the grading wait and two-way shipping (reacting to PSA fee/wait debates)",
-      "draft_copy": "Sending a raw card to get graded means paying fees, shipping it both ways, and waiting weeks to see the slab.\n\nWith Solflare Packs, every card is already PSA or Beckett graded and vaulted by Collector Crypt before you rip. Keep it in your wallet, ship the slab home, or sell it back within 72 hours.",
+      "idea": "Simple shelf-pick question across Solflare Packs categories (inspired by @solanagaming's 31-reply prompt).",
+      "draft_copy": "If you could add one graded slab to your shelf today — Pokémon, One Piece, sports, or a watch — which one are you picking? Drop your grail below.",
       "needs_legal_check": false
     },
     {
-      "idea": "Respect-the-hobby post for skeptical physical collectors (free demo angle)",
-      "draft_copy": "Fair take: digital packs only make sense if the cards behind them are real.\n\nEvery Solflare Pack pulls a real graded card stored and insured with Collector Crypt — and you can ship it straight to your shelf. Want to see how it works without spending anything? Try the free demo inside Solflare.",
+      "idea": "Grading hassle contrast (inspired by @TheGradingGuy's post on grading fees and two-way insured shipping).",
+      "draft_copy": "Submitting raw cards means paying grading fees, covering insured shipping both ways, and waiting weeks to see what comes back. With Solflare Packs, every pull is already graded (PSA/Beckett) and vaulted by Collector Crypt — and you can try the free demo first. 18+.",
       "needs_legal_check": false
     },
     {
-      "idea": "One Piece collector poll: vault vs. shelf",
-      "draft_copy": "One Piece graded cards have been everywhere this week.\n\nIf you pull a PSA or Beckett graded Luffy or Boa Hancock, what's your move?\n- Ship the slab home for the shelf\n- Keep it vaulted onchain\n- Sell it back within 72 hours\n\nOdds are shown before you open. 18+.",
-      "needs_legal_check": true
+      "idea": "Light One Piece TCG vs Pokémon collector poll riding the Jump Festa / One Piece feed buzz.",
+      "draft_copy": "One Piece TCG has been all over the feed this week. Are you chasing manga art slabs or sticking with classic Pokémon?",
+      "needs_legal_check": false
     }
   ],
-  "sources_note": "Scanned X via searchPostsAll across 13 queries covering the 24-hour window 2026-12-19T09:00:00Z to 2026-12-20T09:02:00Z (286 unique posts reviewed). Engagement and follower counts come directly from X API public_metrics. Cross-checked all new_creators against 61 existing handles in /workspace/collector-base/collector-base.csv."
+  "sources_note": "X full-archive search via Grok Bot x connector covering 2026-12-20T09:00:00Z to 2026-12-21T09:10:00Z (11 queries, 195+ unique posts reviewed; spam, bots, and NSFW accounts excluded). Schema fetched from arignes/marketing-signals/schema/signals.schema.json. Existing creators cross-checked against /workspace/collector-base/collector-base.csv (65 handles)."
 }
