@@ -1,288 +1,307 @@
 {
-  "generated_at": "2026-12-24T10:10:00+01:00",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T10:10:00+01:00",
+  "date": "2026-12-25",
   "status": "ok",
   "window_hours": 24,
-  "summary": "Digital pack competitors pushed aggressive holiday offers over the last 24 hours: Collector Crypt launched a credit-card promo giving a free $25 pack with any card purchase, GameStop Power Packs offered a limited-time Purchase Price Guarantee through Instant Buyback alongside a live creator stream, and Courtyard rolled out a $10 Graded Pokémon Pack. Pricing transparency also stayed in focus as Renaiss added NeoTrade Cards for live same-grade sales comps, while onchain gacha volume hit $11.76M on Dec 23 ($9.36M on Collector Crypt). On the mainstream hobby side, a viral post about delayed Christmas Pokémon card shipping racked up 2,300 likes and collectors debated PSA grading data showing Pokémon and One Piece characters outgrading top sports stars. Solflare Packs saw steady positive community posts around December Packs, highlighting in-wallet pulls, Collector Crypt vaulting, and flexible keep-or-buyback options.",
+  "summary": "Holiday drops and collector pain points dominated the last 24 hours on X. Competitors leaned into Christmas hooks: Courtyard shipped a redesigned app, Collector Crypt distributed 170M airdrop points, and GameStop Power Packs brought back its Sports PSA 10s pack. Mainstream Pokémon chatter stayed focused on beating scalpers at retail (Best Buy, Costco) while crypto-native accounts debated whether crypto platforms truly understand hobby collectors. Solflare Packs mentions were upbeat and driven by holiday ripping posts from the community and Solflare Guardians, with no negative sentiment spotted.",
   "top_posts": [
     {
-      "url": "https://x.com/ton555i/status/2135799702172115182",
-      "author_handle": "@ton555i",
-      "text": "My boyfriend’s Pokémon cards won’t come in time for Christmas, but I didn’t wanna just screenshot the shipping so I made a fake card explaining it instead 💀 https://t.co/VcO2zxL1KJ",
-      "created_at": "2026-12-23T18:08:24.000Z",
-      "likes": 2300,
-      "reposts": 56,
-      "replies": 11,
-      "quotes": 0,
-      "topic": "Collector pain points / shipping",
-      "why_it_matters": "Viral holiday post (2,300 likes) highlighting slow physical card shipping—an easy, relatable contrast with ripping graded cards digitally and shipping only when you want."
+      "url": "https://x.com/River/status/2136128325886398964",
+      "author_handle": "@River",
+      "text": "Crypto exchanges sell Pokémon cards. Investing apps push sports betting. Prediction markets bet on the weather. Does anyone want their clients to build wealth anymore?",
+      "created_at": "2026-12-24T15:54:14.000Z",
+      "likes": 449,
+      "reposts": 26,
+      "replies": 40,
+      "quotes": 5,
+      "topic": "crypto_collectibles_sentiment",
+      "why_it_matters": "High-reach critique (449 likes) of crypto platforms selling Pokémon cards—shows skepticism Solflare Packs must counter by leading with real collector utility rather than hype."
     },
     {
-      "url": "https://x.com/powerpacks/status/2135819030720323871",
-      "author_handle": "@powerpacks",
-      "text": "The stocking stuffers keep coming. 🎄 For a limited time, buy any Power Pack and receive a Purchase Price Guarantee at the same level through Instant Buyback. https://t.co/QLIhBVPMAe",
-      "created_at": "2026-12-23T19:25:13.000Z",
-      "likes": 205,
-      "reposts": 40,
-      "replies": 13,
-      "quotes": 0,
-      "topic": "Competitor promo / buyback",
-      "why_it_matters": "GameStop Power Packs is testing a limited-time 100% Purchase Price Guarantee via Instant Buyback, raising the bar on holiday buyer confidence."
-    },
-    {
-      "url": "https://x.com/Collector_Crypt/status/2135796024467931531",
-      "author_handle": "@Collector_Crypt",
-      "text": "Season’s greetings from all of us at Collector Crypt. 🎁 We’ve left a little something under the tree for you. For a limited time, purchase any pack with a credit card in the Collector Crypt app and receive a free $25 Exclusive Pack. Details below. ↓ https://t.co/DmYsJI96aI",
-      "created_at": "2026-12-23T17:53:48.000Z",
-      "likes": 161,
-      "reposts": 58,
-      "replies": 57,
-      "quotes": 7,
-      "topic": "Payments / competitor promo",
-      "why_it_matters": "Collector Crypt is directly incentivizing credit card purchases with a free $25 pack—a strong signal for Solflare Packs' upcoming Apple Pay / Google Pay card rollout via Coinflow."
-    },
-    {
-      "url": "https://x.com/Courtyard_io/status/2135786026803294597",
-      "author_handle": "@Courtyard_io",
-      "text": "You asked, we listened 🎅 Introducing the $10 Graded Pokémon Pack. https://t.co/3NWLHRBKvG",
-      "created_at": "2026-12-23T17:14:04.000Z",
-      "likes": 91,
-      "reposts": 59,
-      "replies": 9,
-      "quotes": 2,
-      "topic": "Competitor launch / entry pricing",
-      "why_it_matters": "Courtyard lowered its entry point with a $10 Graded Pokémon Pack, targeting impulse and holiday-gift buyers."
-    },
-    {
-      "url": "https://x.com/RoaringSensei/status/2135888617054904775",
-      "author_handle": "@RoaringSensei",
-      "text": "$15 to $5,000 GameStop Power Packs LIVE 🎄 Win a 30th Celebration UPC #ad https://t.co/y2WWRDfced",
-      "created_at": "2026-12-24T00:01:43.000Z",
-      "likes": 73,
-      "reposts": 30,
-      "replies": 8,
-      "quotes": 4,
-      "topic": "Live breaks / creator marketing",
-      "why_it_matters": "GameStop-sponsored live stream (boosted by @powerpacks) shows how live pack-ripping creators remain a key driver of mainstream digital pack awareness."
-    },
-    {
-      "url": "https://x.com/renaissxyz/status/2135691581894381706",
-      "author_handle": "@renaissxyz",
-      "text": "Got a card you’ve been eyeing on Renaiss? 🃏 With NeoTrade Cards from @NeoSoulAI, you can see what the same card in the same grade has sold for recently while browsing the Renaiss Marketplace. Pick a card on your watchlist and give it a try. 💛 https://t.co/730sHKTSuw",
-      "created_at": "2026-12-23T10:58:47.000Z",
-      "likes": 27,
+      "url": "https://x.com/SkylarArtaggat/status/2136270931920306674",
+      "author_handle": "@SkylarArtaggat",
+      "text": "BEST BUY HAD POKEMON AND THE SCALPERS DIDN’T KNOW ABOUT IT I WINNNN!!! MERRY CHRISTMAS TO MEEEEE https://t.co/kMoNlNsKTL",
+      "created_at": "2026-12-25T01:20:54.000Z",
+      "likes": 427,
       "reposts": 4,
-      "replies": 6,
-      "quotes": 3,
-      "topic": "Competitor feature / pricing transparency",
-      "why_it_matters": "Renaiss integrated NeoTrade Cards to show recent same-grade sales comps in-marketplace, following Courtyard's Price Guide launch the day before."
-    },
-    {
-      "url": "https://x.com/0xAlienWho/status/2136011430432215496",
-      "author_handle": "@0xAlienWho",
-      "text": "A collector never stops collecting. This Christmas, he found a new way to hunt for his missing piece. Welcome to the world of Solflare Packs. https://t.co/H4MRQFeUJt",
-      "created_at": "2026-12-24T08:09:44.000Z",
-      "likes": 13,
-      "reposts": 9,
       "replies": 7,
-      "quotes": 0,
-      "topic": "Solflare Packs mention / organic creative",
-      "why_it_matters": "Top organic community post for Solflare Packs in the last 24h, using a short Christmas collector story format."
+      "quotes": 1,
+      "topic": "retail_scalpers_pain_point",
+      "why_it_matters": "Viral holiday post (427 likes) celebrating finding Pokémon packs at Best Buy before scalpers—reinforces how frustrated mainstream buyers are with empty retail shelves."
     },
     {
-      "url": "https://x.com/0x_trophy/status/2136015606658863234",
-      "author_handle": "@0x_trophy",
-      "text": "The Gacha Times No. 38🗞️ → @dripshop_live: Dripcember Day 4 brings the $1 Fire & Ice Pack for 24 hours only, with Skyridge Charizard and 1st Edition Articuno as the big chases. → @renaissxyz: Integrated with @NeoSoulAI to launch NeoTrade Cards, a Chrome extension showing card valuations, recent sales and rarity inside the Renaiss marketplace. → @renaissxyz: Teased its Christmas Pack, dropping December 25 at 5 PM (UTC+8). → @Topmarket: Top Rise Season is live with 500,000 USDC in prizes, running Dec 23 to Jan 20. → @Courtyard_io: Introduced the $10 Graded Pokémon Pack. → @Collector_Crypt: Holiday offer: buy any pack with a credit card in the app and get a free $25 Exclusive Pack. → @CardzGame: The Weiß Schwarz Re:ZERO Vol. 4 pack is now live. → @dyli_io: The Pokémon Starter pack is now live for only $10. → @GEMINT: The $10 Christmas Pack is now live. Deals & events: → @CollectorClubHQ: Special Delibery $12,500 prize draw, ends Christmas Day at 11:59 PM ET → @powerpacks: Buy any Power Pack and get a Purchase Price Guarantee at the same level through Instant Buyback Record card sale: → Pokémon Legendary Collection Reverse Holo Abra PSA 10: $79,613 (world record for an Abra, sold at Alt, via @mnstr) Daily volume, Dec 23: $11.76M → @Collector_Crypt: $9.36M → @renaissxyz: $771.2K → @Courtyard_io: $738.7K → @phygitals: $571.4K → @Beezie: $407.9K → @GEMINT: $360.0K → @Topmarket: $124.3K → @CardzGame: $93.0K → @deadstock_app: $24.6K → @dyli_io: $21.2K → @gacha_game_: $21.2K → @ripcars: $4.7K → @thebyefun: $1,238 → @catchem_app: $66 favorite drop today? reply below 👇",
-      "created_at": "2026-12-24T08:26:20.000Z",
-      "likes": 2,
-      "reposts": 0,
+      "url": "https://x.com/powerpacks/status/2136147772856299568",
+      "author_handle": "@powerpacks",
+      "text": "Made the list. Checked it twice. All 10s. 🧑‍🎄 The Sports: PSA 10s pack is back and live for a limited time. https://t.co/RhO7cHLvDy",
+      "created_at": "2026-12-24T17:11:31.000Z",
+      "likes": 227,
+      "reposts": 46,
+      "replies": 5,
+      "quotes": 1,
+      "topic": "competitor_power_packs",
+      "why_it_matters": "GameStop Power Packs' holiday Sports PSA 10s drop drew 227 likes and 46 reposts, showing strong demand for curated graded-card packs during the holidays."
+    },
+    {
+      "url": "https://x.com/Collector_Crypt/status/2136169205288366379",
+      "author_handle": "@Collector_Crypt",
+      "text": "Christmas came a little early this year. 🎁 December’s airdrop is complete, with 170 million points distributed to our community. Thank you for making this year so special. Happy holidays from all of us at Collector Crypt! https://t.co/E1NBJrdOTK",
+      "created_at": "2026-12-24T18:36:41.000Z",
+      "likes": 117,
+      "reposts": 14,
+      "replies": 23,
+      "quotes": 1,
+      "topic": "competitor_collector_crypt",
+      "why_it_matters": "Collector Crypt (Solflare Packs' vaulting partner) closed its December airdrop with 170M points distributed (117 likes, 23 replies), driving holiday retention."
+    },
+    {
+      "url": "https://x.com/Courtyard_io/status/2136162799743389778",
+      "author_handle": "@Courtyard_io",
+      "text": "Closer to what you love. Better than ever ✨ Introducing the redesigned Courtyard app, built around the way you collect. Update your app and give it a rip. https://t.co/4B2ikVbx2d",
+      "created_at": "2026-12-24T18:11:14.000Z",
+      "likes": 62,
+      "reposts": 42,
+      "replies": 9,
+      "quotes": 0,
+      "topic": "competitor_courtyard",
+      "why_it_matters": "Courtyard shipped a redesigned mobile app built around collecting and ripping (62 likes, 42 reposts), raising the UX bar for phygital card apps."
+    },
+    {
+      "url": "https://x.com/joeday17821/status/2136107825029947448",
+      "author_handle": "@joeday17821",
+      "text": "After that disaster of a box rip of Topps Chrome Marvel Studios we did for the channel, I am now seeing insane prices for some of the hits. This is a friendly reminder to not be consumed by FOMO and remember, especially with the autos, there are cheaper/better ones out there... https://t.co/GTI7GTOE96",
+      "created_at": "2026-12-24T14:32:47.000Z",
+      "likes": 90,
+      "reposts": 2,
+      "replies": 3,
+      "quotes": 0,
+      "topic": "pack_rips_fomo",
+      "why_it_matters": "Candid collector warning (90 likes) after a rough Topps Chrome box rip—reminds us to keep Solflare Packs messaging grounded and free of FOMO or price hype."
+    },
+    {
+      "url": "https://x.com/Ninjasurprise_/status/2136112550819639592",
+      "author_handle": "@Ninjasurprise_",
+      "text": "What separates Pokémon cards from NFTs and crypto is the loyal community Pokemon has built over 30 years. Price up or down, Pokebros are collecting and chilling. While crypto bros dump on their community and move on to the next shiny thing.",
+      "created_at": "2026-12-24T14:51:33.000Z",
+      "likes": 56,
+      "reposts": 2,
+      "replies": 10,
+      "quotes": 0,
+      "topic": "collector_culture_vs_crypto",
+      "why_it_matters": "Web3-native Pokémon collector (56 likes) highlights that Pokémon fans collect for the hobby, not quick flips—useful framing as Solflare expands to mainstream card buyers."
+    },
+    {
+      "url": "https://x.com/TheGradingGuy/status/2136198733033537749",
+      "author_handle": "@TheGradingGuy",
+      "text": "Do not rip open a PSA 10 straight out of a freezing mailbox. Cold plastic sweats in a warm house, and moisture is how you get a foggy slab or a wavy card. Let the mailer sit sealed for an hour. Yes, even on Christmas Eve. Suffer. https://t.co/1TGRGLdDnX",
+      "created_at": "2026-12-24T20:34:01.000Z",
+      "likes": 26,
+      "reposts": 1,
       "replies": 0,
       "quotes": 0,
-      "topic": "Market volume / competitor tracker",
-      "why_it_matters": "Daily gacha digest reporting $11.76M total onchain pack volume on Dec 23 ($9.36M on Collector Crypt) plus Drip Shop's $1 Fire & Ice Pack."
-    },
-    {
-      "url": "https://x.com/zackyap/status/2135803871780020384",
-      "author_handle": "@zackyap",
-      "text": "Pop culture era? Pikachu (1.68M), Charizard (1.13M), Monkey D. Luffy (902K) and even Gengar (494K) ALL outgraded Shohei Ohtani (483K) and Michael Jordan (454K) at PSA this year. One Piece alone hit 2.8 million cards and beat both Basketball and Football. And PSA graded 172,059 copies of ONE Japanese McDonald's Pikachu promo, which is more than all 10 of the most graded sports cards combined. Meanwhile out of 22,374 copies of 1999 Base Set Charizard graded in 2026, literally ONE got a PSA 10. Are we officially living in a TCG world now or is this just Pokemon's 30th anniversary peaking?",
-      "created_at": "2026-12-23T18:24:59.000Z",
-      "likes": 6,
-      "reposts": 2,
-      "replies": 1,
-      "quotes": 0,
-      "topic": "Category demand / Pokémon & One Piece",
-      "why_it_matters": "PSA grading breakdown showing Pikachu, Charizard, Luffy and Gengar all outgrading Ohtani and Jordan—validating Solflare Packs' Pokémon and One Piece focus."
+      "topic": "grading_shipping_pain_point",
+      "why_it_matters": "Practical PSA 10 cold-weather shipping warning (26 likes) shows real collector anxiety around physical delivery—an organic angle for vaulted storage until ready to ship."
     }
   ],
   "competitor_news": [
     {
+      "project": "Courtyard",
+      "headline": "Launched a redesigned Courtyard app built around collecting and ripping packs.",
+      "url": "https://x.com/Courtyard_io/status/2136162799743389778",
+      "date": "2026-12-24"
+    },
+    {
       "project": "Collector Crypt",
-      "headline": "Launched a limited-time holiday credit card offer: buy any pack with a credit card in the Collector Crypt app and get a free $25 Exclusive Pack.",
-      "url": "https://x.com/Collector_Crypt/status/2135796024467931531",
-      "date": "2026-12-23"
+      "headline": "Completed its December airdrop, distributing 170 million points to the community.",
+      "url": "https://x.com/Collector_Crypt/status/2136169205288366379",
+      "date": "2026-12-24"
     },
     {
       "project": "GameStop Power Packs",
-      "headline": "Rolled out a limited-time Purchase Price Guarantee at the same tier level via Instant Buyback, paired with a sponsored holiday livestream by @RoaringSensei.",
-      "url": "https://x.com/powerpacks/status/2135819030720323871",
-      "date": "2026-12-23"
-    },
-    {
-      "project": "Courtyard",
-      "headline": "Introduced a new $10 Graded Pokémon Pack, lowering its entry price for holiday and casual buyers.",
-      "url": "https://x.com/Courtyard_io/status/2135786026803294597",
-      "date": "2026-12-23"
-    },
-    {
-      "project": "Renaiss",
-      "headline": "Integrated NeoSoulAI's NeoTrade Cards extension to display recent same-grade sales comps inside the Renaiss Marketplace.",
-      "url": "https://x.com/renaissxyz/status/2135691581894381706",
-      "date": "2026-12-23"
-    },
-    {
-      "project": "Disney Pinnacle",
-      "headline": "Launched Daily Trivia and The Forge on the Engage tab alongside four holiday releases ($5 Mystery Capsules and $50 Holiday Packs).",
-      "url": "https://x.com/DisneyPinnacle/status/2135811998831219126",
-      "date": "2026-12-23"
+      "headline": "Brought back the limited-time Sports: PSA 10s pack for Christmas.",
+      "url": "https://x.com/powerpacks/status/2136147772856299568",
+      "date": "2026-12-24"
     },
     {
       "project": "NBA Top Shot",
-      "headline": "Announced seven Deck the Hoops Premium Pack quests opening Dec 25 at 12 PM ET with early-access draws and guaranteed $149 packs.",
-      "url": "https://x.com/NBATopShot/status/2135918012385374522",
+      "headline": "Brought back its Deck the Hoops set for the first time in 5 years and teased Christmas Day Rookie Debuts /99 Origins auctions.",
+      "url": "https://x.com/NBATopShot/status/2136120774192689250",
       "date": "2026-12-24"
     },
     {
-      "project": "Watch.fun",
-      "headline": "Entered the final day of its Christmas giveaway awarding four $25 watch packs to active box rippers.",
-      "url": "https://x.com/watchdotfun/status/2135965296729141384",
+      "project": "Topps Digital",
+      "headline": "Ran Day 11 of its 12 Days of Topps holiday promo and dropped WWE SLAM Kiss Cards.",
+      "url": "https://x.com/ToppsDigital/status/2136197754078548144",
       "date": "2026-12-24"
     },
     {
-      "project": "Drip Shop",
-      "headline": "Dripcember Day 4 launched a 24-hour $1 Fire & Ice Pack featuring Skyridge Charizard and 1st Edition Articuno chases (via The Gacha Times).",
-      "url": "https://x.com/0x_trophy/status/2136015606658863234",
+      "project": "Arena Club",
+      "headline": "Sponsored a live Eagles-Texans giveaway with the Green Light podcast (one Gold pack per sack).",
+      "url": "https://x.com/greenlight/status/2136131055581049232",
+      "date": "2026-12-24"
+    },
+    {
+      "project": "Mallow",
+      "headline": "Ran a zero-SOL Christmas Eve vault drop inside the Mallow wallet featuring a PSA 10 Magneton #159 and Surging Sparks ETB.",
+      "url": "https://x.com/mallowdotart/status/2136128571361915364",
       "date": "2026-12-24"
     }
   ],
   "solflare_mentions": [
     {
-      "url": "https://x.com/0xAlienWho/status/2136011430432215496",
-      "author_handle": "@0xAlienWho",
-      "text": "A collector never stops collecting. This Christmas, he found a new way to hunt for his missing piece. Welcome to the world of Solflare Packs. https://t.co/H4MRQFeUJt",
+      "url": "https://x.com/MicheAleNFT/status/2136053589315305722",
+      "author_handle": "@MicheAleNFT",
+      "text": "Gm☕️ Santa came early this Christmas @solflare packs are fire https://t.co/NHv8uPy8wT",
       "sentiment": "positive",
-      "likes": 13
+      "likes": 33
     },
     {
-      "url": "https://x.com/Mi_Tion111/status/2136016724184965235",
-      "author_handle": "@Mi_Tion111",
-      "text": "I’m sure you don’t want to miss this for any reason. @inno_sol and @jussy_world on the same stage? Meanwhile, I’m ripping some @Collector_Crypt Gacha Packs directly from my @solflare wallet while waiting for the alpha at 6 PM UTC. Would you keep or sell if you pulled these? 👀 https://t.co/bJzI5ssght https://t.co/vpPwu5RfwL",
+      "url": "https://x.com/khing_ladipoe/status/2136194004001919480",
+      "author_handle": "@khing_ladipoe",
+      "text": "christmas shopping is cool, but have you tried gifting yourself a little suspense? that’s one thing i enjoy about @solflare packs. you never know what you’re going to pull until you open one. every pack is a new opportunity to discover something worth adding to your https://t.co/0xGrlHE1X0",
       "sentiment": "positive",
-      "likes": 3
+      "likes": 22
     },
     {
-      "url": "https://x.com/xlegend00/status/2135846464525865222",
-      "author_handle": "@xlegend00",
-      "text": "Closing out 2026 with December Packs on Solflare. Real graded cards (Pokémon, One Piece, sports…) opened directly in your wallet. Pay with USDC, get the NFT title instantly, and the actual physical card stays vaulted by Collector Crypt. @solflare https://t.co/bBEx6P6TJL",
+      "url": "https://x.com/Andy_chiky/status/2136346695944601828",
+      "author_handle": "@Andy_chiky",
+      "text": "Gm woke up checking the charts and opening packs right inside my @solflare wallet, holiday grind never stops https://t.co/LSgSZqRiDW",
       "sentiment": "positive",
-      "likes": 2
+      "likes": 21
     },
     {
-      "url": "https://x.com/RourKeizi/status/2136016727922377077",
-      "author_handle": "@RourKeizi",
-      "text": "Day 3 of Solflare December Packs!🎁🔥 Rip it. Keep it. Flip it. Your cards, your choice! Hold them, trade them, redeem them or sell them back for up to 93% value. Every pack brings a new surprise.👀 What's your strategy: Keep it or flip it? @solflare #Solflare #DecemberPacks https://t.co/lmkSMiq5pa",
+      "url": "https://x.com/svofshahr/status/2136035905890902418",
+      "author_handle": "@svofshahr",
+      "text": "The December @solflare Packs looking 2 of my most recent pulls from Solflare Packs. Thanks to Solfare &amp; @Collector_Crypt collecting collectibles on chain were never this fun &amp; easy Join us at @SolflareEmpire and rip some packs inside your Solflare wallet anon https://t.co/TS1ZQBH04n",
       "sentiment": "positive",
-      "likes": 2
+      "likes": 19
     },
     {
-      "url": "https://x.com/AKdemiRh0/status/2136019299043316200",
-      "author_handle": "@AKdemiRh0",
-      "text": "@solflare The Blastoise alone makes this pack look worth checking out 👀",
+      "url": "https://x.com/Solsmart12/status/2136361304247898264",
+      "author_handle": "@Solsmart12",
+      "text": "Good morning and merry Christmas Manifesting @solflare Packs starter Pokémon Gacha packs Anything is possible maybe my lucky day tag someone for your Christmas gift https://t.co/SYPLc2lKe4",
       "sentiment": "positive",
-      "likes": 1
+      "likes": 16
+    },
+    {
+      "url": "https://x.com/byJamesMarston/status/2136141521313247486",
+      "author_handle": "@byJamesMarston",
+      "text": "Stop calling @solflare just a wallet in 2026 One app gets you: > MoneyGram cash-outs > Virtual Visa + 1.5% USDC cashback > Up to 9.47% APY on USDC & 4.91% on SOL > Perps up to 40x > Gacha packs > xStocks competition And people still call it just a wallet What do you use Solflare for the most?",
+      "sentiment": "positive",
+      "likes": 15
+    },
+    {
+      "url": "https://x.com/MurphyC__/status/2136161937322877266",
+      "author_handle": "@MurphyC__",
+      "text": "Your @solflare wallet Ripping Packs, Trading Perps, Earning yield on USDC, and Staking SOL all at once. https://t.co/wqxcy4uaZE",
+      "sentiment": "positive",
+      "likes": 11
+    },
+    {
+      "url": "https://x.com/arife_43/status/2136345958372020398",
+      "author_handle": "@arife_43",
+      "text": "Woke up thinking about ripping a few more packs today, @solflare better bring me some luck this time",
+      "sentiment": "positive",
+      "likes": 11
     }
   ],
   "new_creators": [
     {
-      "handle": "@RoaringSensei",
-      "url": "https://x.com/RoaringSensei",
-      "followers": 7173,
-      "segment": "Live breaker / digital pack streamer",
+      "handle": "@ricanking6",
+      "url": "https://x.com/ricanking6",
+      "followers": 32295,
+      "segment": "Sports cards",
       "crypto_friendly": "unknown",
-      "reason": "Streams GameStop Power Packs live on YouTube, Twitch and X; high live engagement (73 likes, 30 reposts) and directly reaches digital pack openers."
+      "reason": "Active sports cards commentator and DropsMonitor owner; his 2026 Topps Chrome Football Logofractor post got 84 likes and 24 replies."
     },
     {
-      "handle": "@WeTheHobby",
-      "url": "https://x.com/WeTheHobby",
-      "followers": 6444,
-      "segment": "Sports cards & live breaks",
-      "crypto_friendly": "no",
-      "reason": "Active Whatnot and Fanatics Live breaking channel discussing One Piece crossing over into sports card shows—good bridge for mainstream breakers."
-    },
-    {
-      "handle": "@shotguncaio",
-      "url": "https://x.com/shotguncaio",
-      "followers": 43116,
-      "segment": "Crypto-curious Pokémon collector",
+      "handle": "@Ninjasurprise_",
+      "url": "https://x.com/Ninjasurprise_",
+      "followers": 3005,
+      "segment": "Pokémon TCG / Web3 crossover",
       "crypto_friendly": "yes",
-      "reason": "Large Pokémon collector and Web3 community voice (43.1K followers) actively covering digital collectibles protocols."
+      "reason": "Pokémon collector since '98 with Meta and Polygon background; his post contrasting Pokémon collector loyalty with crypto drew 56 likes and 10 replies."
+    },
+    {
+      "handle": "@TheGradingGuy",
+      "url": "https://x.com/TheGradingGuy",
+      "followers": 1813,
+      "segment": "Card grading education",
+      "crypto_friendly": "unknown",
+      "reason": "Posts practical PSA/CGC/BGS grading math and slab-care tips; his Christmas Eve cold-mailbox PSA 10 warning got 26 likes."
+    },
+    {
+      "handle": "@RhiannonVinado",
+      "url": "https://x.com/RhiannonVinado",
+      "followers": 2585,
+      "segment": "Pokémon pack opener",
+      "crypto_friendly": "unknown",
+      "reason": "Self-described pack ripper posting playful holiday Pokémon content (21 likes, 5 replies) with an engaged collector audience."
+    },
+    {
+      "handle": "@LugiaConsulting",
+      "url": "https://x.com/LugiaConsulting",
+      "followers": 2065,
+      "segment": "Vintage Pokémon / crypto-curious",
+      "crypto_friendly": "yes",
+      "reason": "Shares vintage Pokémon market data and collecting strategy; bio notes BTC background and his 1996 Carddass thread drew 18 likes."
+    },
+    {
+      "handle": "@joeday17821",
+      "url": "https://x.com/joeday17821",
+      "followers": 1438,
+      "segment": "Sports & entertainment box ripper",
+      "crypto_friendly": "unknown",
+      "reason": "YouTube hobby collector who shared a candid Topps Chrome Marvel box rip FOMO reminder that got 90 likes."
     },
     {
       "handle": "@0x_trophy",
       "url": "https://x.com/0x_trophy",
-      "followers": 3565,
-      "segment": "Onchain gacha & digital packs media",
+      "followers": 3576,
+      "segment": "Digital packs / gacha news",
       "crypto_friendly": "yes",
-      "reason": "Publishes daily 'The Gacha Times' recapping Collector Crypt, Courtyard, Renaiss, Power Packs and daily volume—strong organic visibility channel for Solflare Packs updates."
+      "reason": "Covers digital pack platforms daily (including Renaiss on Binance Wallet); his breakdown got 20 likes and 5 reposts."
     },
     {
-      "handle": "@Iamvinciiii",
-      "url": "https://x.com/Iamvinciiii",
-      "followers": 2409,
-      "segment": "Onchain gacha / Pokémon collector",
-      "crypto_friendly": "yes",
-      "reason": "Active gacha and graded Pokémon enthusiast posting about PSA 10 Charizard milestones with strong engagement (26 likes, 7 reposts)."
-    },
-    {
-      "handle": "@0xAlienWho",
-      "url": "https://x.com/0xAlienWho",
-      "followers": 1946,
-      "segment": "Solana video creator / storyteller",
-      "crypto_friendly": "yes",
-      "reason": "Already creating organic holiday video content for Solflare Packs (13 likes, 9 reposts, 7 replies)—easy warm outreach for creator collab."
-    },
-    {
-      "handle": "@zackyap",
-      "url": "https://x.com/zackyap",
-      "followers": 908,
-      "segment": "Pokémon & One Piece TCG store founder",
+      "handle": "@tradetash",
+      "url": "https://x.com/tradetash",
+      "followers": 3374,
+      "segment": "Pokémon retail & market tracker",
       "crypto_friendly": "unknown",
-      "reason": "Founder of Cards Central (Singapore) with 30 years in cards, sharing data-backed PSA grading commentary on Pokémon and One Piece."
+      "reason": "Tracks Pokémon retail drops and sellouts; his Costco 2-pack sellout post drew 30 likes."
     },
     {
-      "handle": "@Gmoney062389",
-      "url": "https://x.com/Gmoney062389",
-      "followers": 469,
-      "segment": "Digital pack opener / Pokémon collector",
+      "handle": "@HallOfFameShop",
+      "url": "https://x.com/HallOfFameShop",
+      "followers": 594,
+      "segment": "Sports card collector",
       "crypto_friendly": "unknown",
-      "reason": "Actively rips digital packs (GameStop Power Packs) and shares chase pulls like Charizard EX and Full Art Pikachu—exactly the mainstream-to-digital buyer profile."
+      "reason": "Mainstream sports card collector posting real-life pulls; his Topps Chrome Mega hit got 32 likes."
+    },
+    {
+      "handle": "@useCardLedger",
+      "url": "https://x.com/useCardLedger",
+      "followers": 2535,
+      "segment": "Pokémon & One Piece TCG",
+      "crypto_friendly": "unknown",
+      "reason": "Posts concise Pokémon and One Piece TCG collector commentary and discussion prompts."
     }
   ],
   "post_ideas": [
     {
-      "idea": "Holiday shipping delay joke vs. instant pack rip",
-      "draft_copy": "Nothing hurts like 'estimated delivery: January 8' on a Christmas card order.\n\nIf you just want to rip a graded pack today, you can open one right inside Solflare—keep it vaulted, sell it back within 72 hours, or ship it home whenever you're ready.\n\nTry the free demo first. 18+.",
+      "idea": "Holiday retail shelf-hunt vs. ripping from the couch (light meme tying into the Best Buy / Costco scalper chatter, highlighting the free demo).",
+      "draft_copy": "Holiday shopping checklist:\n- Drive to 3 stores looking for Pokémon packs\n- Find empty shelves\n- Go home and rip a real graded card from the couch instead\n\nYou can test a Solflare Pack for free with the demo first. 18+.",
       "needs_legal_check": false
     },
     {
-      "idea": "Pokémon & One Piece vs. sports cards poll",
-      "draft_copy": "Pikachu, Charizard, Luffy, and Gengar all outgraded Ohtani and Jordan at PSA this year.\n\nIf you're opening one graded pack over the holidays, which lane are you picking?\n\n1. Pokémon\n2. One Piece\n3. Sports\n4. Watches",
+      "idea": "Cold-weather slab care / vault angle (riffing on collector anxiety about freezing mailboxes fogging up graded slabs).",
+      "draft_copy": "PSA for anyone getting graded cards in the mail this week: let the package warm up to room temp before you open it so moisture doesn't fog the slab.\n\nOr keep your pull vaulted and insured until you're ready to ship it home.",
       "needs_legal_check": false
     },
     {
-      "idea": "Upfront odds & free demo trust check",
-      "draft_copy": "Every collector knows the feeling of a cold streak making you wonder how a pack actually works.\n\nOn Solflare Packs, odds are shown before you open, every card is real and graded (vaulted by Collector Crypt), and you can test the free demo before spending a cent. 18+.",
-      "needs_legal_check": true
+      "idea": "Simple collector nostalgia prompt (mirroring NBA Top Shot's high-reply 'oldest Moment' format to engage real Pokémon and sports card fans without crypto jargon).",
+      "draft_copy": "What's the oldest card still sitting in your binder? Drop a photo or tell us the year.",
+      "needs_legal_check": false
     }
   ],
-  "sources_note": "Collected via X API (search_posts_all) across 15 queries covering card pack openings, phygital/digital collectibles competitors, Solflare Packs mentions, collector pain points, and payments/card-onramp talk from 2026-12-23T09:05:00Z to 2026-12-24T09:06:00Z. Excluded accounts already listed in /workspace/collector-base/collector-base.csv (65 handles)."
+  "sources_note": "Scanned 361 unique public X posts via the X connector's search_posts_all across 18 targeted queries covering 2026-12-24T09:05:00Z to 2026-12-25T09:05:00Z (24 hours). All engagement metrics, timestamps, and follower counts are taken directly from the X API with no estimates. Excluded handles already listed in /workspace/collector-base/collector-base.csv (61 handles)."
 }
