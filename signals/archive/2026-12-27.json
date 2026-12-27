@@ -1,0 +1,290 @@
+{
+  "generated_at": "2026-12-27T10:12:00+01:00",
+  "date": "2026-12-27",
+  "status": "ok",
+  "window_hours": 24,
+  "summary": "Post-Christmas X talk was about trust. The biggest collector posts were drama over a streamer's suspicious pulls, a creator mocking an outreach pitch from an AI virtual pack-opening site, and Whatnot scam and shill-bidding videos. On-chain, Collector Crypt was in the spotlight: one account said it was Solana's #2 protocol by 24h revenue, and others posted that almost every pull gets sold back within seconds. Solflare Packs mentions were all positive, led by ambassador and community rips of the December Packs.",
+  "top_posts": [
+    {
+      "url": "https://x.com/pokeplug__/status/2136778036708290680",
+      "author_handle": "@pokeplug__",
+      "text": "🤣 OpossumBud calls out DSP for numerous inconsistencies in his story about how he obtained the pokemon products for his marathon stream. Phil claims to have pulled a $348 slab and a $420 LugiaV alt art out of back to back mystery products that were sent to him for free. What do you think happened?",
+      "created_at": "2026-12-26T10:55:58.000Z",
+      "likes": 460,
+      "reposts": 37,
+      "replies": 36,
+      "quotes": 3,
+      "topic": "pull_authenticity",
+      "why_it_matters": "Huge engagement on doubts about whether a streamer's pulls were real. Shows why verifiable pulls and graded, vaulted cards matter."
+    },
+    {
+      "url": "https://x.com/BosCardHunter/status/2136834305825312843",
+      "author_handle": "@BosCardHunter",
+      "text": "2027 Predictions: 1. PSA doesn’t go public 2. Whatnot doesn’t go public 3. A major breaker goes bankrupt 4. PSA Prices Drop 5. Modern Pokemon 📉 6. Vintage Pokemon 📈 7. Sports Cards 📈 8. F Fest / National break records 9. A PSA 10 Mantle gets sold for over $50M 10. USPS card theft leads to major fed indictment",
+      "created_at": "2026-12-26T14:39:33.000Z",
+      "likes": 337,
+      "reposts": 13,
+      "replies": 45,
+      "quotes": 6,
+      "topic": "market_outlook",
+      "why_it_matters": "Widely bookmarked 2027 hobby predictions from a market account (breakers, PSA, Whatnot, USPS card theft). Good pulse check on collector worries."
+    },
+    {
+      "url": "https://x.com/The_Egman/status/2136930050683641889",
+      "author_handle": "@The_Egman",
+      "text": "\"Dear Mr. TheEgman We are a big fan of your recent videos regarding 'The One Piece Card Game' and would like to work with you! We are an ai-based virtual pack opening site and we want to offer you and your viewers...\" https://t.co/puHpaq01ko",
+      "created_at": "2026-12-26T21:00:00.000Z",
+      "likes": 328,
+      "reposts": 8,
+      "replies": 7,
+      "quotes": 2,
+      "topic": "digital_packs_sentiment",
+      "why_it_matters": "A card-game creator mocks a pitch from an AI virtual pack-opening site. Mainstream creators are wary of online pack sites, so our 'real graded cards' message needs to be clear."
+    },
+    {
+      "url": "https://x.com/PokeSwarm_xyz/status/2136762825171468690",
+      "author_handle": "@PokeSwarm_xyz",
+      "text": "Every Collector Crypt pull has 72 hours to sell back. 98.6% go straight back, median 18 seconds after the pull. We're building PokeSwarm. Set your rules once: your swarm keeps the cards you collect and sells back the rest at @Collector_Crypt's own quote. On @solana. https://t.co/2w0pLaiFo2",
+      "created_at": "2026-12-26T09:55:31.000Z",
+      "likes": 34,
+      "reposts": 7,
+      "replies": 4,
+      "quotes": 0,
+      "topic": "collector_crypt",
+      "why_it_matters": "Claims 98.6% of Collector Crypt pulls are sold back, median 18 seconds after the pull. Builders are now automating sell-back on the same rails Solflare Packs uses."
+    },
+    {
+      "url": "https://x.com/NBATopShot/status/2136912348078121090",
+      "author_handle": "@NBATopShot",
+      "text": "🎄 Collectors are already lining up for a piece of @NBA Christmas There are already 9.1 orders for every Premium Pack, and each one holds a Deck the Hoops Moment from yesterday's games, minted to just /25, or a Bernard King /10 Pre-order yours now ⤵️ https://t.co/l6lCcwgZqp https://t.co/TBtMh1oVsd",
+      "created_at": "2026-12-26T19:49:40.000Z",
+      "likes": 31,
+      "reposts": null,
+      "replies": 1,
+      "quotes": 0,
+      "topic": "competitor_packs",
+      "why_it_matters": "NBA Top Shot says Christmas Premium Packs have 9.1 orders per pack. Holiday drops tied to live games keep driving demand."
+    },
+    {
+      "url": "https://x.com/svofshahr/status/2136873622488707430",
+      "author_handle": "@svofshahr",
+      "text": "Full Art Card rip of the year ?! Closing out the year, with December Solflare Packs💛 Just ripped open an Elite Pokémon Pack, from and right inside my @solflare wallet &amp; pulled a Full Art Hisuian Join us at @SolflareEmpire and rip some packs anon Powered by @Collector_Crypt https://t.co/5T25HSfION",
+      "created_at": "2026-12-26T17:15:47.000Z",
+      "likes": 29,
+      "reposts": 1,
+      "replies": 5,
+      "quotes": 0,
+      "topic": "solflare_packs",
+      "why_it_matters": "Top Solflare Packs rip of the day: an ambassador pulled a Full Art card from an Elite Pokémon Pack inside the wallet, with video."
+    },
+    {
+      "url": "https://x.com/RattlePokemon/status/2136854066022232527",
+      "author_handle": "@RattlePokemon",
+      "text": "Whatnot Scammers Selling Dented Pokemon Cards https://t.co/oIv3AvOyan",
+      "created_at": "2026-12-26T15:58:04.000Z",
+      "likes": 9,
+      "reposts": null,
+      "replies": 0,
+      "quotes": 0,
+      "topic": "collector_pain",
+      "why_it_matters": "Whatnot scam video (dented cards) adds to trust worries around live breaks and shipping condition."
+    },
+    {
+      "url": "https://x.com/SolCommunityy/status/2137035750403182931",
+      "author_handle": "@SolCommunityy",
+      "text": "Solana's top protocols by 24H revenue: 🥇 Pump - $964,357 🥈 Collector Crypt - $176,341 🥉 Axiom Pro - $103,900 A trading card marketplace generated more revenue than both Axiom and Phantom individually. Who saw that coming? https://t.co/f9gVv4B8pL https://t.co/xKVdOItkJw",
+      "created_at": "2026-12-27T04:00:01.000Z",
+      "likes": 6,
+      "reposts": 0,
+      "replies": 7,
+      "quotes": 0,
+      "topic": "collector_crypt",
+      "why_it_matters": "Claims Collector Crypt was Solana's #2 protocol by 24h revenue. Raises the profile of the card vault partner behind Solflare Packs."
+    }
+  ],
+  "competitor_news": [
+    {
+      "project": "NBA Top Shot",
+      "headline": "Deck the Hoops Christmas Premium Packs: Top Shot says 9.1 orders per pack",
+      "url": "https://x.com/NBATopShot/status/2136912348078121090",
+      "date": "2026-12-26"
+    },
+    {
+      "project": "Collector Crypt",
+      "headline": "Listed as Solana's #2 protocol by 24h revenue ($176,341) in a community chart",
+      "url": "https://x.com/SolCommunityy/status/2137035750403182931",
+      "date": "2026-12-27"
+    },
+    {
+      "project": "Collector Crypt",
+      "headline": "trycards.io: Collector Crypt bought back 16,622 of 16,914 cards pulled from paid Pokémon packs in 24h",
+      "url": "https://x.com/trycardsio/status/2136854598467862995",
+      "date": "2026-12-26"
+    },
+    {
+      "project": "Drip (dripshop_live)",
+      "headline": "Drip posts a 'check this before you buy a slab' fake-slab tip",
+      "url": "https://x.com/dripshop_live/status/2136947053355766263",
+      "date": "2026-12-26"
+    },
+    {
+      "project": "Drip (dripshop_live)",
+      "headline": "Drip deposit promo: 25% back in Drip credit, up to $500, ends Dec 27",
+      "url": "https://x.com/dripshop_live/status/2136907745076900310",
+      "date": "2026-12-26"
+    },
+    {
+      "project": "Courtyard",
+      "headline": "Courtyard pushes non-card collectibles content (rare N64 promo suitcase story)",
+      "url": "https://x.com/Courtyard_io/status/2136909158746362206",
+      "date": "2026-12-26"
+    },
+    {
+      "project": "Watch.fun",
+      "headline": "Watch.fun posts holiday pack openings",
+      "url": "https://x.com/watchdotfun/status/2136849035613044845",
+      "date": "2026-12-26"
+    },
+    {
+      "project": "Traded",
+      "headline": "Creator promo of first pack rip on Traded, which also aggregates eBay and Collector Crypt listings",
+      "url": "https://x.com/liebe19_/status/2136774284790161456",
+      "date": "2026-12-26"
+    }
+  ],
+  "solflare_mentions": [
+    {
+      "url": "https://x.com/svofshahr/status/2136873622488707430",
+      "author_handle": "@svofshahr",
+      "text": "Full Art Card rip of the year ?! Closing out the year, with December Solflare Packs💛 Just ripped open an Elite Pokémon Pack, from and right inside my @solflare wallet &amp; pulled a Full Art Hisuian Join us at @SolflareEmpire and rip some packs anon Powered by @Collector_Crypt https://t.co/5T25HSfION",
+      "sentiment": "positive",
+      "likes": 29
+    },
+    {
+      "url": "https://x.com/_EngrUsman/status/2136793639086960747",
+      "author_handle": "@_EngrUsman",
+      "text": "It’s Boxing Day , but why not rip a @solflare pack today instead of boxing 🤤🎅🏼. What do you think I pull 🤤?? If you guess an uncommon or rare, you’re wrong 😑 🟡. Enjoy your holiday and gift some Solflare packs to the family 😎. https://t.co/Vx9CMh6xWZ",
+      "sentiment": "positive",
+      "likes": 18
+    },
+    {
+      "url": "https://x.com/Aboy__2004/status/2136853411995730430",
+      "author_handle": "@Aboy__2004",
+      "text": "The excitement hits differently when it's time to rip! @solflare Packs brings the thrill of collecting straight to your wallet, with exciting collections, amazing collectibles and the anticipation of discovering what's inside every pack. From the moment you choose your pack to the big reveal, every step adds to the fun. You never know when your next unforgettable pull might happen! Ready to explor",
+      "sentiment": "positive",
+      "likes": 11
+    },
+    {
+      "url": "https://x.com/certifiedcruz/status/2136854510349783214",
+      "author_handle": "@certifiedcruz",
+      "text": "Detty December, but make it ON-CHAIN! 😎🔥 Go rip some Solflare Packs @solflare! When you pull something legendary, then decide your next move: • Buyback • Sell, Hold • Ship it straight to your home. Your pack, your pull, your choice. https://t.co/xobYGRIWsT",
+      "sentiment": "positive",
+      "likes": 7
+    },
+    {
+      "url": "https://x.com/Tebasv2/status/2136951266567770163",
+      "author_handle": "@Tebasv2",
+      "text": "Your wallet is now a card shop. Solflare Packs: pay USDC, rip a pack in @solflare, pull a real graded card vaulted by Collector Crypt. Keep it. Sell it back within 72 hours. Or ship it home. https://t.co/GA8EpalyFR",
+      "sentiment": "positive",
+      "likes": 2
+    },
+    {
+      "url": "https://x.com/zhouzhounhat/status/2136863351661883534",
+      "author_handle": "@zhouzhounhat",
+      "text": "@solflare The range is what makes browsing the packs page fun. You can preview the available cards, pull odds and buyback details before ripping, from Pokémon and One Piece to sports, anime and sealed packs. At the top end, the Celestial pack features cards worth up to $250k. https://t.co/uiK4ORPfSA",
+      "sentiment": "positive",
+      "likes": 0
+    },
+    {
+      "url": "https://x.com/dongcuavodoi/status/2136839244526342336",
+      "author_handle": "@dongcuavodoi",
+      "text": "Had another look at Solflare Packs and the Water and Ice Pack caught my eye. ❄️ For 69 USDC, you get a chance to pull cards across four rarity tiers, from Common all the way up to Epic. What I find interesting is that Solflare shows the insured value and drop odds before you open the pack. There's also a 90% buyback option, so you have another way to deal with your pull instead of simply keeping e",
+      "sentiment": "neutral",
+      "likes": 1
+    }
+  ],
+  "new_creators": [
+    {
+      "handle": "@BosCardHunter",
+      "url": "https://x.com/BosCardHunter",
+      "followers": 7926,
+      "segment": "hobby news / market analysis (sports + Pokémon)",
+      "crypto_friendly": "unknown",
+      "reason": "Posted the most-bookmarked hobby predictions of the day; reaches serious collectors."
+    },
+    {
+      "handle": "@The_Egman",
+      "url": "https://x.com/The_Egman",
+      "followers": 15569,
+      "segment": "One Piece / card game creator",
+      "crypto_friendly": "unknown",
+      "reason": "One Piece TCG creator with strong engagement; skeptical of virtual pack sites, so a trust-first approach would be needed."
+    },
+    {
+      "handle": "@RattlePokemon",
+      "url": "https://x.com/RattlePokemon",
+      "followers": 8544,
+      "segment": "Pokémon news / video",
+      "crypto_friendly": "unknown",
+      "reason": "Covers Whatnot scams and scalpers; strong fit for collector pain-point content."
+    },
+    {
+      "handle": "@cblezsports",
+      "url": "https://x.com/cblezsports",
+      "followers": 27924,
+      "segment": "live breaker (NBA, Whatnot)",
+      "crypto_friendly": "unknown",
+      "reason": "Sports breaker running nightly Whatnot breaks; bio says trader, so possibly crypto-curious."
+    },
+    {
+      "handle": "@FlyingVCards",
+      "url": "https://x.com/FlyingVCards",
+      "followers": 3525,
+      "segment": "live breaker (hockey)",
+      "crypto_friendly": "unknown",
+      "reason": "Premium hockey breaks since 2018; sports breaker audience."
+    },
+    {
+      "handle": "@liebe19_",
+      "url": "https://x.com/liebe19_",
+      "followers": 2940,
+      "segment": "TCG content creator",
+      "crypto_friendly": "yes",
+      "reason": "Posts rips on Traded (vaulted/digital cards); already comfortable with on-chain pack sites."
+    },
+    {
+      "handle": "@pikawiz",
+      "url": "https://x.com/pikawiz",
+      "followers": 3945,
+      "segment": "Pokémon collection tracker app",
+      "crypto_friendly": "unknown",
+      "reason": "Pokémon binder app posting grading tips; good partner for 'should I grade it' content."
+    },
+    {
+      "handle": "@zackyap",
+      "url": "https://x.com/zackyap",
+      "followers": 911,
+      "segment": "card shop owner (Singapore)",
+      "crypto_friendly": "unknown",
+      "reason": "Shared PSA grading stats from 3,307 cards; credible voice on grading."
+    }
+  ],
+  "post_ideas": [
+    {
+      "idea": "Answer the 'were those pulls real?' trust talk without naming anyone: show what you can check before and after a rip.",
+      "draft_copy": "Before you rip: see every card in the pack.\nAfter you rip: it's a real PSA or Beckett slab, vaulted by Collector Crypt.\nKeep it, sell it back, or ship it home.\nTry the free demo in Solflare.",
+      "needs_legal_check": true
+    },
+    {
+      "idea": "Post-holiday community question, reusing the 'best card you pulled this week' format.",
+      "draft_copy": "Boxing week check-in 🎁\nWhat's the best card you pulled or unwrapped this week?\nDrop a pic 👇",
+      "needs_legal_check": false
+    },
+    {
+      "idea": "Simple slab-check tip, riding the fake-slab and dented-card talk.",
+      "draft_copy": "Quick slab check: look at the label, the cert number and the case.\nEvery card in Solflare Packs is graded by PSA or Beckett and stored by Collector Crypt, so you don't have to guess.",
+      "needs_legal_check": false
+    }
+  ],
+  "sources_note": "X full-archive search via the x connector, 2026-12-26 09:05 UTC to 2026-12-27 09:10 UTC (11 queries, 25 results each, plus a post lookup). Engagement numbers are public_metrics at fetch time. X search has no engagement filter, so ranking was done after fetching. Many Solflare Packs mentions look like ambassador or campaign posts. Revenue and sell-back figures are third-party claims, not verified. New creators were checked against /workspace/collector-base/collector-base.csv."
+}
