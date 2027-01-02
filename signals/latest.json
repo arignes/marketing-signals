@@ -1,252 +1,238 @@
 {
-  "generated_at": "2027-01-01T10:08:00+01:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T10:25:00+01:00",
+  "date": "2027-01-02",
   "status": "ok",
   "window_hours": 24,
-  "summary": "New Year's Day was quiet for news but busy with pull posts. Trust Wallet's new Onchain Collectibles got explained as Pokémon cards in a wallet, a direct overlap with Solflare Packs. Solflare Packs got a run of positive posts around the Water and Ice packs wrapping up, though many came from a tight group of similar accounts. Mainstream collectors joked about scalpers leaving Pokémon and questioned a graded Cooper Flagg auto.",
+  "summary": "A slow holiday day. The biggest organic pack post was a first-opening-of-the-year video from @pokemondealsuk, and Chinese Pokémon sets got some buzz. On the competitor side, Groovy is getting close to a private beta with free vintage packs, and Drip Shop and Collector Crypt got creator threads. Solflare Packs got lots of positive 'just ripped a pack' posts, but most came from ~20k-follower accounts using almost the same words, and a few described it as 'addictive' or a 'trap'.",
   "top_posts": [
     {
-      "url": "https://x.com/HeyNat/status/2138835765748699533",
-      "author_handle": "@HeyNat",
-      "text": "Bandai just pulls an ultimate. \nOne Piece x Naruto https://t.co/zON3IOqIw6",
-      "created_at": "2027-01-01T03:12:38.000Z",
-      "likes": 558,
-      "reposts": 39,
-      "replies": 11,
-      "quotes": 8,
-      "topic": "One Piece / pull moment",
-      "why_it_matters": "Most-engaged pack post of the day, 105k impressions. One Piece x Naruto crossover hype is pulling mainstream collectors."
-    },
-    {
-      "url": "https://x.com/DAKKADAKKA1/status/2138831945047904552",
-      "author_handle": "@DAKKADAKKA1",
-      "text": "And like that. The scalpers have moved on from Pokemon like the buffalo moved from grazing pasture to pasture across the old west. https://t.co/9tctm2phKy",
-      "created_at": "2027-01-01T02:57:27.000Z",
-      "likes": 174,
-      "reposts": 4,
-      "replies": 8,
-      "quotes": 0,
-      "topic": "scalpers / pain point",
-      "why_it_matters": "61k impressions. Collectors joke that scalpers have left Pokémon. Scalper fatigue is still a shared feeling."
-    },
-    {
-      "url": "https://x.com/adamdrewpalmer/status/2138819600913727909",
-      "author_handle": "@adamdrewpalmer",
-      "text": "The Cooper Flagg Topps chrome Superfractor auto was graded and the auto on the card is definitely different from the images of the card when it was pulled, does anytime have info about this? https://t.co/agrbDBwhI4",
-      "created_at": "2027-01-01T02:08:24.000Z",
-      "likes": 110,
-      "reposts": 8,
-      "replies": 22,
-      "quotes": 2,
-      "topic": "sports cards / trust",
-      "why_it_matters": "Cooper Flagg Superfractor auto looks different after grading. 22 replies. Trust and authenticity worries are real in sports cards."
-    },
-    {
-      "url": "https://x.com/BllackX6/status/2138820745073484020",
-      "author_handle": "@BllackX6",
-      "text": "Your crypto wallet can now hold a Pokémon card\n\nAnd no, I'm not talking about an NFT\n\n🔹 @TrustWallet has introduced Onchain Collectibles, bringing actual physical collectibles into the onchain world through tokenized ownership on Solana\n\nHere's the interesting part.\n\nYou buy a https://t.co/iWHfe4N2ae",
-      "created_at": "2027-01-01T02:12:57.000Z",
-      "likes": 41,
-      "reposts": 6,
-      "replies": 5,
-      "quotes": 0,
-      "topic": "competitor / wallet collectibles",
-      "why_it_matters": "Trust Wallet's Onchain Collectibles explained: physical cards tokenized on Solana, in a wallet. Direct wallet competitor to Solflare Packs."
-    },
-    {
-      "url": "https://x.com/0xrahulweb3/status/2138867374103122134",
-      "author_handle": "@0xrahulweb3",
-      "text": "where people trade pokémon and sports cards with crypto ranked by the last 30 days\n\ncollector crypt is way ahead of everyone\n\nwhich one have you used? https://t.co/kKabPkYzIY",
-      "created_at": "2027-01-01T05:18:14.000Z",
-      "likes": 30,
-      "reposts": 1,
-      "replies": 20,
-      "quotes": 0,
-      "topic": "competitor / Collector Crypt",
-      "why_it_matters": "Ranks crypto card platforms by last 30 days and says Collector Crypt leads. 20 replies on which one people use."
-    },
-    {
-      "url": "https://x.com/Habibxweb3/status/2138887168684941371",
-      "author_handle": "@Habibxweb3",
-      "text": "ripping graded pokemon packs to start 2027 🎆\n\nhow it works on @dripshop_live\n→ pick a pack tier\n→ check the card pool pull odds and value range first\n→ tear it open and watch the graded slab reveal\n→ take the instant buyback or keep it in your vault\n\npulled a PSA 10 Sandile \n\nlink in comments",
-      "created_at": "2027-01-01T06:36:54.000Z",
-      "likes": 12,
-      "reposts": 1,
+      "url": "https://x.com/pokemondealsuk/status/2139089327108043099",
+      "author_handle": "@pokemondealsuk",
+      "text": "First pack opening of the year with my brother 🙌🏻 Pokémon 30th is still the 🐐 set https://t.co/ctqCmfVmye",
+      "created_at": "2027-01-01T20:00:12Z",
+      "likes": 70,
+      "reposts": 3,
       "replies": 7,
-      "quotes": 1,
-      "topic": "competitor / format",
-      "why_it_matters": "Step-by-step Drip Shop graded-pack explainer: tier, odds, slab reveal, instant buyback. Same format people use for Solflare Packs."
+      "quotes": 0,
+      "topic": "pack opening",
+      "why_it_matters": "Top organic pack-opening post of the day. 'First pack of the year' is a simple format we could borrow."
     },
     {
-      "url": "https://x.com/KMSColeman/status/2138812131294560309",
-      "author_handle": "@KMSColeman",
-      "text": "Got a $25 @Courtyard_io for their January pack promotion and decided to jump into some One Piece for the first time and was happily surprised 😂🔥🔥🔥 https://t.co/UomqNn4PRQ",
-      "created_at": "2027-01-01T01:38:43.000Z",
-      "likes": 8,
+      "url": "https://x.com/prime_tilt/status/2139068164386299957",
+      "author_handle": "@prime_tilt",
+      "text": "Happy New Year, everyone🎉🥂\n\n2026 was a year of exploring different Gacha platforms and TCG communities, discovering new experiences, and ripping packs across the space.\n\nHere are my Top 7 platforms/communities I tried out in 2026:\n\n🥇 @TiltRips 🐐\n🥈 . @BlockRips ❣️\n🥉 https://t.co/OU51VJ5sBx",
+      "created_at": "2027-01-01T18:36:07Z",
+      "likes": 58,
+      "reposts": 35,
+      "replies": 9,
+      "quotes": 0,
+      "topic": "competitor / Solflare Packs",
+      "why_it_matters": "A gacha reviewer's 'Top 7 platforms of 2026' list, with TiltRips #1 and BlockRips #2. Year-end ranking posts get reposts (35 here)."
+    },
+    {
+      "url": "https://x.com/RhiannonVinado/status/2139136670263910606",
+      "author_handle": "@RhiannonVinado",
+      "text": "Idk if any of yall have tried Chinese Pokemon yet but you're sleeping 👀\n\nThis is Terastal Gathering, basically the Chinese version of Prismatic Evolutions. All of the Eeveelutions, and it even has an exclusive Sylveon ex SAR you can't get in English or Japanese\n\nEach booster box comes with 10 packs, 10 cards a pack, and you get an SAR in pretty much every box 🔥 Plus every pack has at least an ex or better so every rip feels like a hit\n\nSuper fun to open and way cheaper than chasing Prismatic. Same beautiful Eevee set for a fraction of the price\n\nI've been able to find some for cheap! Check comments 👇👇👇",
+      "created_at": "2027-01-01T23:08:20Z",
+      "likes": 52,
+      "reposts": 1,
+      "replies": 10,
+      "quotes": 2,
+      "topic": "trend: Chinese Pokémon sets",
+      "why_it_matters": "Chinese-language sets are getting attention from pack rippers. Worth watching if we add new set types."
+    },
+    {
+      "url": "https://x.com/Habibxweb3/status/2139241508087988384",
+      "author_handle": "@Habibxweb3",
+      "text": "$825000 for a charizard??\n\nthat's what a 1999 1st edition psa 10 went for on collector crypto last september\nwild that it's the most expensive collectible sold on solana in 2026\n\nand people kept ripping packs anyway\nnearly 11 million on solana by dec 29\n\ncollector crypt packs are https://t.co/oA1L3saKg0 https://t.co/CsOlOxbBnR",
+      "created_at": "2027-01-02T06:04:55Z",
+      "likes": 35,
       "reposts": 2,
       "replies": 4,
       "quotes": 0,
-      "topic": "competitor / Courtyard promo",
-      "why_it_matters": "Courtyard runs a January pack promotion. First-time One Piece buyer was happy with the pull."
+      "topic": "competitor: Collector Crypt",
+      "why_it_matters": "Creator thread on Collector Crypt's record $825k Charizard sale and pack volume on Solana. Our card partner is still the headline story in Solana collectibles."
+    },
+    {
+      "url": "https://x.com/Groovy_HQ/status/2139018976504275447",
+      "author_handle": "@Groovy_HQ",
+      "text": "Getting closer and closer to private beta launch!\n\nYou can closely inspect some of the raw &amp; graded cards behind our vintage packs in the vault, or just load this image in 4k\n\nDon't forget to sign up for your free pack 👇 https://t.co/hp8NyDD0DA https://t.co/xT8YB9Ld5K",
+      "created_at": "2027-01-01T15:20:39Z",
+      "likes": 14,
+      "reposts": 1,
+      "replies": 3,
+      "quotes": 1,
+      "topic": "competitor: Groovy",
+      "why_it_matters": "Groovy is close to private beta and lets people inspect the vault cards behind its packs in 4K, plus a free pack for sign-ups. Vault transparency as a marketing hook."
+    },
+    {
+      "url": "https://x.com/MaxLonged/status/2138972620238500218",
+      "author_handle": "@MaxLonged",
+      "text": "Sealed Pokémon boxes won big in 2026. 📦\n\n98 of 107 Elite Trainer Boxes ended the year worth more than in January.\n\nMedian ETB: +47%\nMedian booster box: +20%\n\nWould you rather hold sealed product or singles in 2027? 👇 https://t.co/nQTPY8sMk8",
+      "created_at": "2027-01-01T12:16:27Z",
+      "likes": 25,
+      "reposts": 1,
+      "replies": 7,
+      "quotes": 2,
+      "topic": "market context: sealed",
+      "why_it_matters": "Sealed Pokémon data post with strong replies. Price-return framing, so context only, not something to copy."
+    },
+    {
+      "url": "https://x.com/Shebah_20/status/2139274362951725221",
+      "author_handle": "@Shebah_20",
+      "text": "&gt; Starting 2027 with something I think more people should know about..\n\n&gt; Have you heard of @dripshop_live? \n\n&gt; It's a collectibles app where you rip digital packs and pull REAL cards \n\nHere's what you can do on Drip:\n\n&gt; Rip Instant Packs: Pokémon, One Piece, sports and more\n\n&gt; https://t.co/7J7ijyaf6J https://t.co/iC55qHJen2",
+      "created_at": "2027-01-02T08:15:28Z",
+      "likes": 5,
+      "reposts": 1,
+      "replies": 2,
+      "quotes": 0,
+      "topic": "competitor: Drip Shop",
+      "why_it_matters": "Creator thread pitching Drip Shop instant packs (Pokémon, One Piece, sports) with real cards. Same pitch as ours, from a Solflare Guardian account."
+    },
+    {
+      "url": "https://x.com/rogerrivulet/status/2139191204193640860",
+      "author_handle": "@rogerrivulet",
+      "text": "WAITING FOR THE GREAT CYBERPUNK TCG RESTOCK OF 2027. (no seriously everywhere is sold out)",
+      "created_at": "2027-01-02T02:45:01Z",
+      "likes": 6,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "topic": "pain point: sold out",
+      "why_it_matters": "'Everywhere is sold out' for a new TCG restock. Sold-out retail is still a common complaint."
     }
   ],
   "competitor_news": [
     {
-      "project": "Trust Wallet",
-      "headline": "Trust Wallet's Onchain Collectibles: physical collectibles like Pokémon cards tokenized on Solana, held in the wallet",
-      "url": "https://x.com/BllackX6/status/2138820745073484020",
-      "date": "2027-01-01"
-    },
-    {
-      "project": "Collector Crypt",
-      "headline": "Post says Collector Crypt made $115.5M revenue in 2026, more than Meteora and Raydium combined",
-      "url": "https://x.com/derparsel/status/2138908341133053965",
-      "date": "2027-01-01"
-    },
-    {
-      "project": "Courtyard",
-      "headline": "Courtyard runs a January pack promotion",
-      "url": "https://x.com/KMSColeman/status/2138812131294560309",
+      "project": "Groovy",
+      "headline": "Groovy says private beta is close; users can inspect raw and graded vault cards behind its vintage packs and sign up for a free pack",
+      "url": "https://x.com/Groovy_HQ/status/2139018976504275447",
       "date": "2027-01-01"
     },
     {
       "project": "Drip Shop",
-      "headline": "Graded Pokémon packs with odds shown first and instant buyback",
-      "url": "https://x.com/Habibxweb3/status/2138887168684941371",
+      "headline": "Creator thread promotes Drip Shop instant digital packs that pull real Pokémon, One Piece and sports cards",
+      "url": "https://x.com/Shebah_20/status/2139274362951725221",
+      "date": "2027-01-02"
+    },
+    {
+      "project": "Collector Crypt",
+      "headline": "Creator recap: a 1999 1st edition PSA 10 Charizard sold for $825,000 on Collector Crypt, called the most expensive collectible sold on Solana in 2026",
+      "url": "https://x.com/Habibxweb3/status/2139241508087988384",
+      "date": "2027-01-02"
+    },
+    {
+      "project": "TiltRips / BlockRips",
+      "headline": "Gacha reviewer ranks TiltRips #1 and BlockRips #2 in a 'Top 7 platforms of 2026' post",
+      "url": "https://x.com/prime_tilt/status/2139068164386299957",
       "date": "2027-01-01"
     },
     {
-      "project": "Disney Pinnacle",
-      "headline": "$5 caps popped live on stream",
-      "url": "https://x.com/Banana_Mac_/status/2138861197482995831",
+      "project": "Tria (Collector Crypt, Deadstock)",
+      "headline": "Japanese user notes Tria gacha cards come from two sources, Collector Crypt and Deadstock, and shares cautions",
+      "url": "https://x.com/TraderHAYA/status/2139002722045300916",
       "date": "2027-01-01"
     }
   ],
   "solflare_mentions": [
     {
-      "url": "https://x.com/NacoayaG/status/2138803871887823053",
-      "author_handle": "@NacoayaG",
-      "text": "Just ripped a few packs on @solflare and honestly that final call warning is real. Grabbed mine before the deadline and now ready for whatever 2027 brings",
+      "url": "https://x.com/angustias87/status/2139188251156234428",
+      "author_handle": "@angustias87",
+      "text": "Just ripped a few packs on @solflare and honestly it is way too addictive. Got some insane cards and now I need to grow this collection all month long https://t.co/N2PF3xctU4",
       "sentiment": "positive",
-      "likes": 26
+      "likes": 24
     },
     {
-      "url": "https://x.com/ComRifi/status/2138879454302888297",
-      "author_handle": "@ComRifi",
-      "text": "finally caught up on everything dropping today, seeing @solflare wrap up the water and ice packs makes me realize how fast this year moves. time to see what we actually pulled before it is gone for good https://t.co/Z5KL6Nftsa",
+      "url": "https://x.com/Andy_chiky/status/2139150243556143132",
+      "author_handle": "@Andy_chiky",
+      "text": "Just ripped a few packs on @solflare and now I completely get why everyone is hooked on this, the pull feels so good https://t.co/iD8KRblf22",
       "sentiment": "positive",
-      "likes": 16
+      "likes": 24
     },
     {
-      "url": "https://x.com/EnesAvar/status/2138812293890842907",
-      "author_handle": "@EnesAvar",
-      "text": "Just finished ripping my first packs on @solflare and now I totally get the addiction. The team really delivered with this one for 2027",
+      "url": "https://x.com/Cenk_SsS/status/2139150503049380321",
+      "author_handle": "@Cenk_SsS",
+      "text": "Just ripped another pack on @solflare and honestly I get why everyone is hooked on this. Send some hit energy for the next one https://t.co/JntnmsYFih",
+      "sentiment": "positive",
+      "likes": 17
+    },
+    {
+      "url": "https://x.com/rarahh_bby/status/2138928505991860430",
+      "author_handle": "@rarahh_bby",
+      "text": "solflare always goes above and beyond for usersust ripped a few packs courtesy of the team and now I totally get why everyone is hooked. @happy new year!! 🥂✨Ju",
+      "sentiment": "positive",
+      "likes": 15
+    },
+    {
+      "url": "https://x.com/arife_43/status/2139026692631085109",
+      "author_handle": "@arife_43",
+      "text": "got my packs opened on @solflare right before the year turns, absolutely hooked on this feature now, big things ahead https://t.co/S2WdMU9Kbn",
       "sentiment": "positive",
       "likes": 14
     },
     {
-      "url": "https://x.com/OguzCoskunlu/status/2138887042922955134",
-      "author_handle": "@OguzCoskunlu",
-      "text": "just realized today is the last chance to grab those final pack rips on @solflare before they disappear, wild how fast time flies when you are down the rabbit hole",
+      "url": "https://x.com/hyperstrike/status/2138977009539879318",
+      "author_handle": "@hyperstrike",
+      "text": "Also in 2027,\n\nJust rip @solflare packs💛 https://t.co/cJqNyMBi3K",
       "sentiment": "positive",
       "likes": 13
     },
     {
-      "url": "https://x.com/mahmutnazik/status/2138813107120243031",
-      "author_handle": "@mahmutnazik",
-      "text": "Just opened a few packs on @solflare and honestly didn't expect it to be this smooth. The team always knows how to keep things interesting for us",
-      "sentiment": "positive",
-      "likes": 11
+      "url": "https://x.com/prime_tilt/status/2139068164386299957",
+      "author_handle": "@prime_tilt",
+      "text": "Happy New Year, everyone🎉🥂\n\n2026 was a year of exploring different Gacha platforms and TCG communities, discovering new experiences, and ripping packs across the space.\n\nHere are my Top 7 platforms/communities I tried out in 2026:\n\n🥇 @TiltRips 🐐\n🥈 . @BlockRips ❣️\n🥉 https://t.co/OU51VJ5sBx",
+      "sentiment": "neutral",
+      "likes": 58
     },
     {
-      "url": "https://x.com/daisylusalita/status/2138905151692030438",
-      "author_handle": "@daisylusalita",
-      "text": "Just ripped one more pack before heading out, addiction is real. Big thanks to @solflare for making the whole experience so smooth this year https://t.co/B0hsMzgwGY",
-      "sentiment": "positive",
-      "likes": 7
-    },
-    {
-      "url": "https://x.com/sicgent/status/2138816965720326179",
-      "author_handle": "@sicgent",
-      "text": "@Collector_Crypt sold back both PSA 10s epic and pulled this thank you @solflare #waterandice now let me pull that 40k blastoise https://t.co/FtmM3gOxxI",
-      "sentiment": "positive",
+      "url": "https://x.com/lovingcb1/status/2139190005885251874",
+      "author_handle": "@lovingcb1",
+      "text": "@angustias87 @solflare solflare packs are pure danger https://t.co/Hbn4H29zBE",
+      "sentiment": "neutral",
       "likes": 1
+    },
+    {
+      "url": "https://x.com/CteaAminah/status/2139155859796332830",
+      "author_handle": "@CteaAminah",
+      "text": "@Andy_chiky @solflare Opening those Solflare packs certainly triggers a massive dopamine rush from the random pull. That addictive design deliberately mimics traditional gaming loot boxes to keep users coming back for more transactions.",
+      "sentiment": "neutral",
+      "likes": 0
     }
   ],
   "new_creators": [
     {
-      "handle": "@Habibxweb3",
-      "url": "https://x.com/Habibxweb3",
-      "followers": 11102,
-      "segment": "crypto content creator / graded pack rips",
-      "crypto_friendly": "yes",
-      "reason": "Posted a clear step-by-step graded Pokémon pack rip on Drip Shop. Crypto-native and already makes this content."
-    },
-    {
-      "handle": "@KMSColeman",
-      "url": "https://x.com/KMSColeman",
-      "followers": 4999,
-      "segment": "collector / chasing grails",
-      "crypto_friendly": "yes",
-      "reason": "Bought a Courtyard pack for their January promo and posted the pull. Open to phygital packs."
-    },
-    {
-      "handle": "@PokiLegends",
-      "url": "https://x.com/PokiLegends",
-      "followers": 5322,
-      "segment": "Pokémon collector",
+      "handle": "@pokemondealsuk",
+      "url": "https://x.com/pokemondealsuk",
+      "followers": 52070,
+      "segment": "UK Pokémon deals, restocks and pack openings",
       "crypto_friendly": "unknown",
-      "reason": "New Year post got 103 likes. Sponsored by Ultimate Guard, so open to brand work."
+      "reason": "Big UK Pokémon audience; posted the top pack-opening video of the day. Mainstream collector reach."
     },
     {
-      "handle": "@CatchEmCobain",
-      "url": "https://x.com/CatchEmCobain",
-      "followers": 2276,
-      "segment": "Pokémon TCG player / pack opener",
+      "handle": "@Catscollecttcg",
+      "url": "https://x.com/Catscollecttcg",
+      "followers": 23999,
+      "segment": "TCG store running live breaks",
       "crypto_friendly": "unknown",
-      "reason": "Says 1,300+ packs ripped in 2026 with daily posts. Has a sleeve ambassador deal."
-    },
-    {
-      "handle": "@0xBricks",
-      "url": "https://x.com/0xBricks",
-      "followers": 8381,
-      "segment": "Pokémon TCG Pocket / Whatnot",
-      "crypto_friendly": "unknown",
-      "reason": "Shares god pack pulls and promotes Whatnot. 0x handle hints at crypto."
-    },
-    {
-      "handle": "@Banana_Mac_",
-      "url": "https://x.com/Banana_Mac_",
-      "followers": 1855,
-      "segment": "digital collectibles (Top Shot, NFL All Day, Disney Pinnacle)",
-      "crypto_friendly": "yes",
-      "reason": "Live-rips Disney Pinnacle caps. Already buys digital packs."
-    },
-    {
-      "handle": "@Summmahhxo",
-      "url": "https://x.com/Summmahhxo",
-      "followers": 2530,
-      "segment": "Pokémon / anime creator",
-      "crypto_friendly": "unknown",
-      "reason": "Pokémon pull post got 53 likes. Does rips on Snapchat, mainstream audience."
+      "reason": "Runs live breaks (Pokémon, One Piece). Live breakers are a fit for pack-opening content."
     }
   ],
   "post_ideas": [
     {
-      "idea": "Best pull of 2026 prompt (reply bait, no launch)",
-      "draft_copy": "What was your best pull of 2026? Drop a pic below.",
+      "idea": "First pack of 2027 prompt",
+      "draft_copy": "First pack you opened in 2027? Show us the pull.",
       "needs_legal_check": false
     },
     {
-      "idea": "2027 collecting goals list, the format Pokémon players used today",
-      "draft_copy": "2027 collecting goals:\n1. Finish one set\n2. Finally grade that card in the drawer\n3. Open a pack with a friend\nYour turn.",
+      "idea": "Vault card close-up (transparency, no launch)",
+      "draft_copy": "Every card in Solflare Packs is already graded and sitting in a vault. Here's one up close.",
       "needs_legal_check": false
     },
     {
-      "idea": "No-line pack opening, riffing on scalper fatigue",
-      "draft_copy": "No 7am store line. No empty shelves. Pick a pack, check the odds, open it in your wallet.",
-      "needs_legal_check": true
+      "idea": "Language set poll",
+      "draft_copy": "English, Japanese or Chinese. Which sets do you rip?",
+      "needs_legal_check": false
     }
   ],
-  "sources_note": "X full-archive search via the x connector, posts from 2026-12-31 09:07 UTC to 2027-01-01 09:10 UTC, 10 queries. Engagement numbers as returned by X at scan time. Many Solflare mentions came from ~20k-follower accounts with similar wording that reply to each other; treat them as possibly coordinated. Payments search (Apple Pay, Google Pay, card) found nothing relevant. Creators already in collector-base.csv skipped; giveaway and deal-spam accounts left out."
+  "sources_note": "X full-archive search via the x connector, posts from 2027-01-01 09:10 UTC to about 2027-01-02 09:10 UTC, 10 queries. Engagement numbers as returned by X at scan time. Most Solflare Packs posts came from ~20k-follower accounts with near-identical wording that reply to each other; treat them as possibly coordinated. One says packs were 'courtesy of the team', and several call them 'addictive', 'danger' or a 'trap', which is worth a look for 18+/responsible-play messaging. Payments search (Apple Pay, Google Pay, card) found nothing relevant. Giveaway farms and deal/affiliate spam left out; creators in collector-base.csv and earlier scans skipped."
 }
